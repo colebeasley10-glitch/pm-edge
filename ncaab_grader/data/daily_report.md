@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-11-28
 
-Model ncaab_v1 · PAPER ONLY · run 2026-11-28T19:00:30+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-11-28T19:15:24+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -32,7 +32,7 @@ Bankroll $516.61 · 187-174-0 · logged this run 0 · open 18
 
 ## Data gaps
 
-- no line posted yet (30): Kentucky Christian Knights @ UT Martin Skyhawks, Paul Quinn Tigers @ Sam Houston Bearkats, Azusa Pacific Cougars @ Idaho State Bengals, Lincoln (CA) Oaklanders @ UC Riverside Highlanders, Cal Poly Humboldt Lumberjacks @ Nevada Wolf Pack, Trinity College of Jacksonville Eagles @ Jacksonville Dolphins, Toccoa Falls Eagles @ Middle Tennessee Blue Raiders, St. Lawrence Saints @ Cornell Big Red, Dallas Crusaders @ Abilene Christian Wildcats, Niagara Purple Eagles @ Maine Black Bears, Merrimack Warriors @ Colgate Raiders, Memphis Tigers @ Dayton Flyers, Mitchell Mariners @ New Haven Chargers, Loyola Chicago Ramblers @ Massachusetts Minutemen, Radford Highlanders @ UMass Lowell River Hawks …
-- possession data coverage: 0.99
+- no line posted yet (30): Kentucky Christian Knights @ UT Martin Skyhawks, Paul Quinn Tigers @ Sam Houston Bearkats, Azusa Pacific Cougars @ Idaho State Bengals, Lincoln (CA) Oaklanders @ UC Riverside Highlanders, Cal Poly Humboldt Lumberjacks @ Nevada Wolf Pack, Trinity College of Jacksonville Eagles @ Jacksonville Dolphins, Toccoa Falls Eagles @ Middle Tennessee Blue Raiders, St. Lawrence Saints @ Cornell Big Red, Dallas Crusaders @ Abilene Christian Wildcats, Niagara Purple Eagles @ Maine Black Bears, Merrimack Warriors @ Colgate Raiders, Mitchell Mariners @ New Haven Chargers, Loyola Chicago Ramblers @ Massachusetts Minutemen, Radford Highlanders @ UMass Lowell River Hawks, Dartmouth Big Green @ App State Mountaineers …
+- possession data coverage: 0.987
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
