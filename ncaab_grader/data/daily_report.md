@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-11-28
 
-Model ncaab_v1 · PAPER ONLY · run 2026-11-28T23:30:28+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-11-28T23:45:26+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -70,11 +70,11 @@ LOGGED: 2026-11-28T23:00:34+00:00 · model ncaab_v1
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $534.79 · 195-178-0 · logged this run 0 · open 9
+Bankroll $529.79 · 195-179-0 · logged this run 0 · open 8
 
 ## Data gaps
 
 - no line posted yet (24): St. Lawrence Saints @ Cornell Big Red, Dallas Crusaders @ Abilene Christian Wildcats, Mitchell Mariners @ New Haven Chargers, Georgia Southern-East Georgia Golden Eagles @ Mercer Bears, Howard Bison @ Charleston Cougars, Central Connecticut Blue Devils @ Fairfield Stags, NJIT Highlanders @ Sacred Heart Pioneers, West Georgia Wolves @ South Carolina Upstate Spartans, Vermont Catamounts @ Hofstra Pride, Le Moyne Dolphins @ Lafayette Leopards, Malone Pioneers @ Kent State Golden Flashes, West Florida Argonauts @ Florida State Seminoles, Maryland Eastern Shore Hawks @ Longwood Lancers, Tarleton State Texans @ Texas Southern Tigers, Grambling Tigers @ Southern Miss Golden Eagles …
-- possession data coverage: 0.978
+- possession data coverage: 0.974
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
