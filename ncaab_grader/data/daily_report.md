@@ -1,11 +1,11 @@
 # NCAA Basketball Model — daily report 2026-11-28
 
-Model ncaab_v1 · PAPER ONLY · run 2026-11-28T20:30:35+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-11-28T20:45:30+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
-**Paper bankroll:** $509.59 (start $500, at risk $10.00) · ¼-Kelly comparison $507.41
-**Season to date (BET tier):** 26-24-0 · flat P/L $+9.59 (+4.0% on risk) · ¼-Kelly P/L $+7.41 · beat close 34%
+**Paper bankroll:** $518.81 (start $500, at risk $0.00) · ¼-Kelly comparison $520.16
+**Season to date (BET tier):** 28-24-0 · flat P/L $+18.81 (+7.4% on risk) · ¼-Kelly P/L $+20.16 · beat close 35%
 
 ## Qualified bets (0)
 
@@ -28,11 +28,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $516.61 · 187-174-0 · logged this run 0 · open 19
+Bankroll $526.47 · 189-174-0 · logged this run 0 · open 17
 
 ## Data gaps
 
 - no line posted yet (30): Azusa Pacific Cougars @ Idaho State Bengals, Lincoln (CA) Oaklanders @ UC Riverside Highlanders, Cal Poly Humboldt Lumberjacks @ Nevada Wolf Pack, Trinity College of Jacksonville Eagles @ Jacksonville Dolphins, Toccoa Falls Eagles @ Middle Tennessee Blue Raiders, St. Lawrence Saints @ Cornell Big Red, Dallas Crusaders @ Abilene Christian Wildcats, Niagara Purple Eagles @ Maine Black Bears, Merrimack Warriors @ Colgate Raiders, Mitchell Mariners @ New Haven Chargers, Radford Highlanders @ UMass Lowell River Hawks, Dartmouth Big Green @ App State Mountaineers, Canisius Golden Griffins @ UIC Flames, Georgia Southern-East Georgia Golden Eagles @ Mercer Bears, North Dakota Fighting Hawks @ Green Bay Phoenix …
-- possession data coverage: 0.987
+- possession data coverage: 0.982
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
