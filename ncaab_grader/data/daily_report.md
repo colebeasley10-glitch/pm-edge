@@ -1,39 +1,18 @@
 # NCAA Basketball Model — daily report 2026-11-28
 
-Model ncaab_v1 · PAPER ONLY · run 2026-11-28T18:15:23+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-11-28T18:30:27+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
 **Paper bankroll:** $509.59 (start $500, at risk $10.00) · ¼-Kelly comparison $507.41
 **Season to date (BET tier):** 26-24-0 · flat P/L $+9.59 (+4.0% on risk) · ¼-Kelly P/L $+7.41 · beat close 34%
 
-## Qualified bets (1)
+## Qualified bets (0)
 
-```
-GAME: Lehigh Mountain Hawks at Pepperdine Waves (neutral)
-TIPOFF: Sat 1:30 PM ET
+None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-SPORTSBOOK LINE: Lehigh Mountain Hawks +9.5 (-110)
-MODEL LINE: Lehigh Mountain Hawks +3
-PROJECTED SCORE: Lehigh Mountain Hawks 73 - Pepperdine Waves 76
+## Watch list (25) — positive EV but not a qualified bet
 
-MODEL COVER PROBABILITY: 56.6%
-BREAK-EVEN PROBABILITY: 52.38%
-EXPECTED ROI: +8.1%
-
-RECOMMENDATION: Lehigh Mountain Hawks +9.5
-MINIMUM ACCEPTABLE PRICE: -125
-SUGGESTED STAKE: $5.00 flat (1% of the $500 start) · ¼-Kelly comparison $10.00
-CONFIDENCE/UNCERTAINTY: MEDIUM — ratings blend prior and this season's games; calibrated win prob 56.6% (backtest-shrunk toward the market)
-FLAGS: neutral site; injuries/lineups not modeled — check before betting
-
-WHY: Model line Lehigh Mountain Hawks +3 vs market +9.5 (+6.5 pts) from opponent-adjusted efficiency and venue.
-LOGGED: 2026-11-28T00:30:30+00:00 · model ncaab_v1
-```
-
-## Watch list (26) — positive EV but not a qualified bet
-
-- Lehigh Mountain Hawks ML +360 (+360) · Lehigh Mountain Hawks at Pepperdine Waves · Sat 1:30 PM ET · EV +11.8% · min +324
 - Stony Brook Seawolves ML -185 (-185) · Delaware Blue Hens at Stony Brook Seawolves · Sat 4:00 PM ET · EV +10.5% · min -230
 - Northern Colorado Bears ML +850 (+850) · Northern Colorado Bears at San Diego Toreros · Sat 4:00 PM ET · EV +7.4% · min +811
 - Ball State Cardinals ML -148 (-148) · Ball State Cardinals at Southern Indiana Screaming Eagles · Sat 2:00 PM ET · EV +4.2% · min -152
@@ -45,6 +24,7 @@ LOGGED: 2026-11-28T00:30:30+00:00 · model ncaab_v1
 - Georgia Southern Eagles ML -115 (-115) · Georgia Southern Eagles at UNC Asheville Bulldogs · Sat 2:00 PM ET · EV +2.6% · min -114
 - Le Moyne Dolphins ML -122 (-122) · Le Moyne Dolphins at Niagara Purple Eagles · Sat 2:00 PM ET · EV +2.2% · min -120
 - Hofstra Pride ML -135 (-135) · Merrimack Warriors at Hofstra Pride · Sat 3:30 PM ET · EV +2.2% · min -133
+- OVER 147.5 (-104) · Troy Trojans at Chattanooga Mocs · Sat 2:00 PM ET · EV +2.1% · min -102
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
