@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-11-28
 
-Model ncaab_v1 · PAPER ONLY · run 2026-11-28T21:54:57+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-11-28T22:00:32+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,7 +11,7 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (12) — positive EV but not a qualified bet
+## Watch list (10) — positive EV but not a qualified bet
 
 - South Dakota State Jackrabbits ML -120 (-120) · South Alabama Jaguars at South Dakota State Jackrabbits · Sat 6:00 PM ET · EV +3.9% · min -122
 - Utah State Aggies ML -155 (-155) · Utah State Aggies at New Mexico Lobos · Sun 2:00 PM ET · EV +3.8% · min -158
@@ -21,9 +21,7 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 - OVER 143.5 (-105) · Drake Bulldogs at North Dakota State Bison · Sat 6:00 PM ET · EV +1.7% · min -102
 - OVER 151.5 (-105) · Bucknell Bison at Pennsylvania Quakers · Sat 6:00 PM ET · EV +1.7% · min -102
 - OVER 151.5 (-105) · VMI Keydets at Richmond Spiders · Sat 6:00 PM ET · EV +1.7% · min -102
-- OVER 151.5 (-105) · Northern Arizona Lumberjacks at Cal State Bakersfield Roadrunners · Sat 5:00 PM ET · EV +1.6% · min -102
 - OVER 145.5 (-105) · Loyola Chicago Ramblers at Massachusetts Minutemen · Sun 1:00 PM ET · EV +1.6% · min -102
-- OVER 139.5 (-105) · UC Irvine Anteaters at Seattle U Redhawks · Sat 5:00 PM ET · EV +1.6% · min -102
 - Creighton Bluejays +4.5 (-109) · Creighton Bluejays at Louisville Cardinals · Sat 10:30 PM ET · EV +1.1% · min -107
 
 ## Home-court spread TEST (paper, own $500 — not bets)
@@ -33,6 +31,6 @@ Bankroll $534.94 · 194-177-0 · logged this run 0 · open 9
 ## Data gaps
 
 - no line posted yet (30): Trinity College of Jacksonville Eagles @ Jacksonville Dolphins, Toccoa Falls Eagles @ Middle Tennessee Blue Raiders, St. Lawrence Saints @ Cornell Big Red, Dallas Crusaders @ Abilene Christian Wildcats, Niagara Purple Eagles @ Maine Black Bears, Merrimack Warriors @ Colgate Raiders, Mitchell Mariners @ New Haven Chargers, Radford Highlanders @ UMass Lowell River Hawks, Dartmouth Big Green @ App State Mountaineers, Canisius Golden Griffins @ UIC Flames, Georgia Southern-East Georgia Golden Eagles @ Mercer Bears, North Dakota Fighting Hawks @ Green Bay Phoenix, Howard Bison @ Charleston Cougars, IU Indianapolis Jaguars @ Tulsa Golden Hurricane, Central Connecticut Blue Devils @ Fairfield Stags …
-- possession data coverage: 0.972
+- possession data coverage: 0.977
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
