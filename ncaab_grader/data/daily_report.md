@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-11-28
 
-Model ncaab_v1 · PAPER ONLY · run 2026-11-28T21:15:26+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-11-28T21:30:30+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -28,11 +28,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $526.47 · 189-174-0 · logged this run 0 · open 17
+Bankroll $534.94 · 194-177-0 · logged this run 0 · open 9
 
 ## Data gaps
 
 - no line posted yet (30): Lincoln (CA) Oaklanders @ UC Riverside Highlanders, Cal Poly Humboldt Lumberjacks @ Nevada Wolf Pack, Trinity College of Jacksonville Eagles @ Jacksonville Dolphins, Toccoa Falls Eagles @ Middle Tennessee Blue Raiders, St. Lawrence Saints @ Cornell Big Red, Dallas Crusaders @ Abilene Christian Wildcats, Niagara Purple Eagles @ Maine Black Bears, Merrimack Warriors @ Colgate Raiders, Mitchell Mariners @ New Haven Chargers, Radford Highlanders @ UMass Lowell River Hawks, Dartmouth Big Green @ App State Mountaineers, Canisius Golden Griffins @ UIC Flames, Georgia Southern-East Georgia Golden Eagles @ Mercer Bears, North Dakota Fighting Hawks @ Green Bay Phoenix, Howard Bison @ Charleston Cougars …
-- possession data coverage: 0.984
+- possession data coverage: 0.972
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
