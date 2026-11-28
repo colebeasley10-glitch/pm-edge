@@ -1,36 +1,80 @@
 # NCAA Basketball Model — daily report 2026-11-28
 
-Model ncaab_v1 · PAPER ONLY · run 2026-11-28T22:45:21+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-11-28T23:00:34+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
-**Paper bankroll:** $518.81 (start $500, at risk $0.00) · ¼-Kelly comparison $520.16
+**Paper bankroll:** $518.81 (start $500, at risk $10.00) · ¼-Kelly comparison $520.16
 **Season to date (BET tier):** 28-24-0 · flat P/L $+18.81 (+7.4% on risk) · ¼-Kelly P/L $+20.16 · beat close 35%
 
-## Qualified bets (0)
+## Qualified bets (2)
 
-None. No game cleared a tested threshold — that's a normal day, not a failure.
+```
+GAME: Drake Bulldogs at North Texas Mean Green (neutral)
+TIPOFF: Sun 4:30 PM ET
 
-## Watch list (10) — positive EV but not a qualified bet
+SPORTSBOOK LINE: North Texas Mean Green -1.5 (+106)
+MODEL LINE: North Texas Mean Green -1.5
+PROJECTED SCORE: Drake Bulldogs 71 - North Texas Mean Green 72
 
-- South Dakota State Jackrabbits ML -120 (-120) · South Alabama Jaguars at South Dakota State Jackrabbits · Sat 6:00 PM ET · EV +3.9% · min -122
+MODEL COVER PROBABILITY: 49.9%
+BREAK-EVEN PROBABILITY: 48.54%
+EXPECTED ROI: +2.9%
+
+RECOMMENDATION: North Texas Mean Green -1.5
+MINIMUM ACCEPTABLE PRICE: +104
+SUGGESTED STAKE: $5.00 flat (1% of the $500 start) · ¼-Kelly comparison $3.36
+CONFIDENCE/UNCERTAINTY: MEDIUM — ratings blend prior and this season's games; calibrated win prob 49.9% (backtest-shrunk toward the market)
+FLAGS: neutral site; injuries/lineups not modeled — check before betting
+
+WHY: Model line North Texas Mean Green -1.5 vs market -1.5 (-0.1 pts) from opponent-adjusted efficiency and venue.
+LOGGED: 2026-11-28T23:00:34+00:00 · model ncaab_v1
+```
+
+```
+GAME: Radford Highlanders at UMass Lowell River Hawks (neutral)
+TIPOFF: Sun 1:00 PM ET
+
+SPORTSBOOK LINE: Radford Highlanders +1.5 (-110)
+MODEL LINE: Radford Highlanders -2
+PROJECTED SCORE: Radford Highlanders 71 - UMass Lowell River Hawks 69
+
+MODEL COVER PROBABILITY: 53.5%
+BREAK-EVEN PROBABILITY: 52.38%
+EXPECTED ROI: +2.1%
+
+RECOMMENDATION: Radford Highlanders +1.5
+MINIMUM ACCEPTABLE PRICE: -110
+SUGGESTED STAKE: $5.00 flat (1% of the $500 start) · ¼-Kelly comparison $2.88
+CONFIDENCE/UNCERTAINTY: MEDIUM — ratings blend prior and this season's games; calibrated win prob 53.5% (backtest-shrunk toward the market)
+FLAGS: neutral site; injuries/lineups not modeled — check before betting
+
+WHY: Model line Radford Highlanders -2 vs market +1.5 (+3.4 pts) from opponent-adjusted efficiency and venue.
+LOGGED: 2026-11-28T23:00:34+00:00 · model ncaab_v1
+```
+
+## Watch list (15) — positive EV but not a qualified bet
+
 - Utah State Aggies ML -155 (-155) · Utah State Aggies at New Mexico Lobos · Sun 2:00 PM ET · EV +3.8% · min -158
+- North Texas Mean Green ML -115 (-115) · Drake Bulldogs at North Texas Mean Green · Sun 4:30 PM ET · EV +3.1% · min -115
 - Army Black Knights ML -355 (-355) · Rider Broncs at Army Black Knights · Sat 7:00 PM ET · EV +2.9% · min -353
 - Loyola Chicago Ramblers ML -115 (-115) · Loyola Chicago Ramblers at Massachusetts Minutemen · Sun 1:00 PM ET · EV +2.7% · min -114
+- OVER 147.5 (-104) · North Dakota Fighting Hawks at Green Bay Phoenix · Sun 2:00 PM ET · EV +2.2% · min -102
 - OVER 149.5 (-104) · Bethune-Cookman Wildcats at San Francisco Dons · Sat 7:00 PM ET · EV +2.1% · min -102
-- OVER 143.5 (-105) · Drake Bulldogs at North Dakota State Bison · Sat 6:00 PM ET · EV +1.7% · min -102
-- OVER 151.5 (-105) · Bucknell Bison at Pennsylvania Quakers · Sat 6:00 PM ET · EV +1.7% · min -102
-- OVER 151.5 (-105) · VMI Keydets at Richmond Spiders · Sat 6:00 PM ET · EV +1.7% · min -102
-- OVER 145.5 (-105) · Loyola Chicago Ramblers at Massachusetts Minutemen · Sun 1:00 PM ET · EV +1.6% · min -102
-- Creighton Bluejays +4.5 (-109) · Creighton Bluejays at Louisville Cardinals · Sat 10:30 PM ET · EV +1.1% · min -107
+- OVER 136.5 (-104) · Canisius Golden Griffins at UIC Flames · Sun 1:30 PM ET · EV +2.0% · min -102
+- OVER 136.5 (-105) · Niagara Purple Eagles at Maine Black Bears · Sun 12:00 PM ET · EV +1.8% · min -102
+- OVER 161.5 (-105) · Queens University Royals at Houston Cougars · Sun 4:00 PM ET · EV +1.7% · min -102
+- OVER 140.5 (-105) · Drake Bulldogs at North Texas Mean Green · Sun 4:30 PM ET · EV +1.7% · min -102
+- OVER 129.5 (-105) · Merrimack Warriors at Colgate Raiders · Sun 12:00 PM ET · EV +1.7% · min -102
+- OVER 144.5 (-105) · Western Carolina Catamounts at Charlotte 49ers · Sun 3:00 PM ET · EV +1.7% · min -102
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $529.94 · 194-178-0 · logged this run 0 · open 8
+Bankroll $534.79 · 195-178-0 · logged this run 2 · open 9
 
 ## Data gaps
 
-- no line posted yet (30): Trinity College of Jacksonville Eagles @ Jacksonville Dolphins, Toccoa Falls Eagles @ Middle Tennessee Blue Raiders, St. Lawrence Saints @ Cornell Big Red, Dallas Crusaders @ Abilene Christian Wildcats, Niagara Purple Eagles @ Maine Black Bears, Merrimack Warriors @ Colgate Raiders, Mitchell Mariners @ New Haven Chargers, Radford Highlanders @ UMass Lowell River Hawks, Dartmouth Big Green @ App State Mountaineers, Canisius Golden Griffins @ UIC Flames, Georgia Southern-East Georgia Golden Eagles @ Mercer Bears, North Dakota Fighting Hawks @ Green Bay Phoenix, Howard Bison @ Charleston Cougars, IU Indianapolis Jaguars @ Tulsa Golden Hurricane, Central Connecticut Blue Devils @ Fairfield Stags …
-- possession data coverage: 0.974
+- no line posted yet (25): Toccoa Falls Eagles @ Middle Tennessee Blue Raiders, St. Lawrence Saints @ Cornell Big Red, Dallas Crusaders @ Abilene Christian Wildcats, Mitchell Mariners @ New Haven Chargers, Georgia Southern-East Georgia Golden Eagles @ Mercer Bears, Howard Bison @ Charleston Cougars, Central Connecticut Blue Devils @ Fairfield Stags, NJIT Highlanders @ Sacred Heart Pioneers, West Georgia Wolves @ South Carolina Upstate Spartans, Vermont Catamounts @ Hofstra Pride, Le Moyne Dolphins @ Lafayette Leopards, Malone Pioneers @ Kent State Golden Flashes, West Florida Argonauts @ Florida State Seminoles, Maryland Eastern Shore Hawks @ Longwood Lancers, Tarleton State Texans @ Texas Southern Tigers …
+- possession data coverage: 0.978
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
