@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-11-28
 
-Model ncaab_v1 · PAPER ONLY · run 2026-11-29T04:15:21+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-11-29T04:30:26+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -97,6 +97,6 @@ Bankroll $514.79 · 195-182-0 · logged this run 0 · open 11
 ## Data gaps
 
 - no line posted yet (5): Mitchell Mariners @ New Haven Chargers, Georgia Southern-East Georgia Golden Eagles @ Mercer Bears, Malone Pioneers @ Kent State Golden Flashes, Arkansas Monticello Boll Weevils @ Alabama State Hornets, Point Skyhawks @ Samford Bulldogs
-- possession data coverage: 0.986
+- possession data coverage: 0.987
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
