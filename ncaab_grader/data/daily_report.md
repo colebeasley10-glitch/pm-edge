@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-11-29
 
-Model ncaab_v1 · PAPER ONLY · run 2026-11-29T18:15:21+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-11-29T18:30:24+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -53,7 +53,7 @@ WHY: Model line North Texas Mean Green -1.5 vs market -1.5 (-0.1 pts) from oppon
 LOGGED: 2026-11-28T23:00:34+00:00 · model ncaab_v1
 ```
 
-## Watch list (17) — positive EV but not a qualified bet
+## Watch list (16) — positive EV but not a qualified bet
 
 - IU Indianapolis Jaguars ML +800 (+800) · IU Indianapolis Jaguars at Tulsa Golden Hurricane · Sun 2:00 PM ET · EV +16.6% · min +695
 - Eastern Washington Eagles ML +700 (+700) · Eastern Washington Eagles at Wyoming Cowboys · Sun 3:00 PM ET · EV +5.0% · min +685
@@ -64,9 +64,9 @@ LOGGED: 2026-11-28T23:00:34+00:00 · model ncaab_v1
 - North Texas Mean Green ML -115 (-115) · Drake Bulldogs at North Texas Mean Green · Sun 4:30 PM ET · EV +3.1% · min -115
 - New Hampshire Wildcats ML -175 (-175) · New Hampshire Wildcats at Holy Cross Crusaders · Sun 2:00 PM ET · EV +2.8% · min -174
 - OVER 147.5 (-104) · North Dakota Fighting Hawks at Green Bay Phoenix · Sun 2:00 PM ET · EV +2.2% · min -102
-- OVER 136.5 (-104) · Canisius Golden Griffins at UIC Flames · Sun 1:30 PM ET · EV +2.0% · min -102
 - OVER 161.5 (-105) · Queens University Royals at Houston Cougars · Sun 4:00 PM ET · EV +1.7% · min -102
 - OVER 140.5 (-105) · Drake Bulldogs at North Texas Mean Green · Sun 4:30 PM ET · EV +1.7% · min -102
+- OVER 144.5 (-105) · Western Carolina Catamounts at Charlotte 49ers · Sun 3:00 PM ET · EV +1.7% · min -102
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
@@ -74,7 +74,7 @@ Bankroll $514.79 · 195-182-0 · logged this run 0 · open 15
 
 ## Data gaps
 
-- no line posted yet (10): Georgia Southern-East Georgia Golden Eagles @ Mercer Bears, Malone Pioneers @ Kent State Golden Flashes, Arkansas Monticello Boll Weevils @ Alabama State Hornets, Point Skyhawks @ Samford Bulldogs, Southwestern Adventist Knights @ Texas A&M-Corpus Christi Islanders, Rider Broncs @ UConn Huskies, Florida A&M Rattlers @ Kennesaw State Owls, Central Penn Knights @ Coppin State Eagles, Hartwick Hawks @ Loyola Maryland Greyhounds, Binghamton Bearcats @ Fairleigh Dickinson Knights
+- no line posted yet (12): Georgia Southern-East Georgia Golden Eagles @ Mercer Bears, Malone Pioneers @ Kent State Golden Flashes, Arkansas Monticello Boll Weevils @ Alabama State Hornets, Point Skyhawks @ Samford Bulldogs, Southwestern Adventist Knights @ Texas A&M-Corpus Christi Islanders, Rider Broncs @ UConn Huskies, Florida A&M Rattlers @ Kennesaw State Owls, Central Penn Knights @ Coppin State Eagles, Hartwick Hawks @ Loyola Maryland Greyhounds, Binghamton Bearcats @ Fairleigh Dickinson Knights, Champion Christian Tigers @ McNeese Cowboys, Southeast Missouri State Redhawks @ Wichita State Shockers
 - possession data coverage: 0.989
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
