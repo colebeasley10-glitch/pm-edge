@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-11-29
 
-Model ncaab_v1 · PAPER ONLY · run 2026-11-29T20:45:26+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-11-29T20:58:36+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -47,7 +47,7 @@ Bankroll $514.79 · 195-182-0 · logged this run 0 · open 16
 
 ## Data gaps
 
-- no line posted yet (11): Arkansas Monticello Boll Weevils @ Alabama State Hornets, Point Skyhawks @ Samford Bulldogs, Southwestern Adventist Knights @ Texas A&M-Corpus Christi Islanders, Florida A&M Rattlers @ Kennesaw State Owls, Central Penn Knights @ Coppin State Eagles, Hartwick Hawks @ Loyola Maryland Greyhounds, Binghamton Bearcats @ Fairleigh Dickinson Knights, Champion Christian Tigers @ McNeese Cowboys, Western Illinois Leathernecks @ Houston Christian Huskies, Peru State PERU STATE @ Kansas City Roos, Chicago State Cougars @ Evansville Purple Aces
+- no line posted yet (10): Point Skyhawks @ Samford Bulldogs, Southwestern Adventist Knights @ Texas A&M-Corpus Christi Islanders, Florida A&M Rattlers @ Kennesaw State Owls, Central Penn Knights @ Coppin State Eagles, Hartwick Hawks @ Loyola Maryland Greyhounds, Binghamton Bearcats @ Fairleigh Dickinson Knights, Champion Christian Tigers @ McNeese Cowboys, Western Illinois Leathernecks @ Houston Christian Huskies, Peru State PERU STATE @ Kansas City Roos, Chicago State Cougars @ Evansville Purple Aces
 - possession data coverage: 0.983
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
