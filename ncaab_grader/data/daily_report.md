@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-11-28
 
-Model ncaab_v1 · PAPER ONLY · run 2026-11-29T03:20:25+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-11-29T03:30:26+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -75,7 +75,7 @@ WHY: Model line Radford Highlanders -2 vs market +1.5 (+3.4 pts) from opponent-a
 LOGGED: 2026-11-28T23:00:34+00:00 · model ncaab_v1
 ```
 
-## Watch list (18) — positive EV but not a qualified bet
+## Watch list (17) — positive EV but not a qualified bet
 
 - Utah State Aggies ML -155 (-155) · Utah State Aggies at New Mexico Lobos · Sun 2:00 PM ET · EV +3.8% · min -158
 - Tarleton State Texans ML -225 (-225) · Tarleton State Texans at Texas Southern Tigers · Sun 4:00 PM ET · EV +3.5% · min -228
@@ -97,6 +97,6 @@ Bankroll $514.79 · 195-182-0 · logged this run 0 · open 11
 ## Data gaps
 
 - no line posted yet (5): Mitchell Mariners @ New Haven Chargers, Georgia Southern-East Georgia Golden Eagles @ Mercer Bears, Malone Pioneers @ Kent State Golden Flashes, Arkansas Monticello Boll Weevils @ Alabama State Hornets, Point Skyhawks @ Samford Bulldogs
-- possession data coverage: 0.983
+- possession data coverage: 0.982
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
