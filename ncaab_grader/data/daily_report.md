@@ -1,13 +1,35 @@
 # NCAA Basketball Model — daily report 2026-11-28
 
-Model ncaab_v1 · PAPER ONLY · run 2026-11-29T00:15:33+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-11-29T00:30:27+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
-**Paper bankroll:** $518.81 (start $500, at risk $10.00) · ¼-Kelly comparison $520.16
+**Paper bankroll:** $518.81 (start $500, at risk $15.00) · ¼-Kelly comparison $520.16
 **Season to date (BET tier):** 28-24-0 · flat P/L $+18.81 (+7.4% on risk) · ¼-Kelly P/L $+20.16 · beat close 35%
 
-## Qualified bets (2)
+## Qualified bets (3)
+
+```
+GAME: West Florida Argonauts at Florida State Seminoles (neutral)
+TIPOFF: Sun 3:00 PM ET
+
+SPORTSBOOK LINE: West Florida Argonauts +28.5 (-110)
+MODEL LINE: West Florida Argonauts +23
+PROJECTED SCORE: West Florida Argonauts 69 - Florida State Seminoles 92
+
+MODEL COVER PROBABILITY: 55.5%
+BREAK-EVEN PROBABILITY: 52.38%
+EXPECTED ROI: +6.0%
+
+RECOMMENDATION: West Florida Argonauts +28.5
+MINIMUM ACCEPTABLE PRICE: -120
+SUGGESTED STAKE: $5.00 flat (1% of the $500 start) · ¼-Kelly comparison $8.30
+CONFIDENCE/UNCERTAINTY: MEDIUM — ratings blend prior and this season's games; calibrated win prob 55.5% (backtest-shrunk toward the market)
+FLAGS: neutral site; team new to D1 / thin history; injuries/lineups not modeled — check before betting
+
+WHY: Model line West Florida Argonauts +23 vs market +28.5 (+5.5 pts) from opponent-adjusted efficiency and venue.
+LOGGED: 2026-11-29T00:30:27+00:00 · model ncaab_v1
+```
 
 ```
 GAME: Drake Bulldogs at North Texas Mean Green (neutral)
@@ -70,11 +92,11 @@ LOGGED: 2026-11-28T23:00:34+00:00 · model ncaab_v1
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $529.79 · 195-179-0 · logged this run 0 · open 8
+Bankroll $524.79 · 195-180-0 · logged this run 1 · open 8
 
 ## Data gaps
 
-- no line posted yet (23): Dallas Crusaders @ Abilene Christian Wildcats, Mitchell Mariners @ New Haven Chargers, Georgia Southern-East Georgia Golden Eagles @ Mercer Bears, Howard Bison @ Charleston Cougars, Central Connecticut Blue Devils @ Fairfield Stags, NJIT Highlanders @ Sacred Heart Pioneers, West Georgia Wolves @ South Carolina Upstate Spartans, Vermont Catamounts @ Hofstra Pride, Le Moyne Dolphins @ Lafayette Leopards, Malone Pioneers @ Kent State Golden Flashes, West Florida Argonauts @ Florida State Seminoles, Maryland Eastern Shore Hawks @ Longwood Lancers, Tarleton State Texans @ Texas Southern Tigers, Grambling Tigers @ Southern Miss Golden Eagles, Arkansas Monticello Boll Weevils @ Alabama State Hornets …
-- possession data coverage: 0.98
+- no line posted yet (18): Dallas Crusaders @ Abilene Christian Wildcats, Mitchell Mariners @ New Haven Chargers, Georgia Southern-East Georgia Golden Eagles @ Mercer Bears, Howard Bison @ Charleston Cougars, NJIT Highlanders @ Sacred Heart Pioneers, West Georgia Wolves @ South Carolina Upstate Spartans, Malone Pioneers @ Kent State Golden Flashes, Tarleton State Texans @ Texas Southern Tigers, Grambling Tigers @ Southern Miss Golden Eagles, Arkansas Monticello Boll Weevils @ Alabama State Hornets, Iona Gaels @ Bryant Bulldogs, Hampton Pirates @ American University Eagles, Point Skyhawks @ Samford Bulldogs, Nicholls Colonels @ Texas State Bobcats, Florida Gulf Coast Eagles @ LSU New Orleans Privateers …
+- possession data coverage: 0.981
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
