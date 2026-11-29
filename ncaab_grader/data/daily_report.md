@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-11-29
 
-Model ncaab_v1 · PAPER ONLY · run 2026-11-29T18:45:24+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-11-29T19:00:32+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -53,20 +53,17 @@ WHY: Model line North Texas Mean Green -1.5 vs market -1.5 (-0.1 pts) from oppon
 LOGGED: 2026-11-28T23:00:34+00:00 · model ncaab_v1
 ```
 
-## Watch list (16) — positive EV but not a qualified bet
+## Watch list (9) — positive EV but not a qualified bet
 
-- IU Indianapolis Jaguars ML +800 (+800) · IU Indianapolis Jaguars at Tulsa Golden Hurricane · Sun 2:00 PM ET · EV +16.6% · min +695
 - Eastern Washington Eagles ML +700 (+700) · Eastern Washington Eagles at Wyoming Cowboys · Sun 3:00 PM ET · EV +5.0% · min +685
-- Utah State Aggies ML -155 (-155) · Utah State Aggies at New Mexico Lobos · Sun 2:00 PM ET · EV +3.8% · min -158
 - Tarleton State Texans ML -225 (-225) · Tarleton State Texans at Texas Southern Tigers · Sun 4:00 PM ET · EV +3.5% · min -228
-- South Carolina Upstate Spartans -1.5 (+107) · West Georgia Wolves at South Carolina Upstate Spartans · Sun 2:00 PM ET · EV +3.2% · min +105
 - Bryant Bulldogs ML -115 (-115) · Iona Gaels at Bryant Bulldogs · Sun 4:00 PM ET · EV +3.1% · min -115
 - North Texas Mean Green ML -115 (-115) · Drake Bulldogs at North Texas Mean Green · Sun 4:30 PM ET · EV +3.1% · min -115
-- New Hampshire Wildcats ML -175 (-175) · New Hampshire Wildcats at Holy Cross Crusaders · Sun 2:00 PM ET · EV +2.8% · min -174
-- OVER 147.5 (-104) · North Dakota Fighting Hawks at Green Bay Phoenix · Sun 2:00 PM ET · EV +2.2% · min -102
 - OVER 161.5 (-105) · Queens University Royals at Houston Cougars · Sun 4:00 PM ET · EV +1.7% · min -102
 - OVER 140.5 (-105) · Drake Bulldogs at North Texas Mean Green · Sun 4:30 PM ET · EV +1.7% · min -102
 - OVER 144.5 (-105) · Western Carolina Catamounts at Charlotte 49ers · Sun 3:00 PM ET · EV +1.7% · min -102
+- South Dakota State Jackrabbits +2.5 (-110) · South Dakota State Jackrabbits at Fresno State Bulldogs · Sun 6:00 PM ET · EV +1.1% · min -108
+- Oklahoma State Cowboys ML -5000 (-5000) · Tennessee State Tigers at Oklahoma State Cowboys · Sun 3:00 PM ET · EV +0.3% · min -2104
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
@@ -74,7 +71,7 @@ Bankroll $514.79 · 195-182-0 · logged this run 0 · open 15
 
 ## Data gaps
 
-- no line posted yet (12): Georgia Southern-East Georgia Golden Eagles @ Mercer Bears, Malone Pioneers @ Kent State Golden Flashes, Arkansas Monticello Boll Weevils @ Alabama State Hornets, Point Skyhawks @ Samford Bulldogs, Southwestern Adventist Knights @ Texas A&M-Corpus Christi Islanders, Rider Broncs @ UConn Huskies, Florida A&M Rattlers @ Kennesaw State Owls, Central Penn Knights @ Coppin State Eagles, Hartwick Hawks @ Loyola Maryland Greyhounds, Binghamton Bearcats @ Fairleigh Dickinson Knights, Champion Christian Tigers @ McNeese Cowboys, Southeast Missouri State Redhawks @ Wichita State Shockers
+- no line posted yet (15): Malone Pioneers @ Kent State Golden Flashes, Arkansas Monticello Boll Weevils @ Alabama State Hornets, Point Skyhawks @ Samford Bulldogs, Southwestern Adventist Knights @ Texas A&M-Corpus Christi Islanders, Rider Broncs @ UConn Huskies, Florida A&M Rattlers @ Kennesaw State Owls, Central Penn Knights @ Coppin State Eagles, Hartwick Hawks @ Loyola Maryland Greyhounds, Binghamton Bearcats @ Fairleigh Dickinson Knights, Champion Christian Tigers @ McNeese Cowboys, Southeast Missouri State Redhawks @ Wichita State Shockers, Washington State Cougars @ Murray State Racers, Western Illinois Leathernecks @ Houston Christian Huskies, Peru State PERU STATE @ Kansas City Roos, Chicago State Cougars @ Evansville Purple Aces
 - possession data coverage: 0.989
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
