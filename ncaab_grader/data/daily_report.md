@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-11-29
 
-Model ncaab_v1 · PAPER ONLY · run 2026-11-29T20:58:36+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-11-29T21:00:30+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -31,12 +31,9 @@ WHY: Model line North Texas Mean Green -1.5 vs market -1.5 (-0.1 pts) from oppon
 LOGGED: 2026-11-28T23:00:34+00:00 · model ncaab_v1
 ```
 
-## Watch list (7) — positive EV but not a qualified bet
+## Watch list (4) — positive EV but not a qualified bet
 
-- Tarleton State Texans ML -225 (-225) · Tarleton State Texans at Texas Southern Tigers · Sun 4:00 PM ET · EV +3.5% · min -228
-- Bryant Bulldogs ML -115 (-115) · Iona Gaels at Bryant Bulldogs · Sun 4:00 PM ET · EV +3.1% · min -115
 - North Texas Mean Green ML -115 (-115) · Drake Bulldogs at North Texas Mean Green · Sun 4:30 PM ET · EV +3.1% · min -115
-- OVER 161.5 (-105) · Queens University Royals at Houston Cougars · Sun 4:00 PM ET · EV +1.7% · min -102
 - OVER 140.5 (-105) · Drake Bulldogs at North Texas Mean Green · Sun 4:30 PM ET · EV +1.7% · min -102
 - OVER 150.5 (-105) · Southeast Missouri State Redhawks at Wichita State Shockers · Mon 7:30 PM ET · EV +1.7% · min -102
 - South Dakota State Jackrabbits +2.5 (-110) · South Dakota State Jackrabbits at Fresno State Bulldogs · Sun 6:00 PM ET · EV +1.1% · min -108
@@ -48,6 +45,6 @@ Bankroll $514.79 · 195-182-0 · logged this run 0 · open 16
 ## Data gaps
 
 - no line posted yet (10): Point Skyhawks @ Samford Bulldogs, Southwestern Adventist Knights @ Texas A&M-Corpus Christi Islanders, Florida A&M Rattlers @ Kennesaw State Owls, Central Penn Knights @ Coppin State Eagles, Hartwick Hawks @ Loyola Maryland Greyhounds, Binghamton Bearcats @ Fairleigh Dickinson Knights, Champion Christian Tigers @ McNeese Cowboys, Western Illinois Leathernecks @ Houston Christian Huskies, Peru State PERU STATE @ Kansas City Roos, Chicago State Cougars @ Evansville Purple Aces
-- possession data coverage: 0.983
+- possession data coverage: 0.985
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
