@@ -1,11 +1,11 @@
 # NCAA Basketball Model — daily report 2026-11-29
 
-Model ncaab_v1 · PAPER ONLY · run 2026-11-29T22:00:29+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-11-29T22:15:22+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
-**Paper bankroll:** $523.36 (start $500, at risk $10.00) · ¼-Kelly comparison $522.78
-**Season to date (BET tier):** 29-24-0 · flat P/L $+23.36 (+9.1% on risk) · ¼-Kelly P/L $+22.78 · beat close 34%
+**Paper bankroll:** $527.91 (start $500, at risk $5.00) · ¼-Kelly comparison $530.33
+**Season to date (BET tier):** 30-24-0 · flat P/L $+27.91 (+10.6% on risk) · ¼-Kelly P/L $+30.33 · beat close 35%
 
 ## Qualified bets (0)
 
@@ -19,11 +19,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $509.79 · 196-184-0 · logged this run 0 · open 13
+Bankroll $509.60 · 197-185-0 · logged this run 0 · open 11
 
 ## Data gaps
 
-- no line posted yet (6): Southwestern Adventist Knights @ Texas A&M-Corpus Christi Islanders, Central Penn Knights @ Coppin State Eagles, Hartwick Hawks @ Loyola Maryland Greyhounds, Champion Christian Tigers @ McNeese Cowboys, Peru State PERU STATE @ Kansas City Roos, Chicago State Cougars @ Evansville Purple Aces
-- possession data coverage: 0.979
+- no line posted yet (5): Southwestern Adventist Knights @ Texas A&M-Corpus Christi Islanders, Central Penn Knights @ Coppin State Eagles, Hartwick Hawks @ Loyola Maryland Greyhounds, Champion Christian Tigers @ McNeese Cowboys, Peru State PERU STATE @ Kansas City Roos
+- possession data coverage: 0.973
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
