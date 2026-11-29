@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-11-29T03:15:41.001616Z",
+ "ran_at": "2026-11-29T03:30:43.151929Z",
  "strategies": {
   "weather": {
    "picks_found": 8,
@@ -22,13 +22,6 @@
      "edge": 0.1329
     },
     {
-     "ticker": "KXHIGHCHI-26NOV29-B48.5",
-     "side": "NO",
-     "ask": 0.65,
-     "fair": 0.7951,
-     "edge": 0.1291
-    },
-    {
      "ticker": "KXHIGHTNOLA-26NOV29-T71",
      "side": "YES",
      "ask": 0.04,
@@ -43,11 +36,18 @@
      "edge": 0.124
     },
     {
-     "ticker": "KXHIGHTEWR-26NOV29-T52",
-     "side": "YES",
-     "ask": 0.01,
-     "fair": 0.116,
-     "edge": 0.1053
+     "ticker": "KXHIGHCHI-26NOV29-B48.5",
+     "side": "NO",
+     "ask": 0.65,
+     "fair": 0.7885,
+     "edge": 0.1225
+    },
+    {
+     "ticker": "KXLOWTMIN-26NOV29-T28",
+     "side": "NO",
+     "ask": 0.24,
+     "fair": 0.3556,
+     "edge": 0.1027
     },
     {
      "ticker": "KXLOWTNOLA-26NOV29-B55.5",
@@ -60,20 +60,128 @@
      "ticker": "KXHIGHTBOS-26NOV29-T51",
      "side": "YES",
      "ask": 0.01,
-     "fair": 0.1083,
-     "edge": 0.0976
+     "fair": 0.1073,
+     "edge": 0.0966
     }
    ],
    "shadow_opened": 0,
    "diag": {
-    "events": 91,
-    "priced": 24,
-    "skipped_far_from_market": 32,
+    "events": 96,
+    "priced": 29,
+    "skipped_far_from_market": 37,
     "skipped_same_day": 44,
     "samples": [
      {
+      "event": "KXLOWTMIN-26NOV29",
+      "note": "KMSP low forecast 29.5\u00b0F \u00b12.6",
+      "model_vs_ask": [
+       [
+        "20\u00b0 or below",
+        0.03,
+        0.01
+       ],
+       [
+        "21\u00b0 to 22\u00b0",
+        0.03,
+        0.02
+       ],
+       [
+        "23\u00b0 to 24\u00b0",
+        0.03,
+        0.02
+       ],
+       [
+        "25\u00b0 to 26\u00b0",
+        0.1,
+        0.04
+       ],
+       [
+        "27\u00b0 to 28\u00b0",
+        0.23,
+        0.18
+       ],
+       [
+        "29\u00b0 or above",
+        0.64,
+        0.87
+       ]
+      ]
+     },
+     {
+      "event": "KXLOWTNYC-26NOV29",
+      "note": "KNYC low forecast 37.9\u00b0F \u00b12.8",
+      "model_vs_ask": [
+       [
+        "36\u00b0 or below",
+        0.31,
+        0.02
+       ],
+       [
+        "37\u00b0 to 38\u00b0",
+        0.28,
+        0.02
+       ],
+       [
+        "39\u00b0 to 40\u00b0",
+        0.24,
+        0.11
+       ],
+       [
+        "41\u00b0 to 42\u00b0",
+        0.13,
+        0.38
+       ],
+       [
+        "43\u00b0 to 44\u00b0",
+        0.04,
+        0.51
+       ],
+       [
+        "45\u00b0 or above",
+        0.03,
+        0.02
+       ]
+      ]
+     },
+     {
+      "event": "KXHIGHPHIL-26NOV29",
+      "note": "KPHL high forecast 54.6\u00b0F \u00b12.3",
+      "model_vs_ask": [
+       [
+        "52\u00b0 or below",
+        0.19,
+        0.01
+       ],
+       [
+        "53\u00b0 to 54\u00b0",
+        0.3,
+        0.02
+       ],
+       [
+        "55\u00b0 to 56\u00b0",
+        0.31,
+        0.15
+       ],
+       [
+        "57\u00b0 to 58\u00b0",
+        0.16,
+        0.58
+       ],
+       [
+        "59\u00b0 to 60\u00b0",
+        0.04,
+        0.32
+       ],
+       [
+        "61\u00b0 or above",
+        0.03,
+        0.02
+       ]
+      ]
+     },
+     {
       "event": "KXLOWTPHIL-26NOV29",
-      "note": "KPHL low forecast 37.7\u00b0F \u00b12.6",
+      "note": "KPHL low forecast 37.8\u00b0F \u00b12.6",
       "model_vs_ask": [
        [
         "29\u00b0 or below",
@@ -97,13 +205,121 @@
        ],
        [
         "36\u00b0 to 37\u00b0",
-        0.27,
+        0.26,
         0.14
        ],
        [
         "38\u00b0 or above",
-        0.53,
-        0.89
+        0.55,
+        0.87
+       ]
+      ]
+     },
+     {
+      "event": "KXLOWTSEA-26NOV29",
+      "note": "KSEA low forecast 42.9\u00b0F \u00b12.4",
+      "model_vs_ask": [
+       [
+        "34\u00b0 or below",
+        0.03,
+        0.01
+       ],
+       [
+        "35\u00b0 to 36\u00b0",
+        0.03,
+        0.01
+       ],
+       [
+        "37\u00b0 to 38\u00b0",
+        0.03,
+        0.03
+       ],
+       [
+        "39\u00b0 to 40\u00b0",
+        0.13,
+        0.02
+       ],
+       [
+        "41\u00b0 to 42\u00b0",
+        0.28,
+        0.53
+       ],
+       [
+        "43\u00b0 or above",
+        0.56,
+        0.61
+       ]
+      ]
+     },
+     {
+      "event": "KXLOWTDC-26NOV29",
+      "note": "KDCA low forecast 38.2\u00b0F \u00b13.2",
+      "model_vs_ask": [
+       [
+        "29\u00b0 or below",
+        0.03,
+        0.01
+       ],
+       [
+        "30\u00b0 to 31\u00b0",
+        0.03,
+        0.02
+       ],
+       [
+        "32\u00b0 to 33\u00b0",
+        0.05,
+        0.02
+       ],
+       [
+        "34\u00b0 to 35\u00b0",
+        0.13,
+        0.05
+       ],
+       [
+        "36\u00b0 to 37\u00b0",
+        0.21,
+        0.31
+       ],
+       [
+        "38\u00b0 or above",
+        0.59,
+        0.71
+       ]
+      ]
+     },
+     {
+      "event": "KXLOWTSFO-26NOV29",
+      "note": "KSFO low forecast 55.3\u00b0F \u00b12.8",
+      "model_vs_ask": [
+       [
+        "50\u00b0 or below",
+        0.05,
+        0.02
+       ],
+       [
+        "51\u00b0 to 52\u00b0",
+        0.12,
+        0.02
+       ],
+       [
+        "53\u00b0 to 54\u00b0",
+        0.23,
+        0.08
+       ],
+       [
+        "55\u00b0 to 56\u00b0",
+        0.27,
+        0.57
+       ],
+       [
+        "57\u00b0 to 58\u00b0",
+        0.2,
+        0.36
+       ],
+       [
+        "59\u00b0 or above",
+        0.13,
+        0.05
        ]
       ]
      },
@@ -144,330 +360,6 @@
       ]
      },
      {
-      "event": "KXLOWTMIN-26NOV29",
-      "note": "KMSP low forecast 29.5\u00b0F \u00b12.6",
-      "model_vs_ask": [
-       [
-        "20\u00b0 or below",
-        0.03,
-        0.01
-       ],
-       [
-        "21\u00b0 to 22\u00b0",
-        0.03,
-        0.02
-       ],
-       [
-        "23\u00b0 to 24\u00b0",
-        0.03,
-        0.02
-       ],
-       [
-        "25\u00b0 to 26\u00b0",
-        0.1,
-        0.04
-       ],
-       [
-        "27\u00b0 to 28\u00b0",
-        0.23,
-        0.18
-       ],
-       [
-        "29\u00b0 or above",
-        0.64,
-        0.88
-       ]
-      ]
-     },
-     {
-      "event": "KXLOWTSEA-26NOV29",
-      "note": "KSEA low forecast 42.8\u00b0F \u00b12.4",
-      "model_vs_ask": [
-       [
-        "34\u00b0 or below",
-        0.03,
-        0.01
-       ],
-       [
-        "35\u00b0 to 36\u00b0",
-        0.03,
-        0.01
-       ],
-       [
-        "37\u00b0 to 38\u00b0",
-        0.03,
-        0.03
-       ],
-       [
-        "39\u00b0 to 40\u00b0",
-        0.13,
-        0.02
-       ],
-       [
-        "41\u00b0 to 42\u00b0",
-        0.28,
-        0.53
-       ],
-       [
-        "43\u00b0 or above",
-        0.55,
-        0.75
-       ]
-      ]
-     },
-     {
-      "event": "KXLOWTNYC-26NOV29",
-      "note": "KNYC low forecast 37.7\u00b0F \u00b12.9",
-      "model_vs_ask": [
-       [
-        "36\u00b0 or below",
-        0.34,
-        0.02
-       ],
-       [
-        "37\u00b0 to 38\u00b0",
-        0.27,
-        0.02
-       ],
-       [
-        "39\u00b0 to 40\u00b0",
-        0.22,
-        0.11
-       ],
-       [
-        "41\u00b0 to 42\u00b0",
-        0.12,
-        0.38
-       ],
-       [
-        "43\u00b0 to 44\u00b0",
-        0.04,
-        0.51
-       ],
-       [
-        "45\u00b0 or above",
-        0.03,
-        0.02
-       ]
-      ]
-     },
-     {
-      "event": "KXLOWTHOU-26NOV29",
-      "note": "KHOU low forecast 52.7\u00b0F \u00b13.2",
-      "model_vs_ask": [
-       [
-        "47\u00b0 or below",
-        0.05,
-        0.02
-       ],
-       [
-        "48\u00b0 to 49\u00b0",
-        0.11,
-        0.11
-       ],
-       [
-        "50\u00b0 to 51\u00b0",
-        0.2,
-        0.3
-       ],
-       [
-        "52\u00b0 to 53\u00b0",
-        0.25,
-        0.39
-       ],
-       [
-        "54\u00b0 to 55\u00b0",
-        0.21,
-        0.15
-       ],
-       [
-        "56\u00b0 or above",
-        0.19,
-        0.05
-       ]
-      ]
-     },
-     {
-      "event": "KXHIGHAUS-26NOV29",
-      "note": "KAUS high forecast 63.6\u00b0F \u00b12.6",
-      "model_vs_ask": [
-       [
-        "61\u00b0 or below",
-        0.21,
-        0.02
-       ],
-       [
-        "62\u00b0 to 63\u00b0",
-        0.28,
-        0.07
-       ],
-       [
-        "64\u00b0 to 65\u00b0",
-        0.28,
-        0.51
-       ],
-       [
-        "66\u00b0 to 67\u00b0",
-        0.16,
-        0.44
-       ],
-       [
-        "68\u00b0 to 69\u00b0",
-        0.05,
-        0.02
-       ],
-       [
-        "70\u00b0 or above",
-        0.03,
-        0.01
-       ]
-      ]
-     },
-     {
-      "event": "KXHIGHTSATX-26NOV29",
-      "note": "KSAT high forecast 63.4\u00b0F \u00b12.6",
-      "model_vs_ask": [
-       [
-        "61\u00b0 or below",
-        0.23,
-        0.02
-       ],
-       [
-        "62\u00b0 to 63\u00b0",
-        0.28,
-        0.07
-       ],
-       [
-        "64\u00b0 to 65\u00b0",
-        0.28,
-        0.56
-       ],
-       [
-        "66\u00b0 to 67\u00b0",
-        0.15,
-        0.39
-       ],
-       [
-        "68\u00b0 to 69\u00b0",
-        0.05,
-        0.02
-       ],
-       [
-        "70\u00b0 or above",
-        0.03,
-        0.01
-       ]
-      ]
-     },
-     {
-      "event": "KXHIGHTDC-26NOV29",
-      "note": "KDCA high forecast 60.0\u00b0F \u00b12.4",
-      "model_vs_ask": [
-       [
-        "56\u00b0 or below",
-        0.07,
-        0.02
-       ],
-       [
-        "57\u00b0 to 58\u00b0",
-        0.19,
-        0.08
-       ],
-       [
-        "59\u00b0 to 60\u00b0",
-        0.32,
-        0.27
-       ],
-       [
-        "61\u00b0 to 62\u00b0",
-        0.27,
-        0.51
-       ],
-       [
-        "63\u00b0 to 64\u00b0",
-        0.12,
-        0.22
-       ],
-       [
-        "65\u00b0 or above",
-        0.03,
-        0.01
-       ]
-      ]
-     },
-     {
-      "event": "KXHIGHTHOU-26NOV29",
-      "note": "KHOU high forecast 69.4\u00b0F \u00b12.7",
-      "model_vs_ask": [
-       [
-        "66\u00b0 or below",
-        0.14,
-        0.02
-       ],
-       [
-        "67\u00b0 to 68\u00b0",
-        0.23,
-        0.07
-       ],
-       [
-        "69\u00b0 to 70\u00b0",
-        0.29,
-        0.44
-       ],
-       [
-        "71\u00b0 to 72\u00b0",
-        0.22,
-        0.5
-       ],
-       [
-        "73\u00b0 to 74\u00b0",
-        0.1,
-        0.05
-       ],
-       [
-        "75\u00b0 or above",
-        0.03,
-        0.01
-       ]
-      ]
-     },
-     {
-      "event": "KXHIGHPHIL-26NOV29",
-      "note": "KPHL high forecast 54.3\u00b0F \u00b12.3",
-      "model_vs_ask": [
-       [
-        "52\u00b0 or below",
-        0.22,
-        0.01
-       ],
-       [
-        "53\u00b0 to 54\u00b0",
-        0.31,
-        0.02
-       ],
-       [
-        "55\u00b0 to 56\u00b0",
-        0.29,
-        0.15
-       ],
-       [
-        "57\u00b0 to 58\u00b0",
-        0.14,
-        0.58
-       ],
-       [
-        "59\u00b0 to 60\u00b0",
-        0.03,
-        0.32
-       ],
-       [
-        "61\u00b0 or above",
-        0.03,
-        0.02
-       ]
-      ]
-     },
-     {
       "event": "KXHIGHDEN-26NOV29",
       "note": "KDEN high forecast 49.4\u00b0F \u00b12.7",
       "model_vs_ask": [
@@ -502,9 +394,117 @@
         0.03
        ]
       ]
+     },
+     {
+      "event": "KXHIGHTNOLA-26NOV29",
+      "note": "KMSY high forecast 72.9\u00b0F \u00b12.5",
+      "model_vs_ask": [
+       [
+        "70\u00b0 or below",
+        0.17,
+        0.04
+       ],
+       [
+        "71\u00b0 to 72\u00b0",
+        0.27,
+        0.1
+       ],
+       [
+        "73\u00b0 to 74\u00b0",
+        0.3,
+        0.35
+       ],
+       [
+        "75\u00b0 to 76\u00b0",
+        0.19,
+        0.44
+       ],
+       [
+        "77\u00b0 to 78\u00b0",
+        0.06,
+        0.18
+       ],
+       [
+        "79\u00b0 or above",
+        0.03,
+        0.01
+       ]
+      ]
+     },
+     {
+      "event": "KXHIGHTSEA-26NOV29",
+      "note": "KSEA high forecast 49.8\u00b0F \u00b12.7",
+      "model_vs_ask": [
+       [
+        "46\u00b0 or below",
+        0.11,
+        0.02
+       ],
+       [
+        "47\u00b0 to 48\u00b0",
+        0.2,
+        0.27
+       ],
+       [
+        "49\u00b0 to 50\u00b0",
+        0.29,
+        0.56
+       ],
+       [
+        "51\u00b0 to 52\u00b0",
+        0.24,
+        0.16
+       ],
+       [
+        "53\u00b0 to 54\u00b0",
+        0.12,
+        0.02
+       ],
+       [
+        "55\u00b0 or above",
+        0.04,
+        0.01
+       ]
+      ]
+     },
+     {
+      "event": "KXHIGHTSFO-26NOV29",
+      "note": "KSFO high forecast 64.9\u00b0F \u00b12.4",
+      "model_vs_ask": [
+       [
+        "61\u00b0 or below",
+        0.07,
+        0.01
+       ],
+       [
+        "62\u00b0 to 63\u00b0",
+        0.2,
+        0.04
+       ],
+       [
+        "64\u00b0 to 65\u00b0",
+        0.32,
+        0.4
+       ],
+       [
+        "66\u00b0 to 67\u00b0",
+        0.27,
+        0.56
+       ],
+       [
+        "68\u00b0 to 69\u00b0",
+        0.11,
+        0.07
+       ],
+       [
+        "70\u00b0 or above",
+        0.03,
+        0.02
+       ]
+      ]
      }
     ],
-    "skipped_yes_bracket": 96
+    "skipped_yes_bracket": 116
    }
   },
   "polymarket": {
@@ -517,32 +517,36 @@
      "ticker": "KXEERSTEDIVGAME-26NOV29VOLEIN-VOL",
      "side": "NO",
      "ask": 0.41,
-     "fair": 0.9885,
-     "edge": 0.5614
+     "fair": 0.986,
+     "edge": 0.5589
     },
     {
      "ticker": "KXNCAAWBGAME-26NOV29FDUMONM-MONM",
      "side": "NO",
-     "ask": 0.17,
+     "ask": 0.21,
      "fair": 0.605,
-     "edge": 0.425
+     "edge": 0.3833
     },
     {
      "ticker": "KXEERSTEDIVGAME-26NOV29VOLEIN-EIN",
      "side": "NO",
      "ask": 0.9,
-     "fair": 0.99,
-     "edge": 0.0836
+     "fair": 0.9865,
+     "edge": 0.0801
     }
    ],
    "shadow_opened": 0,
    "diag": {
     "poly_events": 600,
-    "poly_games": 191,
-    "kalshi_events": 1352,
+    "poly_games": 193,
+    "kalshi_events": 1349,
     "matched": 143,
-    "priced": 271,
+    "priced": 270,
     "best_gaps": [
+     [
+      0.02,
+      "KXNCAAMBGAME-26NOV29UNHHC-HC"
+     ],
      [
       0.015,
       "KXISRPLGAME-26NOV30MNEHBS-MNE"
@@ -554,10 +558,6 @@
      [
       0.01,
       "KXNCAAMBGAME-26NOV29SLUUSF-SLU"
-     ],
-     [
-      0.01,
-      "KXNCAAMBGAME-26NOV29COLGMRMK-COLG"
      ],
      [
       0.005,
@@ -573,7 +573,7 @@
      ],
      [
       0.005,
-      "KXSERIEAGAME-26NOV29SASNAP-NAP"
+      "KXSERIEBGAME-26NOV29MODPAD-PAD"
      ]
     ]
    }
@@ -585,10 +585,10 @@
   },
   "sharp": {
    "picks_found": 4,
-   "opened": 0,
+   "opened": 1,
    "skipped": {
-    "already_holding": 2,
-    "same_game": 2
+    "same_game": 2,
+    "already_holding": 1
    },
    "diag": {
     "skipped_settles_late": 0
@@ -604,8 +604,8 @@
    "diag": {
     "markets_priced": 0,
     "vol": {
-     "BTC-USD": 0.005524699746118105,
-     "ETH-USD": 0.005965442053182712
+     "BTC-USD": 0.005524290703141411,
+     "ETH-USD": 0.005968022310620002
     },
     "best": []
    }
@@ -618,12 +618,12 @@
   "0": "20261027"
  },
  "update": {
-  "marked": 21,
-  "settled": 2
+  "marked": 18,
+  "settled": 0
  },
  "shadow_update": {
   "marked": 9,
-  "settled": 1
+  "settled": 0
  },
  "live_sharp": {
   "enabled": false,
@@ -649,16 +649,16 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 5864,
-   "open": 21,
+   "picks": 5865,
+   "open": 19,
    "won": 3269,
-   "lost": 2574,
-   "pl": -1995.9799999999736,
-   "risked": 58566.93000000032,
-   "clv_sum": -2964.3699999999994,
-   "clv_n": 5779,
-   "roi": -0.034080324852266676,
-   "clv": -0.5129555286381726
+   "lost": 2577,
+   "pl": -2026.389999999973,
+   "risked": 58597.340000000324,
+   "clv_sum": -3045.8699999999994,
+   "clv_n": 5782,
+   "roi": -0.03458160387485101,
+   "clv": -0.5267848495330335
   },
   {
    "strategy": "weather",
