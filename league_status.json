@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-11-29T09:30:41.905922Z",
+ "ran_at": "2026-11-29T09:45:36.395575Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -25,9 +25,9 @@
     {
      "ticker": "KXNCAAWBGAME-26NOV29FDUMONM-MONM",
      "side": "NO",
-     "ask": 0.18,
+     "ask": 0.2,
      "fair": 0.615,
-     "edge": 0.4246
+     "edge": 0.4038
     },
     {
      "ticker": "KXEERSTEDIVGAME-26NOV29VOLEIN-EIN",
@@ -48,13 +48,17 @@
    "diag": {
     "poly_events": 600,
     "poly_games": 206,
-    "kalshi_events": 1316,
-    "matched": 151,
-    "priced": 285,
+    "kalshi_events": 1315,
+    "matched": 154,
+    "priced": 293,
     "best_gaps": [
      [
       0.065,
       "KXESOCCERGAME-26NOV290629OUSMELAS-ELAS"
+     ],
+     [
+      0.025,
+      "KXCS2GAME-26NOV290700SKRDRAMA-DRAMA"
      ],
      [
       0.015,
@@ -63,6 +67,10 @@
      [
       0.015,
       "KXISRPLGAME-26NOV30MNEHBS-MNE"
+     ],
+     [
+      0.01,
+      "KXVALORANTGAME-26NOV291230BJKAPA-APA"
      ],
      [
       0.005,
@@ -75,14 +83,6 @@
      [
       0.005,
       "KXSUPERLIGGAME-26NOV30BESGAL-BES"
-     ],
-     [
-      0.005,
-      "KXSRBSLGAME-26NOV29NPACZV-CZV"
-     ],
-     [
-      0.005,
-      "KXSLGREECEGAME-26NOV29OFILEV-LEV"
      ]
     ]
    }
@@ -94,9 +94,10 @@
   },
   "sharp": {
    "picks_found": 4,
-   "opened": 3,
+   "opened": 1,
    "skipped": {
-    "same_game": 1
+    "same_game": 2,
+    "already_holding": 1
    },
    "diag": {
     "skipped_settles_late": 0
@@ -112,8 +113,8 @@
    "diag": {
     "markets_priced": 0,
     "vol": {
-     "BTC-USD": 0.005595338937099792,
-     "ETH-USD": 0.006093553084566815
+     "BTC-USD": 0.005596758775878237,
+     "ETH-USD": 0.006118733445313118
     },
     "best": []
    }
@@ -126,8 +127,8 @@
   "0": "20261027"
  },
  "update": {
-  "marked": 17,
-  "settled": 3
+  "marked": 20,
+  "settled": 0
  },
  "shadow_update": {
   "marked": 9,
@@ -157,8 +158,8 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 5900,
-   "open": 20,
+   "picks": 5901,
+   "open": 21,
    "won": 3282,
    "lost": 2598,
    "pl": -2143.389999999974,
