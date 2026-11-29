@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-11-29
 
-Model ncaab_v1 · PAPER ONLY · run 2026-11-29T22:45:25+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-11-29T23:00:33+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,19 +11,18 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (3) — positive EV but not a qualified bet
+## Watch list (2) — positive EV but not a qualified bet
 
 - OVER 150.5 (-105) · Southeast Missouri State Redhawks at Wichita State Shockers · Mon 7:30 PM ET · EV +1.7% · min -102
 - OVER 136.5 (-105) · Binghamton Bearcats at Fairleigh Dickinson Knights · Mon 7:00 PM ET · EV +1.6% · min -102
-- South Dakota State Jackrabbits +2.5 (-110) · South Dakota State Jackrabbits at Fresno State Bulldogs · Sun 6:00 PM ET · EV +1.1% · min -108
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $509.60 · 197-185-0 · logged this run 0 · open 11
+Bankroll $509.15 · 198-186-0 · logged this run 1 · open 10
 
 ## Data gaps
 
 - no line posted yet (5): Southwestern Adventist Knights @ Texas A&M-Corpus Christi Islanders, Central Penn Knights @ Coppin State Eagles, Hartwick Hawks @ Loyola Maryland Greyhounds, Champion Christian Tigers @ McNeese Cowboys, Peru State PERU STATE @ Kansas City Roos
-- possession data coverage: 0.973
+- possession data coverage: 0.979
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
