@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-11-28
 
-Model ncaab_v1 · PAPER ONLY · run 2026-11-29T00:45:24+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-11-29T01:00:32+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -96,7 +96,7 @@ Bankroll $524.79 · 195-180-0 · logged this run 0 · open 8
 
 ## Data gaps
 
-- no line posted yet (18): Dallas Crusaders @ Abilene Christian Wildcats, Mitchell Mariners @ New Haven Chargers, Georgia Southern-East Georgia Golden Eagles @ Mercer Bears, Howard Bison @ Charleston Cougars, NJIT Highlanders @ Sacred Heart Pioneers, West Georgia Wolves @ South Carolina Upstate Spartans, Malone Pioneers @ Kent State Golden Flashes, Tarleton State Texans @ Texas Southern Tigers, Grambling Tigers @ Southern Miss Golden Eagles, Arkansas Monticello Boll Weevils @ Alabama State Hornets, Iona Gaels @ Bryant Bulldogs, Hampton Pirates @ American University Eagles, Point Skyhawks @ Samford Bulldogs, Nicholls Colonels @ Texas State Bobcats, Florida Gulf Coast Eagles @ LSU New Orleans Privateers …
-- possession data coverage: 0.981
+- no line posted yet (17): Mitchell Mariners @ New Haven Chargers, Georgia Southern-East Georgia Golden Eagles @ Mercer Bears, Howard Bison @ Charleston Cougars, NJIT Highlanders @ Sacred Heart Pioneers, West Georgia Wolves @ South Carolina Upstate Spartans, Malone Pioneers @ Kent State Golden Flashes, Tarleton State Texans @ Texas Southern Tigers, Grambling Tigers @ Southern Miss Golden Eagles, Arkansas Monticello Boll Weevils @ Alabama State Hornets, Iona Gaels @ Bryant Bulldogs, Hampton Pirates @ American University Eagles, Point Skyhawks @ Samford Bulldogs, Nicholls Colonels @ Texas State Bobcats, Florida Gulf Coast Eagles @ LSU New Orleans Privateers, Lipscomb Bisons @ Ohio State Buckeyes …
+- possession data coverage: 0.987
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
