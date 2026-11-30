@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-11-30
 
-Model ncaab_v1 · PAPER ONLY · run 2026-11-30T19:45:26+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-11-30T20:00:32+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,15 +11,16 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (3) — positive EV but not a qualified bet
+## Watch list (4) — positive EV but not a qualified bet
 
 - OVER 150.5 (-105) · Southeast Missouri State Redhawks at Wichita State Shockers · Mon 7:30 PM ET · EV +1.7% · min -102
 - OVER 136.5 (-105) · Binghamton Bearcats at Fairleigh Dickinson Knights · Mon 7:00 PM ET · EV +1.6% · min -102
+- Iowa Hawkeyes +1.5 (-101) · Iowa Hawkeyes at Purdue Boilermakers · Tue 7:00 PM ET · EV +1.3% · min +100
 - Arizona State Sun Devils ML -6500 (-6500) · Montana Grizzlies at Arizona State Sun Devils · Mon 9:00 PM ET · EV +0.1% · min -2210
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $508.13 · 201-189-0 · logged this run 0 · open 4
+Bankroll $508.13 · 201-189-0 · logged this run 1 · open 5
 
 ## Data gaps
 
