@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-11-30
 
-Model ncaab_v1 · PAPER ONLY · run 2026-11-30T21:15:34+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-11-30T21:30:28+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -29,7 +29,7 @@ Bankroll $508.13 · 201-189-0 · logged this run 0 · open 9
 
 ## Data gaps
 
-- no line posted yet (30): Central Penn Knights @ Coppin State Eagles, Hartwick Hawks @ Loyola Maryland Greyhounds, Champion Christian Tigers @ McNeese Cowboys, Peru State PERU STATE @ Kansas City Roos, Champion Christian Tigers @ Southern Jaguars, Washington Adventist Shock @ North Carolina A&T Aggies, Vassar Brewers @ Bryant Bulldogs, Maine Augusta Moose @ Maine Black Bears, UNC Greensboro Spartans @ VMI Keydets, Carolina University Bruins @ App State Mountaineers, Ecclesia Royals @ Northwestern State Demons, Mercer Bears @ Georgia State Panthers, Furman Paladins @ Troy Trojans, Virginia Lynchburg Dragons @ East Tennessee State Buccaneers, Wofford Terriers @ La Salle Explorers …
+- no line posted yet (30): Central Penn Knights @ Coppin State Eagles, Hartwick Hawks @ Loyola Maryland Greyhounds, Champion Christian Tigers @ McNeese Cowboys, Peru State PERU STATE @ Kansas City Roos, Champion Christian Tigers @ Southern Jaguars, Washington Adventist Shock @ North Carolina A&T Aggies, Vassar Brewers @ Bryant Bulldogs, Maine Augusta Moose @ Maine Black Bears, Carolina University Bruins @ App State Mountaineers, Ecclesia Royals @ Northwestern State Demons, Virginia Lynchburg Dragons @ East Tennessee State Buccaneers, Kutztown Golden Bears @ Pennsylvania Quakers, Alabama A&M Bulldogs @ Chattanooga Mocs, Jacksonville Dolphins @ UCF Knights, Mercyhurst Lakers @ West Virginia Mountaineers …
 - possession data coverage: 0.988
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
