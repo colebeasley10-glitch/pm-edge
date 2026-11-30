@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-11-30
 
-Model ncaab_v1 · PAPER ONLY · run 2026-11-30T20:30:29+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-11-30T20:45:33+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,20 +11,25 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (4) — positive EV but not a qualified bet
+## Watch list (9) — positive EV but not a qualified bet
 
+- Florida Gators ML -175 (-175) · Duke Blue Devils at Florida Gators · Tue 9:30 PM ET · EV +3.7% · min -178
+- Missouri Tigers ML -238 (-238) · Pittsburgh Panthers at Missouri Tigers · Tue 7:00 PM ET · EV +2.3% · min -233
+- OVER 147.5 (-105) · Auburn Tigers at Clemson Tigers · Tue 7:00 PM ET · EV +1.7% · min -102
 - OVER 150.5 (-105) · Southeast Missouri State Redhawks at Wichita State Shockers · Mon 7:30 PM ET · EV +1.7% · min -102
 - OVER 136.5 (-105) · Binghamton Bearcats at Fairleigh Dickinson Knights · Mon 7:00 PM ET · EV +1.6% · min -102
+- OVER 137.5 (-105) · North Alabama Lions at DePaul Blue Demons · Tue 8:00 PM ET · EV +1.6% · min -102
 - Iowa Hawkeyes +1.5 (-101) · Iowa Hawkeyes at Purdue Boilermakers · Tue 7:00 PM ET · EV +1.3% · min +100
+- Tennessee Volunteers ML -258 (-258) · Florida State Seminoles at Tennessee Volunteers · Tue 7:00 PM ET · EV +0.5% · min -237
 - Arizona State Sun Devils ML -6500 (-6500) · Montana Grizzlies at Arizona State Sun Devils · Mon 9:00 PM ET · EV +0.1% · min -2210
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $508.13 · 201-189-0 · logged this run 0 · open 5
+Bankroll $508.13 · 201-189-0 · logged this run 3 · open 8
 
 ## Data gaps
 
-- no line posted yet (30): Central Penn Knights @ Coppin State Eagles, Hartwick Hawks @ Loyola Maryland Greyhounds, Champion Christian Tigers @ McNeese Cowboys, Peru State PERU STATE @ Kansas City Roos, Southern Indiana Screaming Eagles @ West Georgia Wolves, Champion Christian Tigers @ Southern Jaguars, Washington Adventist Shock @ North Carolina A&T Aggies, Boston College Eagles @ Georgia Bulldogs, Vassar Brewers @ Bryant Bulldogs, Maine Augusta Moose @ Maine Black Bears, UNC Greensboro Spartans @ VMI Keydets, Columbia Lions @ St. John's Red Storm, Carolina University Bruins @ App State Mountaineers, Ecclesia Royals @ Northwestern State Demons, Villanova Wildcats @ Temple Owls …
+- no line posted yet (30): Central Penn Knights @ Coppin State Eagles, Hartwick Hawks @ Loyola Maryland Greyhounds, Champion Christian Tigers @ McNeese Cowboys, Peru State PERU STATE @ Kansas City Roos, Champion Christian Tigers @ Southern Jaguars, Washington Adventist Shock @ North Carolina A&T Aggies, Vassar Brewers @ Bryant Bulldogs, Maine Augusta Moose @ Maine Black Bears, UNC Greensboro Spartans @ VMI Keydets, Carolina University Bruins @ App State Mountaineers, Ecclesia Royals @ Northwestern State Demons, Mercer Bears @ Georgia State Panthers, Furman Paladins @ Troy Trojans, Virginia Lynchburg Dragons @ East Tennessee State Buccaneers, Wofford Terriers @ La Salle Explorers …
 - possession data coverage: 0.988
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
