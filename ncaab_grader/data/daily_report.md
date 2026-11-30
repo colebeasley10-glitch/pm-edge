@@ -1,11 +1,11 @@
 # NCAA Basketball Model — daily report 2026-11-29
 
-Model ncaab_v1 · PAPER ONLY · run 2026-11-30T01:45:22+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-11-30T02:00:33+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
-**Paper bankroll:** $527.91 (start $500, at risk $5.00) · ¼-Kelly comparison $530.33
-**Season to date (BET tier):** 30-24-0 · flat P/L $+27.91 (+10.6% on risk) · ¼-Kelly P/L $+30.33 · beat close 35%
+**Paper bankroll:** $522.91 (start $500, at risk $0.00) · ¼-Kelly comparison $526.97
+**Season to date (BET tier):** 30-25-0 · flat P/L $+22.91 (+8.6% on risk) · ¼-Kelly P/L $+26.97 · beat close 35%
 
 ## Qualified bets (0)
 
@@ -24,6 +24,6 @@ Bankroll $508.46 · 200-188-0 · logged this run 0 · open 6
 ## Data gaps
 
 - no line posted yet (5): Southwestern Adventist Knights @ Texas A&M-Corpus Christi Islanders, Central Penn Knights @ Coppin State Eagles, Hartwick Hawks @ Loyola Maryland Greyhounds, Champion Christian Tigers @ McNeese Cowboys, Peru State PERU STATE @ Kansas City Roos
-- possession data coverage: 0.985
+- possession data coverage: 0.986
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
