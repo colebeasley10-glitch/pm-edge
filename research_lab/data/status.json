@@ -20,7 +20,7 @@
   "title": "\ud83e\uddea Research Lab (PAPER) 11/30"
  },
  "last_run": {
-  "at": "2026-12-01T17:02:44.788211Z",
+  "at": "2026-12-01T17:18:03.339154Z",
   "best_price": {
    "compared": 0,
    "new_picks": 0,
@@ -35,14 +35,14 @@
   },
   "book_errors": 0,
   "coles_plays": {
-   "app_props": 10833,
+   "app_props": 11077,
    "apps": {
     "PrizePicks": {
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.prizepicks.com/projections?per_page=2000&single_stat=true&game_mode=pickem",
      "props": null,
      "skipped": {
-      "event_type": 1611,
-      "not_standard": 30325
+      "event_type": 1625,
+      "not_standard": 30611
      },
      "tried": [
       "partner-api.prizepicks.com/projections: 200 but 0 usable",
@@ -52,13 +52,13 @@
     },
     "Sleeper": {
      "error": null,
-     "props": 2966,
+     "props": 2982,
      "tried": null,
      "url": null
     },
     "Underdog": {
      "error": null,
-     "props": 7867,
+     "props": 8095,
      "tried": [
       "api.underdogfantasy.com/beta/v7/over_under_lines: 404",
       "api.underdogfantasy.com/beta/v6/over_under_lines: 426"
@@ -76,17 +76,17 @@
    },
    "closest": [
     "Sleeper Matvei Gridin Over 1.5 Shots On Goal -133 vs fair -128 (-1.9%)",
+    "Sleeper Ryan Leonard Under 0.5 Points +121 vs fair +127 (-2.7%)",
     "Underdog Matvei Gridin Over 1.5 Shots On Goal -137 vs fair -128 (-2.9%)",
     "Sleeper Jarrett Allen Over 8.5 Rebounds -164 vs fair -149 (-3.7%)",
     "Sleeper Aleksander Barkov Over 0.5 Points -164 vs fair -148 (-3.9%)",
     "Sleeper Jack Hughes Over 0.5 Assists -196 vs fair -175 (-3.9%)",
-    "Sleeper Ryan Leonard Under 0.5 Points +118 vs fair +127 (-4.0%)",
-    "Sleeper Matthew Tkachuk Over 2.5 Shots On Goal -104 vs fair +105 (-4.2%)",
-    "Sleeper Maxim Shabanov Under 0.5 Assists -417 vs fair -337 (-4.4%)"
+    "Sleeper Maxim Shabanov Under 0.5 Assists -417 vs fair -337 (-4.4%)",
+    "Sleeper Marco Rossi Under 0.5 Assists -270 vs fair -230 (-4.5%)"
    ],
    "clv_tracked": 1,
    "edges": 0,
-   "matched": 1373,
+   "matched": 1371,
    "new_plays": 0,
    "pushed": 0,
    "settled": 0,
@@ -94,6 +94,7 @@
   },
   "data_failures": [],
   "ev": {
+   "book_offers": 200,
    "books": {
     "credits_today": 6,
     "daily_credits": 6,
@@ -104,8 +105,10 @@
     "taken_at": "2026-12-01T09:02:46.571255Z"
    },
    "errors": [],
-   "games": 0,
-   "picks": 0
+   "games": 24,
+   "kalshi_offers": 30,
+   "picks": 280,
+   "polymarket_offers": 14
   },
   "maker_candidates": {
    "candidates": 0,
@@ -124,32 +127,46 @@
    "settled": 0
   },
   "odds_fam_board": {
-   "arbs_possible": 0,
+   "arbs_possible": 274,
    "bets_graded": 0,
    "clv_scored": 0,
    "props": 1572,
-   "rows": 1572
+   "rows": 1852
   },
   "paper_only": true,
   "pinnacle": {
    "budget": 90,
    "errors": [],
-   "fetched": [],
-   "kalshi_markets": 0,
-   "matched": 0,
-   "note": "no Pinnacle fetch due this round",
-   "pinnacle_games": 0,
-   "requests_today": 42,
-   "samples": [],
-   "skipped": [
-    "football: next in 14 min",
-    "basketball: next in 29 min",
-    "hockey: next in 30 min",
-    "baseball: next in 74 min",
-    "soccer: next in 40 min",
-    "tennis: next in 29 min"
+   "fetched": [
+    "football"
    ],
-   "unmatched": {}
+   "kalshi_markets": 1433,
+   "matched": 146,
+   "ncaaf_lines_saved": 10,
+   "pinnacle_games": 24,
+   "requests_today": 43,
+   "samples": [
+    "no_pinnacle_match: Tennessee Tech vs Youngstown St.: Youngstown St. wins",
+    "no_pinnacle_match: Tennessee Tech vs Youngstown St.: Tennessee Tech wins",
+    "no_pinnacle_match: North Dakota vs Mercer: Mercer wins",
+    "no_pinnacle_match: North Dakota vs Mercer: North Dakota wins",
+    "no_pinnacle_match: Lehigh vs Stephen F. Austin: Stephen F. Austin wins",
+    "no_pinnacle_match: Lehigh vs Stephen F. Austin: Lehigh wins",
+    "no_pinnacle_match: Austin Peay vs Lamar: Lamar wins",
+    "no_pinnacle_match: Austin Peay vs Lamar: Austin Peay wins"
+   ],
+   "skipped": [
+    "basketball: next in 14 min",
+    "hockey: next in 15 min",
+    "baseball: next in 59 min",
+    "soccer: next in 25 min",
+    "tennis: next in 14 min"
+   ],
+   "unmatched": {
+    "no_pinnacle_match": 813,
+    "pinnacle_line_not_offered": 454,
+    "unsupported_market_type": 20
+   }
   },
   "prop_board": {
    "new_plays": 0,
@@ -167,7 +184,7 @@
   "sleeper": {
    "edges": 0,
    "errors": [],
-   "lines": 1610,
+   "lines": 1614,
    "matched_props": 262,
    "unmatched_stats": [
     "anytime_touchdowns",
@@ -224,7 +241,7 @@
     "qualified": 0,
     "reconcile_problems": [],
     "rejected": 0,
-    "scanned": 0,
+    "scanned": 280,
     "settle": {
      "marked": 9,
      "pending": 10,
@@ -239,7 +256,7 @@
     "qualified": 0,
     "reconcile_problems": [],
     "rejected": 0,
-    "scanned": 0,
+    "scanned": 280,
     "settle": {
      "marked": 7,
      "pending": 7,
@@ -248,6 +265,6 @@
    }
   }
  },
- "last_success": "2026-12-01T17:02:44.788211Z",
+ "last_success": "2026-12-01T17:18:03.339154Z",
  "report_sent": "20261031"
 }
