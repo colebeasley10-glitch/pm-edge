@@ -27,12 +27,12 @@
     ]
   },
   "live": {
-    "at": "2026-11-30T23:45:22+00:00",
-    "backtest_waiting": "CFBD history unavailable: RuntimeError: CFBD unavailable and nothing cached: games:2026: HTTPError: 429 Client Error: Too Many Requests for url: https://api.collegefootballdata.com/games?year=2026&cla",
-    "cfbd_unavailable": "RuntimeError: CFBD unavailable and nothing cached: core:2026: HTTPError: 429 Client Error: Too Many Requests for url: https://api.collegefootballdata.com/ratings/core?year=2026",
-    "close_updates": 30,
+    "at": "2026-12-01T00:00:30+00:00",
+    "backtest_waiting": "CFBD history unavailable: RuntimeError: CFBD unavailable and nothing cached: lines:2026:3: ReadTimeout: HTTPSConnectionPool(host='api.collegefootballdata.com', port=443): Read timed out. (read timeout",
+    "cfbd_calls": 1,
+    "close_updates": 60,
     "current_week": 14,
-    "espn_calls": 3,
+    "espn_calls": 0,
     "espn_errors": [],
     "gameday": {
       "close_updates": 0,
@@ -44,10 +44,11 @@
     "games": 902,
     "games_with_lines": 10,
     "lines": 11,
-    "logged": 0,
+    "logged": 30,
     "mode": "live",
     "models": [
-      "scores_v1"
+      "scores_v1",
+      "core_v1"
     ],
     "not_projected": [],
     "season": 2026,
