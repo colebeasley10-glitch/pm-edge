@@ -20,7 +20,7 @@
   "title": "\ud83e\uddea Research Lab (PAPER) 11/30"
  },
  "last_run": {
-  "at": "2026-12-01T18:47:42.295072Z",
+  "at": "2026-12-01T19:02:52.258405Z",
   "best_price": {
    "compared": 0,
    "new_picks": 0,
@@ -35,14 +35,14 @@
   },
   "book_errors": 0,
   "coles_plays": {
-   "app_props": 11800,
+   "app_props": 11477,
    "apps": {
     "PrizePicks": {
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.prizepicks.com/projections?per_page=2000&single_stat=true&game_mode=pickem",
      "props": null,
      "skipped": {
-      "event_type": 1806,
-      "not_standard": 31541
+      "event_type": 1763,
+      "not_standard": 31076
      },
      "tried": [
       "partner-api.prizepicks.com/projections: 200 but 0 usable",
@@ -52,13 +52,13 @@
     },
     "Sleeper": {
      "error": null,
-     "props": 3067,
+     "props": 2945,
      "tried": null,
      "url": null
     },
     "Underdog": {
      "error": null,
-     "props": 8733,
+     "props": 8532,
      "tried": [
       "api.underdogfantasy.com/beta/v7/over_under_lines: 404",
       "api.underdogfantasy.com/beta/v6/over_under_lines: 426"
@@ -75,18 +75,18 @@
     ]
    },
    "closest": [
-    "Sleeper Luke Evangelista Under 0.5 Assists -238 vs fair -223 (-1.9%)",
-    "Sleeper Tyler Seguin Under 0.5 Goals -625 vs fair -525 (-2.6%)",
-    "Sleeper Jack Hughes Over 0.5 Assists -189 vs fair -175 (-2.6%)",
     "Sleeper Matthew Tkachuk Over 2.5 Shots On Goal -101 vs fair +105 (-2.7%)",
-    "Sleeper Wyatt Johnston Over 0.5 Assists -108 vs fair -101 (-3.1%)",
+    "Sleeper Tyler Seguin Under 0.5 Goals -667 vs fair -525 (-3.4%)",
+    "Sleeper Matvei Gridin Over 1.5 Shots On Goal -139 vs fair -128 (-3.6%)",
     "Sleeper Brady Tkachuk Under 0.5 Goals -294 vs fair -255 (-3.8%)",
-    "Sleeper Brayden Schenn Under 0.5 Assists -312 vs fair -268 (-3.9%)",
-    "Underdog Rui Hachimura Over 5.5 Rebounds -137 vs fair -124 (-4.1%)"
+    "Sleeper Luke Evangelista Under 0.5 Assists -256 vs fair -223 (-4.0%)",
+    "Underdog Rui Hachimura Over 5.5 Rebounds -137 vs fair -124 (-4.1%)",
+    "Sleeper Pierre-Luc Dubois Under 0.5 Goals -303 vs fair -258 (-4.2%)",
+    "Sleeper Dyson Daniels Over 5.5 Assists -172 vs fair -153 (-4.3%)"
    ],
    "clv_tracked": 0,
    "edges": 0,
-   "matched": 1319,
+   "matched": 1268,
    "new_plays": 0,
    "pushed": 0,
    "settled": 0,
@@ -94,6 +94,7 @@
   },
   "data_failures": [],
   "ev": {
+   "book_offers": 200,
    "books": {
     "credits_today": 6,
     "daily_credits": 6,
@@ -104,8 +105,10 @@
     "taken_at": "2026-12-01T09:02:46.571255Z"
    },
    "errors": [],
-   "games": 0,
-   "picks": 0
+   "games": 24,
+   "kalshi_offers": 30,
+   "picks": 276,
+   "polymarket_offers": 14
   },
   "maker_candidates": {
    "candidates": 0,
@@ -124,32 +127,46 @@
    "settled": 0
   },
   "odds_fam_board": {
-   "arbs_possible": 0,
+   "arbs_possible": 270,
    "bets_graded": 0,
    "clv_scored": 0,
    "props": 1516,
-   "rows": 1516
+   "rows": 1792
   },
   "paper_only": true,
   "pinnacle": {
    "budget": 90,
    "errors": [],
-   "fetched": [],
-   "kalshi_markets": 0,
-   "matched": 0,
-   "note": "no Pinnacle fetch due this round",
-   "pinnacle_games": 0,
-   "requests_today": 50,
-   "samples": [],
-   "skipped": [
-    "football: next in 14 min",
-    "basketball: next in 45 min",
-    "hockey: next in 59 min",
-    "baseball: next in 89 min",
-    "soccer: next in 119 min",
-    "tennis: next in 285 min"
+   "fetched": [
+    "football"
    ],
-   "unmatched": {}
+   "kalshi_markets": 1433,
+   "matched": 144,
+   "ncaaf_lines_saved": 10,
+   "pinnacle_games": 24,
+   "requests_today": 51,
+   "samples": [
+    "no_pinnacle_match: Tennessee Tech vs Youngstown St.: Youngstown St. wins",
+    "no_pinnacle_match: Tennessee Tech vs Youngstown St.: Tennessee Tech wins",
+    "no_pinnacle_match: North Dakota vs Mercer: Mercer wins",
+    "no_pinnacle_match: North Dakota vs Mercer: North Dakota wins",
+    "no_pinnacle_match: Lehigh vs Stephen F. Austin: Stephen F. Austin wins",
+    "no_pinnacle_match: Lehigh vs Stephen F. Austin: Lehigh wins",
+    "no_pinnacle_match: Austin Peay vs Lamar: Lamar wins",
+    "no_pinnacle_match: Austin Peay vs Lamar: Austin Peay wins"
+   ],
+   "skipped": [
+    "basketball: next in 30 min",
+    "hockey: next in 44 min",
+    "baseball: next in 74 min",
+    "soccer: next in 104 min",
+    "tennis: next in 269 min"
+   ],
+   "unmatched": {
+    "no_pinnacle_match": 813,
+    "pinnacle_line_not_offered": 456,
+    "unsupported_market_type": 20
+   }
   },
   "prop_board": {
    "new_plays": 0,
@@ -167,8 +184,8 @@
   "sleeper": {
    "edges": 0,
    "errors": [],
-   "lines": 1668,
-   "matched_props": 236,
+   "lines": 1529,
+   "matched_props": 204,
    "unmatched_stats": [
     "anytime_touchdowns",
     "assists",
@@ -224,7 +241,7 @@
     "qualified": 0,
     "reconcile_problems": [],
     "rejected": 0,
-    "scanned": 0,
+    "scanned": 276,
     "settle": {
      "marked": 9,
      "pending": 10,
@@ -239,7 +256,7 @@
     "qualified": 0,
     "reconcile_problems": [],
     "rejected": 0,
-    "scanned": 0,
+    "scanned": 276,
     "settle": {
      "marked": 7,
      "pending": 7,
@@ -248,6 +265,6 @@
    }
   }
  },
- "last_success": "2026-12-01T18:47:42.295072Z",
+ "last_success": "2026-12-01T19:02:52.258405Z",
  "report_sent": "20261031"
 }
