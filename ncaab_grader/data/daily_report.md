@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-01
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-01T05:45:29+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-01T06:00:32+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -33,6 +33,6 @@ Bankroll $507.72 · 202-190-0 · logged this run 0 · open 13
 ## Data gaps
 
 - no line posted yet (13): Champion Christian Tigers @ Southern Jaguars, Washington Adventist Shock @ North Carolina A&T Aggies, Vassar Brewers @ Bryant Bulldogs, Maine Augusta Moose @ Maine Black Bears, Carolina University Bruins @ App State Mountaineers, Ecclesia Royals @ Northwestern State Demons, Virginia Lynchburg Dragons @ East Tennessee State Buccaneers, Kutztown Golden Bears @ Pennsylvania Quakers, Winston-Salem State Rams @ William & Mary Tribe, Toccoa Falls Eagles @ North Carolina Central Eagles, Waldorf Warriors @ North Dakota Fighting Hawks, Mount Marty Lancers @ Omaha Mavericks, Loras Duhawks @ Bradley Braves
-- possession data coverage: 0.986
+- possession data coverage: 0.987
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
