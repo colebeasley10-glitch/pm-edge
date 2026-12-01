@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-01
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-01T17:45:33+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-01T18:00:34+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -32,7 +32,7 @@ Bankroll $507.72 · 202-190-0 · logged this run 0 · open 18
 
 ## Data gaps
 
-- no line posted yet (22): Washington Adventist Shock @ North Carolina A&T Aggies, Vassar Brewers @ Bryant Bulldogs, Maine Augusta Moose @ Maine Black Bears, Carolina University Bruins @ App State Mountaineers, Ecclesia Royals @ Northwestern State Demons, Virginia Lynchburg Dragons @ East Tennessee State Buccaneers, Kutztown Golden Bears @ Pennsylvania Quakers, Winston-Salem State Rams @ William & Mary Tribe, Toccoa Falls Eagles @ North Carolina Central Eagles, Waldorf Warriors @ North Dakota Fighting Hawks, Mount Marty Lancers @ Omaha Mavericks, Loras Duhawks @ Bradley Braves, UMBC Retrievers @ Army Black Knights, Bob Jones Bruins @ Gardner-Webb Runnin' Bulldogs, Jackson State Tigers @ Memphis Tigers …
+- no line posted yet (30): Washington Adventist Shock @ North Carolina A&T Aggies, Vassar Brewers @ Bryant Bulldogs, Maine Augusta Moose @ Maine Black Bears, Carolina University Bruins @ App State Mountaineers, Ecclesia Royals @ Northwestern State Demons, Virginia Lynchburg Dragons @ East Tennessee State Buccaneers, Kutztown Golden Bears @ Pennsylvania Quakers, Winston-Salem State Rams @ William & Mary Tribe, Toccoa Falls Eagles @ North Carolina Central Eagles, Waldorf Warriors @ North Dakota Fighting Hawks, Mount Marty Lancers @ Omaha Mavericks, Loras Duhawks @ Bradley Braves, UMBC Retrievers @ Army Black Knights, Bob Jones Bruins @ Gardner-Webb Runnin' Bulldogs, Jackson State Tigers @ Memphis Tigers …
 - possession data coverage: 0.987
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
