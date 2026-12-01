@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-01T12:45:47.533670Z",
+ "ran_at": "2026-12-01T13:00:51.300838Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -47,10 +47,10 @@
    "shadow_opened": 0,
    "diag": {
     "poly_events": 600,
-    "poly_games": 239,
-    "kalshi_events": 1398,
-    "matched": 165,
-    "priced": 306,
+    "poly_games": 241,
+    "kalshi_events": 1395,
+    "matched": 164,
+    "priced": 305,
     "best_gaps": [
      [
       0.05,
@@ -74,15 +74,15 @@
      ],
      [
       0.015,
+      "KXEFLL1GAME-26DEC01OXUSHW-SHW"
+     ],
+     [
+      0.015,
+      "KXEFLL1GAME-26DEC01BRAMKD-MKD"
+     ],
+     [
+      0.015,
       "KXCOPADELREYGAME-26DEC01ALBLPA-ALB"
-     ],
-     [
-      0.01,
-      "KXVALORANTGAME-26DEC031330CGNMIR-MIR"
-     ],
-     [
-      0.01,
-      "KXVALORANTGAME-26DEC030200LFTQTD-QTD"
      ]
     ]
    }
@@ -94,51 +94,81 @@
   },
   "sharp": {
    "picks_found": 4,
-   "opened": 3,
+   "opened": 2,
    "skipped": {
-    "same_game": 1
+    "same_game": 1,
+    "already_holding": 1
    },
    "diag": {
     "skipped_settles_late": 1
    }
   },
   "crypto": {
-   "picks_found": 0,
+   "picks_found": 4,
    "opened": 0,
    "skipped": {},
    "benched": true,
-   "shadow": [],
+   "shadow": [
+    {
+     "ticker": "KXBTCD-26DEC0109-T60799.99",
+     "side": "NO",
+     "ask": 0.12,
+     "fair": 0.2386,
+     "edge": 0.1111
+    },
+    {
+     "ticker": "KXBTCD-26DEC0109-T60899.99",
+     "side": "NO",
+     "ask": 0.21,
+     "fair": 0.3268,
+     "edge": 0.1051
+    },
+    {
+     "ticker": "KXBTCD-26DEC0109-T60699.99",
+     "side": "NO",
+     "ask": 0.07,
+     "fair": 0.1652,
+     "edge": 0.0906
+    },
+    {
+     "ticker": "KXBTCD-26DEC0109-T60999.99",
+     "side": "NO",
+     "ask": 0.33,
+     "fair": 0.4257,
+     "edge": 0.08
+    }
+   ],
    "shadow_opened": 0,
    "diag": {
-    "markets_priced": 120,
+    "markets_priced": 608,
     "vol": {
-     "BTC-USD": 0.00505814119403511,
-     "ETH-USD": 0.0058655217390120315
+     "BTC-USD": 0.005053698932490325,
+     "ETH-USD": 0.005858558043008975
     },
     "best": [
      [
-      0.032,
-      "KXBTCD-26DEC0117-T58749.99"
+      -0.129,
+      "KXBTCD-26DEC0109-T60799.99"
      ],
      [
-      0.03,
-      "KXBTCD-26DEC0117-T58999.99"
+      -0.127,
+      "KXBTCD-26DEC0109-T60899.99"
      ],
      [
-      -0.028,
-      "KXBTCD-26DEC0117-T61249.99"
+      -0.106,
+      "KXBTCD-26DEC0109-T60999.99"
      ],
      [
-      -0.024,
-      "KXBTCD-26DEC0117-T60999.99"
+      -0.105,
+      "KXBTCD-26DEC0109-T60699.99"
      ],
      [
-      0.021,
-      "KXBTCD-26DEC0117-T59249.99"
+      -0.098,
+      "KXETHD-26DEC0109-T1704.99"
      ],
      [
-      -0.021,
-      "KXBTCD-26DEC0117-T60749.99"
+      -0.095,
+      "KXETHD-26DEC0109-T1709.99"
      ]
     ]
    }
@@ -151,12 +181,12 @@
   "0": "20261027"
  },
  "update": {
-  "marked": 19,
-  "settled": 1
+  "marked": 22,
+  "settled": 0
  },
  "shadow_update": {
-  "marked": 7,
-  "settled": 0
+  "marked": 6,
+  "settled": 1
  },
  "live_sharp": {
   "enabled": false,
@@ -182,16 +212,16 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 6195,
-   "open": 23,
-   "won": 3450,
+   "picks": 6197,
+   "open": 24,
+   "won": 3451,
    "lost": 2722,
-   "pl": -2029.2299999999716,
-   "risked": 61862.74000000036,
-   "clv_sum": -3754.27,
-   "clv_n": 6101,
-   "roi": -0.03280213582521498,
-   "clv": -0.6153532207834781
+   "pl": -2015.4799999999716,
+   "risked": 61872.99000000036,
+   "clv_sum": -3695.77,
+   "clv_n": 6102,
+   "roi": -0.03257447231821122,
+   "clv": -0.6056653556211078
   },
   {
    "strategy": "weather",
@@ -250,15 +280,15 @@
   {
    "strategy": "polymarket",
    "picks": 304,
-   "open": 8,
-   "won": 113,
+   "open": 7,
+   "won": 114,
    "lost": 183,
-   "pl": -353.60999999999973,
-   "risked": 3000.5600000000018,
-   "clv_sum": -413.75,
-   "clv_n": 249,
-   "roi": -0.11784800170634799,
-   "clv": -1.6616465863453815
+   "pl": -338.77999999999975,
+   "risked": 3010.730000000002,
+   "clv_sum": -353.25,
+   "clv_n": 250,
+   "roi": -0.1125242050931168,
+   "clv": -1.413
   },
   {
    "strategy": "weather",
