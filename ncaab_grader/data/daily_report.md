@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-11-30
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-01T01:00:36+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-01T01:15:25+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -24,11 +24,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $508.13 · 201-189-0 · logged this run 0 · open 10
+Bankroll $508.13 · 201-189-0 · logged this run 1 · open 11
 
 ## Data gaps
 
-- no line posted yet (29): Champion Christian Tigers @ Southern Jaguars, Washington Adventist Shock @ North Carolina A&T Aggies, Vassar Brewers @ Bryant Bulldogs, Maine Augusta Moose @ Maine Black Bears, Carolina University Bruins @ App State Mountaineers, Ecclesia Royals @ Northwestern State Demons, Virginia Lynchburg Dragons @ East Tennessee State Buccaneers, Kutztown Golden Bears @ Pennsylvania Quakers, Alabama A&M Bulldogs @ Chattanooga Mocs, Jacksonville Dolphins @ UCF Knights, Mercyhurst Lakers @ West Virginia Mountaineers, Winston-Salem State Rams @ William & Mary Tribe, UAlbany Great Danes @ Penn State Nittany Lions, The Citadel Bulldogs @ Charleston Southern Buccaneers, SE Louisiana Lions @ George Washington Revolutionaries …
+- no line posted yet (23): Champion Christian Tigers @ Southern Jaguars, Washington Adventist Shock @ North Carolina A&T Aggies, Vassar Brewers @ Bryant Bulldogs, Maine Augusta Moose @ Maine Black Bears, Carolina University Bruins @ App State Mountaineers, Ecclesia Royals @ Northwestern State Demons, Virginia Lynchburg Dragons @ East Tennessee State Buccaneers, Kutztown Golden Bears @ Pennsylvania Quakers, Alabama A&M Bulldogs @ Chattanooga Mocs, Winston-Salem State Rams @ William & Mary Tribe, The Citadel Bulldogs @ Charleston Southern Buccaneers, SE Louisiana Lions @ George Washington Revolutionaries, Boston University Terriers @ Fordham Rams, Stonehill Skyhawks @ Providence Friars, Toccoa Falls Eagles @ North Carolina Central Eagles …
 - possession data coverage: 0.988
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
