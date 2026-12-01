@@ -12,7 +12,7 @@
    "Today's Plays: 143-81, \u2212$22.31, ROI -1.0%",
    "Today's Plays (-200 to +150): 116-94, +$50.41, ROI +2.4%",
    "Structural: 0 quote-level opportunities, 0 fully executable today",
-   "New paper trades today: 10 \u00b7 fees $0.00 \u00b7 open exposure $150.00",
+   "New paper trades today: 10 \u00b7 fees $0.00 \u00b7 open exposure $160.00",
    "Top rejections: daily_exposure_cap 27, already_holding_market 24, already_holding_event 6",
    "Data: 0 failed fetches today; sportsbook snapshot stale",
    "Records reconciled: yes"
@@ -20,7 +20,7 @@
   "title": "\ud83e\uddea Research Lab (PAPER) 11/30"
  },
  "last_run": {
-  "at": "2026-12-01T09:32:19.425923Z",
+  "at": "2026-12-01T09:47:48.021201Z",
   "best_price": {
    "compared": 0,
    "new_picks": 0,
@@ -35,14 +35,14 @@
   },
   "book_errors": 0,
   "coles_plays": {
-   "app_props": 8979,
+   "app_props": 9006,
    "apps": {
     "PrizePicks": {
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.prizepicks.com/projections?per_page=2000&single_stat=true&game_mode=pickem",
      "props": null,
      "skipped": {
-      "event_type": 822,
-      "not_standard": 26653
+      "event_type": 819,
+      "not_standard": 26885
      },
      "tried": [
       "partner-api.prizepicks.com/projections: 200 but 0 usable",
@@ -52,13 +52,13 @@
     },
     "Sleeper": {
      "error": null,
-     "props": 2262,
+     "props": 2290,
      "tried": null,
      "url": null
     },
     "Underdog": {
      "error": null,
-     "props": 6717,
+     "props": 6716,
      "tried": [
       "api.underdogfantasy.com/beta/v7/over_under_lines: 404",
       "api.underdogfantasy.com/beta/v6/over_under_lines: 426"
@@ -76,17 +76,17 @@
    },
    "closest": [
     "Sleeper Matvei Gridin Over 1.5 Shots On Goal -130 vs fair -128 (-0.8%)",
+    "Sleeper Matthew Tkachuk Over 2.5 Shots On Goal -102 vs fair +104 (-2.8%)",
     "Underdog Matvei Gridin Over 1.5 Shots On Goal -137 vs fair -128 (-2.9%)",
-    "Sleeper Matthew Tkachuk Over 2.5 Shots On Goal -103 vs fair +104 (-3.3%)",
     "Sleeper Josh Hart Over 4.5 Assists -122 vs fair -113 (-3.3%)",
+    "Sleeper Tyler Toffoli Over 1.5 Shots On Goal -172 vs fair -158 (-3.3%)",
     "Underdog Josh Hart Over 4.5 Assists -122 vs fair -113 (-3.4%)",
     "Sleeper Brady Tkachuk Under 0.5 Goals -294 vs fair -258 (-3.5%)",
-    "Sleeper Andrew Copp Under 0.5 Assists -312 vs fair -267 (-4.0%)",
-    "Sleeper Cole Hutson Over 0.5 Assists -127 vs fair -115 (-4.1%)"
+    "Sleeper Andrew Copp Under 0.5 Assists -312 vs fair -267 (-4.0%)"
    ],
    "clv_tracked": 0,
    "edges": 0,
-   "matched": 537,
+   "matched": 539,
    "new_plays": 0,
    "pushed": 0,
    "settled": 0,
@@ -94,6 +94,7 @@
   },
   "data_failures": [],
   "ev": {
+   "book_offers": 240,
    "books": {
     "credits_today": 6,
     "daily_credits": 6,
@@ -104,11 +105,13 @@
     "taken_at": "2026-12-01T09:02:46.571255Z"
    },
    "errors": [],
-   "games": 0,
-   "picks": 0
+   "games": 59,
+   "kalshi_offers": 34,
+   "picks": 372,
+   "polymarket_offers": 74
   },
   "maker_candidates": {
-   "candidates": 0,
+   "candidates": 52,
    "sharp_agrees": 0
   },
   "my_bets": {
@@ -123,42 +126,56 @@
    "settled": 0
   },
   "odds_fam_board": {
-   "arbs_possible": 0,
+   "arbs_possible": 352,
    "bets_graded": 0,
    "clv_scored": 0,
    "props": 694,
-   "rows": 694
+   "rows": 1066
   },
   "paper_only": true,
   "pinnacle": {
    "budget": 90,
    "errors": [],
-   "fetched": [],
-   "kalshi_markets": 0,
-   "matched": 0,
-   "note": "no Pinnacle fetch due this round",
-   "pinnacle_games": 0,
-   "requests_today": 17,
-   "samples": [],
-   "skipped": [
-    "football: next in 15 min",
-    "basketball: next in 15 min",
-    "hockey: next in 105 min",
-    "baseball: next in 0 min",
-    "soccer: next in 120 min",
-    "tennis: next in 105 min"
+   "fetched": [
+    "football",
+    "basketball",
+    "baseball"
    ],
-   "unmatched": {}
+   "kalshi_markets": 2127,
+   "matched": 161,
+   "ncaaf_lines_saved": 10,
+   "pinnacle_games": 62,
+   "requests_today": 20,
+   "samples": [
+    "no_pinnacle_match: Tennessee Tech vs Youngstown St.: Youngstown St. wins",
+    "no_pinnacle_match: Tennessee Tech vs Youngstown St.: Tennessee Tech wins",
+    "no_pinnacle_match: North Dakota vs Mercer: Mercer wins",
+    "no_pinnacle_match: North Dakota vs Mercer: North Dakota wins",
+    "no_pinnacle_match: Lehigh vs Stephen F. Austin: Stephen F. Austin wins",
+    "no_pinnacle_match: Lehigh vs Stephen F. Austin: Lehigh wins",
+    "no_pinnacle_match: Austin Peay vs Lamar: Lamar wins",
+    "no_pinnacle_match: Austin Peay vs Lamar: Austin Peay wins"
+   ],
+   "skipped": [
+    "hockey: next in 90 min",
+    "soccer: next in 104 min",
+    "tennis: next in 89 min"
+   ],
+   "unmatched": {
+    "no_pinnacle_match": 1423,
+    "pinnacle_line_not_offered": 523,
+    "unsupported_market_type": 20
+   }
   },
   "prop_board": {
    "new_plays": 0,
-   "props": 0,
+   "props": 98,
    "pushed": 0,
    "settled": 0
   },
   "reconciled": true,
   "sharp_plays": {
-   "games": 0,
+   "games": 40,
    "new_plays": 0,
    "pushed": 0,
    "settled": 0
@@ -166,7 +183,7 @@
   "sleeper": {
    "edges": 0,
    "errors": [],
-   "lines": 1289,
+   "lines": 1317,
    "matched_props": 98,
    "unmatched_stats": [
     "anytime_touchdowns",
@@ -217,13 +234,13 @@
   "strategies": {
    "EV_FINDER_v2": {
     "filled": 0,
-    "no_fill": 0,
+    "no_fill": 4,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 10,
     "reconcile_problems": [],
-    "rejected": 0,
-    "scanned": 0,
+    "rejected": 6,
+    "scanned": 372,
     "settle": {
      "marked": 9,
      "pending": 10,
@@ -231,14 +248,14 @@
     }
    },
    "EV_FINDER_v3": {
-    "filled": 0,
-    "no_fill": 0,
+    "filled": 1,
+    "no_fill": 2,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 4,
     "reconcile_problems": [],
-    "rejected": 0,
-    "scanned": 0,
+    "rejected": 1,
+    "scanned": 372,
     "settle": {
      "marked": 5,
      "pending": 5,
@@ -247,6 +264,6 @@
    }
   }
  },
- "last_success": "2026-12-01T09:32:19.425923Z",
+ "last_success": "2026-12-01T09:47:48.021201Z",
  "report_sent": "20261031"
 }
