@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-01
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-01T23:15:25+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-01T23:30:30+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -32,7 +32,7 @@ Bankroll $507.72 · 202-190-0 · logged this run 0 · open 23
 
 ## Data gaps
 
-- no line posted yet (30): Carolina University Bruins @ App State Mountaineers, Virginia Lynchburg Dragons @ East Tennessee State Buccaneers, Kutztown Golden Bears @ Pennsylvania Quakers, Winston-Salem State Rams @ William & Mary Tribe, Toccoa Falls Eagles @ North Carolina Central Eagles, Ecclesia Royals @ Northwestern State Demons, Waldorf Warriors @ North Dakota Fighting Hawks, Mount Marty Lancers @ Omaha Mavericks, Loras Duhawks @ Bradley Braves, Bob Jones Bruins @ Gardner-Webb Runnin' Bulldogs, Jackson State Tigers @ Memphis Tigers, Piedmont Lions @ Western Carolina Catamounts, Harvard Crimson @ New Hampshire Wildcats, Maryland Eastern Shore Hawks @ Stony Brook Seawolves, UMass Lowell River Hawks @ Georgetown Hoyas …
+- no line posted yet (30): Virginia Lynchburg Dragons @ East Tennessee State Buccaneers, Kutztown Golden Bears @ Pennsylvania Quakers, Winston-Salem State Rams @ William & Mary Tribe, Toccoa Falls Eagles @ North Carolina Central Eagles, Ecclesia Royals @ Northwestern State Demons, Waldorf Warriors @ North Dakota Fighting Hawks, Mount Marty Lancers @ Omaha Mavericks, Loras Duhawks @ Bradley Braves, Bob Jones Bruins @ Gardner-Webb Runnin' Bulldogs, Jackson State Tigers @ Memphis Tigers, Piedmont Lions @ Western Carolina Catamounts, Harvard Crimson @ New Hampshire Wildcats, Maryland Eastern Shore Hawks @ Stony Brook Seawolves, UMass Lowell River Hawks @ Georgetown Hoyas, Penn State York Nittany Lions @ Towson Tigers …
 - possession data coverage: 0.987
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
