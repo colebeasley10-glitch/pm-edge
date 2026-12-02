@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-01
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-02T04:00:29+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-02T04:15:24+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,12 +11,13 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (15) — positive EV but not a qualified bet
+## Watch list (16) — positive EV but not a qualified bet
 
 - San Francisco Dons ML -108 (-108) · UNLV Rebels at San Francisco Dons · Wed 10:00 PM ET · EV +5.5% · min -114
 - Eastern Michigan Eagles ML -130 (-130) · Massachusetts Minutemen at Eastern Michigan Eagles · Wed 6:30 PM ET · EV +3.9% · min -133
 - Army Black Knights ML -175 (-175) · UMBC Retrievers at Army Black Knights · Wed 11:00 AM ET · EV +3.4% · min -177
 - Louisiana Ragin' Cajuns -1.5 (+110) · Houston Christian Huskies at Louisiana Ragin' Cajuns · Wed 8:00 PM ET · EV +3.4% · min +107
+- High Point Panthers ML -180 (-180) · George Mason Patriots at High Point Panthers · Wed 7:00 PM ET · EV +2.6% · min -178
 - Southern Miss Golden Eagles ML -135 (-135) · Tulane Green Wave at Southern Miss Golden Eagles · Wed 8:30 PM ET · EV +2.3% · min -133
 - Kent State Golden Flashes ML -155 (-155) · Bowling Green Falcons at Kent State Golden Flashes · Wed 7:00 PM ET · EV +2.3% · min -152
 - OVER 155.5 (-104) · West Florida Argonauts at South Florida Bulls · Wed 7:00 PM ET · EV +2.2% · min -102
@@ -24,15 +25,14 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 - OVER 145.5 (-104) · UMBC Retrievers at Army Black Knights · Wed 11:00 AM ET · EV +2.1% · min -102
 - Navy Midshipmen -1.5 (+103) · Navy Midshipmen at NJIT Highlanders · Wed 7:00 PM ET · EV +2.0% · min +103
 - OVER 156.5 (-105) · Coastal Carolina Chanticleers at Queens University Royals · Wed 7:00 PM ET · EV +1.8% · min -102
-- OVER 158.5 (-105) · Cornell Big Red at Long Island University Sharks · Wed 7:00 PM ET · EV +1.7% · min -102
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $529.73 · 211-194-0 · logged this run 0 · open 23
+Bankroll $529.63 · 212-195-0 · logged this run 1 · open 22
 
 ## Data gaps
 
 - no line posted yet (8): Bob Jones Bruins @ Gardner-Webb Runnin' Bulldogs, Piedmont Lions @ Western Carolina Catamounts, Penn State York Nittany Lions @ Towson Tigers, Penn State Scranton Nittany Lions @ Lehigh Mountain Hawks, Trinity College of Jacksonville Eagles @ Stetson Hatters, Randall Saints @ Tarleton State Texans, Haskell Jayhawks @ Tulsa Golden Hurricane, Eastern Oregon Mountaineers @ Gonzaga Bulldogs
-- possession data coverage: 0.979
+- possession data coverage: 0.975
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
