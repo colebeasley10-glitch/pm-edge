@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-01
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-02T02:45:25+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-02T03:00:27+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -28,11 +28,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $525.07 · 209-193-0 · logged this run 2 · open 25
+Bankroll $525.07 · 209-193-0 · logged this run 0 · open 25
 
 ## Data gaps
 
 - no line posted yet (8): Bob Jones Bruins @ Gardner-Webb Runnin' Bulldogs, Piedmont Lions @ Western Carolina Catamounts, Penn State York Nittany Lions @ Towson Tigers, Penn State Scranton Nittany Lions @ Lehigh Mountain Hawks, Trinity College of Jacksonville Eagles @ Stetson Hatters, Randall Saints @ Tarleton State Texans, Haskell Jayhawks @ Tulsa Golden Hurricane, Eastern Oregon Mountaineers @ Gonzaga Bulldogs
-- possession data coverage: 0.966
+- possession data coverage: 0.967
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
