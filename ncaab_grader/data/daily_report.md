@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-01
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-02T00:28:36+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-02T00:30:28+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,10 +11,9 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (13) — positive EV but not a qualified bet
+## Watch list (12) — positive EV but not a qualified bet
 
 - San Francisco Dons ML -108 (-108) · UNLV Rebels at San Francisco Dons · Wed 10:00 PM ET · EV +5.5% · min -114
-- Arkansas Razorbacks ML -110 (-110) · Arkansas Razorbacks at North Carolina Tar Heels · Tue 7:30 PM ET · EV +4.6% · min -114
 - Eastern Michigan Eagles ML -130 (-130) · Massachusetts Minutemen at Eastern Michigan Eagles · Wed 6:30 PM ET · EV +3.9% · min -133
 - Florida Gators ML -175 (-175) · Duke Blue Devils at Florida Gators · Tue 9:30 PM ET · EV +3.7% · min -178
 - Army Black Knights ML -175 (-175) · UMBC Retrievers at Army Black Knights · Wed 11:00 AM ET · EV +3.4% · min -177
@@ -25,6 +24,7 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 - OVER 137.5 (-105) · North Alabama Lions at DePaul Blue Demons · Tue 8:00 PM ET · EV +1.6% · min -102
 - OVER 162.5 (-105) · Mississippi Valley State Delta Devils at Michigan Wolverines · Tue 8:00 PM ET · EV +1.6% · min -102
 - Western Michigan Broncos ML -380 (-380) · Buffalo Bulls at Western Michigan Broncos · Wed 7:00 PM ET · EV +1.1% · min -349
+- DePaul Blue Demons ML -5000 (-5000) · North Alabama Lions at DePaul Blue Demons · Tue 8:00 PM ET · EV +0.2% · min -2086
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
