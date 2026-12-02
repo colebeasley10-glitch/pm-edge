@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-01
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-02T00:15:23+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-02T00:28:36+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -32,7 +32,7 @@ Bankroll $507.72 · 202-190-0 · logged this run 0 · open 24
 
 ## Data gaps
 
-- no line posted yet (30): Toccoa Falls Eagles @ North Carolina Central Eagles, Ecclesia Royals @ Northwestern State Demons, Waldorf Warriors @ North Dakota Fighting Hawks, Mount Marty Lancers @ Omaha Mavericks, Loras Duhawks @ Bradley Braves, Bob Jones Bruins @ Gardner-Webb Runnin' Bulldogs, Jackson State Tigers @ Memphis Tigers, Piedmont Lions @ Western Carolina Catamounts, Harvard Crimson @ New Hampshire Wildcats, Maryland Eastern Shore Hawks @ Stony Brook Seawolves, UMass Lowell River Hawks @ Georgetown Hoyas, Penn State York Nittany Lions @ Towson Tigers, Penn State Scranton Nittany Lions @ Lehigh Mountain Hawks, Winthrop Eagles @ South Carolina State Bulldogs, Trinity College of Jacksonville Eagles @ Stetson Hatters …
-- possession data coverage: 0.987
+- no line posted yet (30): Waldorf Warriors @ North Dakota Fighting Hawks, Mount Marty Lancers @ Omaha Mavericks, Loras Duhawks @ Bradley Braves, Bob Jones Bruins @ Gardner-Webb Runnin' Bulldogs, Jackson State Tigers @ Memphis Tigers, Piedmont Lions @ Western Carolina Catamounts, Harvard Crimson @ New Hampshire Wildcats, Maryland Eastern Shore Hawks @ Stony Brook Seawolves, UMass Lowell River Hawks @ Georgetown Hoyas, Penn State York Nittany Lions @ Towson Tigers, Penn State Scranton Nittany Lions @ Lehigh Mountain Hawks, Winthrop Eagles @ South Carolina State Bulldogs, Trinity College of Jacksonville Eagles @ Stetson Hatters, Coastal Carolina Chanticleers @ Queens University Royals, Loyola Maryland Greyhounds @ Dayton Flyers …
+- possession data coverage: 0.986
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
