@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-02
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-02T22:45:28+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-02T23:00:35+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -32,7 +32,7 @@ Bankroll $529.35 · 213-196-0 · logged this run 0 · open 29
 
 ## Data gaps
 
-- no line posted yet (18): Piedmont Lions @ Western Carolina Catamounts, Penn State York Nittany Lions @ Towson Tigers, Penn State Scranton Nittany Lions @ Lehigh Mountain Hawks, Trinity College of Jacksonville Eagles @ Stetson Hatters, Randall Saints @ Tarleton State Texans, Haskell Jayhawks @ Tulsa Golden Hurricane, Eastern Oregon Mountaineers @ Gonzaga Bulldogs, Princeton Tigers @ Vermont Catamounts, Mitchell Mariners @ Central Connecticut Blue Devils, South Dakota Coyotes @ North Florida Ospreys, Virginia Lynchburg Dragons @ Radford Highlanders, Coppin State Eagles @ VCU Rams, Binghamton Bearcats @ Le Moyne Dolphins, St. Francis (IL) Fighting Saints @ Fordham Rams, Mission Patriots @ Southeast Missouri State Redhawks …
+- no line posted yet (17): Penn State York Nittany Lions @ Towson Tigers, Penn State Scranton Nittany Lions @ Lehigh Mountain Hawks, Trinity College of Jacksonville Eagles @ Stetson Hatters, Randall Saints @ Tarleton State Texans, Haskell Jayhawks @ Tulsa Golden Hurricane, Eastern Oregon Mountaineers @ Gonzaga Bulldogs, Princeton Tigers @ Vermont Catamounts, Mitchell Mariners @ Central Connecticut Blue Devils, South Dakota Coyotes @ North Florida Ospreys, Virginia Lynchburg Dragons @ Radford Highlanders, Coppin State Eagles @ VCU Rams, Binghamton Bearcats @ Le Moyne Dolphins, St. Francis (IL) Fighting Saints @ Fordham Rams, Mission Patriots @ Southeast Missouri State Redhawks, Grambling Tigers @ Howard Bison …
 - possession data coverage: 0.987
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
