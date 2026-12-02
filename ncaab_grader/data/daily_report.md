@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-02
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-02T23:15:23+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-02T23:30:27+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,10 +11,9 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (20) — positive EV but not a qualified bet
+## Watch list (18) — positive EV but not a qualified bet
 
 - San Francisco Dons ML -108 (-108) · UNLV Rebels at San Francisco Dons · Wed 10:00 PM ET · EV +5.5% · min -114
-- Eastern Michigan Eagles ML -130 (-130) · Massachusetts Minutemen at Eastern Michigan Eagles · Wed 6:30 PM ET · EV +3.9% · min -133
 - Louisiana Ragin' Cajuns -1.5 (+110) · Houston Christian Huskies at Louisiana Ragin' Cajuns · Wed 8:00 PM ET · EV +3.4% · min +107
 - High Point Panthers ML -180 (-180) · George Mason Patriots at High Point Panthers · Wed 7:00 PM ET · EV +2.6% · min -178
 - Southern Miss Golden Eagles ML -135 (-135) · Tulane Green Wave at Southern Miss Golden Eagles · Wed 8:30 PM ET · EV +2.3% · min -133
@@ -25,6 +24,7 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 - OVER 141.5 (-105) · UC Davis Aggies at North Dakota State Bison · Thu 8:00 PM ET · EV +1.8% · min -102
 - OVER 156.5 (-105) · Coastal Carolina Chanticleers at Queens University Royals · Wed 7:00 PM ET · EV +1.8% · min -102
 - OVER 147.5 (-105) · UC Santa Barbara Gauchos at Cal State Bakersfield Roadrunners · Thu 9:30 PM ET · EV +1.7% · min -102
+- OVER 158.5 (-105) · Cornell Big Red at Long Island University Sharks · Wed 7:00 PM ET · EV +1.7% · min -102
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
