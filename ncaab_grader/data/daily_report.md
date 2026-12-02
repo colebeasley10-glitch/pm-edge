@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-02
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-02T05:30:31+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-02T05:45:30+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,7 +11,7 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (16) — positive EV but not a qualified bet
+## Watch list (17) — positive EV but not a qualified bet
 
 - San Francisco Dons ML -108 (-108) · UNLV Rebels at San Francisco Dons · Wed 10:00 PM ET · EV +5.5% · min -114
 - Eastern Michigan Eagles ML -130 (-130) · Massachusetts Minutemen at Eastern Michigan Eagles · Wed 6:30 PM ET · EV +3.9% · min -133
@@ -28,11 +28,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $534.35 · 213-195-0 · logged this run 0 · open 21
+Bankroll $529.35 · 213-196-0 · logged this run 1 · open 21
 
 ## Data gaps
 
 - no line posted yet (8): Bob Jones Bruins @ Gardner-Webb Runnin' Bulldogs, Piedmont Lions @ Western Carolina Catamounts, Penn State York Nittany Lions @ Towson Tigers, Penn State Scranton Nittany Lions @ Lehigh Mountain Hawks, Trinity College of Jacksonville Eagles @ Stetson Hatters, Randall Saints @ Tarleton State Texans, Haskell Jayhawks @ Tulsa Golden Hurricane, Eastern Oregon Mountaineers @ Gonzaga Bulldogs
-- possession data coverage: 0.977
+- possession data coverage: 0.976
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
