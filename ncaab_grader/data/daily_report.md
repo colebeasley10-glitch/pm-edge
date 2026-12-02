@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-01
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-02T01:45:25+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-02T02:00:29+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,25 +11,28 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (9) — positive EV but not a qualified bet
+## Watch list (16) — positive EV but not a qualified bet
 
 - San Francisco Dons ML -108 (-108) · UNLV Rebels at San Francisco Dons · Wed 10:00 PM ET · EV +5.5% · min -114
 - Eastern Michigan Eagles ML -130 (-130) · Massachusetts Minutemen at Eastern Michigan Eagles · Wed 6:30 PM ET · EV +3.9% · min -133
 - Florida Gators ML -175 (-175) · Duke Blue Devils at Florida Gators · Tue 9:30 PM ET · EV +3.7% · min -178
 - Army Black Knights ML -175 (-175) · UMBC Retrievers at Army Black Knights · Wed 11:00 AM ET · EV +3.4% · min -177
+- Louisiana Ragin' Cajuns -1.5 (+110) · Houston Christian Huskies at Louisiana Ragin' Cajuns · Wed 8:00 PM ET · EV +3.4% · min +107
 - Southern Miss Golden Eagles ML -135 (-135) · Tulane Green Wave at Southern Miss Golden Eagles · Wed 8:30 PM ET · EV +2.3% · min -133
 - Kent State Golden Flashes ML -155 (-155) · Bowling Green Falcons at Kent State Golden Flashes · Wed 7:00 PM ET · EV +2.3% · min -152
+- OVER 155.5 (-104) · West Florida Argonauts at South Florida Bulls · Wed 7:00 PM ET · EV +2.2% · min -102
 - OVER 155.5 (-104) · UNC Wilmington Seahawks at Marshall Thundering Herd · Wed 7:00 PM ET · EV +2.2% · min -102
 - OVER 145.5 (-104) · UMBC Retrievers at Army Black Knights · Wed 11:00 AM ET · EV +2.1% · min -102
-- Western Michigan Broncos ML -380 (-380) · Buffalo Bulls at Western Michigan Broncos · Wed 7:00 PM ET · EV +1.1% · min -349
+- Navy Midshipmen -1.5 (+103) · Navy Midshipmen at NJIT Highlanders · Wed 7:00 PM ET · EV +2.0% · min +103
+- OVER 156.5 (-105) · Coastal Carolina Chanticleers at Queens University Royals · Wed 7:00 PM ET · EV +1.8% · min -102
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $507.72 · 202-190-0 · logged this run 0 · open 24
+Bankroll $507.67 · 203-191-0 · logged this run 9 · open 31
 
 ## Data gaps
 
-- no line posted yet (30): Bob Jones Bruins @ Gardner-Webb Runnin' Bulldogs, Jackson State Tigers @ Memphis Tigers, Piedmont Lions @ Western Carolina Catamounts, Harvard Crimson @ New Hampshire Wildcats, Maryland Eastern Shore Hawks @ Stony Brook Seawolves, UMass Lowell River Hawks @ Georgetown Hoyas, Penn State York Nittany Lions @ Towson Tigers, Penn State Scranton Nittany Lions @ Lehigh Mountain Hawks, Winthrop Eagles @ South Carolina State Bulldogs, Trinity College of Jacksonville Eagles @ Stetson Hatters, Coastal Carolina Chanticleers @ Queens University Royals, Loyola Maryland Greyhounds @ Dayton Flyers, Georgia Southern Eagles @ South Carolina Upstate Spartans, Bucknell Bison @ Delaware Blue Hens, Navy Midshipmen @ NJIT Highlanders …
-- possession data coverage: 0.986
+- no line posted yet (8): Bob Jones Bruins @ Gardner-Webb Runnin' Bulldogs, Piedmont Lions @ Western Carolina Catamounts, Penn State York Nittany Lions @ Towson Tigers, Penn State Scranton Nittany Lions @ Lehigh Mountain Hawks, Trinity College of Jacksonville Eagles @ Stetson Hatters, Randall Saints @ Tarleton State Texans, Haskell Jayhawks @ Tulsa Golden Hurricane, Eastern Oregon Mountaineers @ Gonzaga Bulldogs
+- possession data coverage: 0.979
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
