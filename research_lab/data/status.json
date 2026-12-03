@@ -20,7 +20,7 @@
   "title": "\ud83e\uddea Research Lab (PAPER) 12/02"
  },
  "last_run": {
-  "at": "2026-12-03T17:47:57.569232Z",
+  "at": "2026-12-03T18:03:05.588962Z",
   "best_price": {
    "compared": 0,
    "new_picks": 0,
@@ -35,14 +35,14 @@
   },
   "book_errors": 0,
   "coles_plays": {
-   "app_props": 13825,
+   "app_props": 13843,
    "apps": {
     "PrizePicks": {
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.prizepicks.com/projections?per_page=2000&single_stat=true&game_mode=pickem",
      "props": null,
      "skipped": {
-      "event_type": 1560,
-      "not_standard": 41990
+      "event_type": 1525,
+      "not_standard": 41559
      },
      "tried": [
       "partner-api.prizepicks.com/projections: 200 but 0 usable",
@@ -52,13 +52,13 @@
     },
     "Sleeper": {
      "error": null,
-     "props": 3038,
+     "props": 3039,
      "tried": null,
      "url": null
     },
     "Underdog": {
      "error": null,
-     "props": 10787,
+     "props": 10804,
      "tried": [
       "api.underdogfantasy.com/beta/v7/over_under_lines: 404",
       "api.underdogfantasy.com/beta/v6/over_under_lines: 426"
@@ -78,15 +78,15 @@
     "Underdog Yegor Sharangovich Over 1.5 Shots On Goal -159 vs fair -153 (-1.6%)",
     "Sleeper Quinton Byfield Under 0.5 Assists -286 vs fair -264 (-2.1%)",
     "Sleeper Brandon Montour Under 0.5 Assists -286 vs fair -258 (-2.7%)",
+    "Underdog Josh Giddey Under 13.5 Points -122 vs fair -114 (-3.0%)",
     "Sleeper Sam Reinhart Under 0.5 Assists -185 vs fair -170 (-3.0%)",
-    "Sleeper Trae Young Under 8.5 Assists -167 vs fair -153 (-3.1%)",
-    "Sleeper Jaylon Tyson Over 4.5 Rebounds -130 vs fair -120 (-3.3%)",
     "Sleeper Macklin Celebrini Under 0.5 Goals -227 vs fair -204 (-3.4%)",
-    "Underdog Ryan Donato Over 1.5 Shots On Goal -106 vs fair +101 (-3.4%)"
+    "Underdog Ryan Donato Over 1.5 Shots On Goal -106 vs fair +101 (-3.4%)",
+    "Sleeper Matty Beniers Under 0.5 Assists -270 vs fair -238 (-3.5%)"
    ],
    "clv_tracked": 0,
    "edges": 0,
-   "matched": 1441,
+   "matched": 1440,
    "new_plays": 0,
    "pushed": 0,
    "settled": 0,
@@ -94,6 +94,7 @@
   },
   "data_failures": [],
   "ev": {
+   "book_offers": 30,
    "books": {
     "credits_today": 6,
     "daily_credits": 6,
@@ -104,11 +105,13 @@
     "taken_at": "2026-12-03T09:02:49.530679Z"
    },
    "errors": [],
-   "games": 0,
-   "picks": 0
+   "games": 24,
+   "kalshi_offers": 4,
+   "picks": 68,
+   "polymarket_offers": 38
   },
   "maker_candidates": {
-   "candidates": 0,
+   "candidates": 24,
    "sharp_agrees": 0
   },
   "my_bets": {
@@ -124,42 +127,54 @@
    "settled": 0
   },
   "odds_fam_board": {
-   "arbs_possible": 0,
+   "arbs_possible": 52,
    "bets_graded": 0,
    "clv_scored": 0,
    "props": 1732,
-   "rows": 1732
+   "rows": 1800
   },
   "paper_only": true,
   "pinnacle": {
    "budget": 90,
    "errors": [],
-   "fetched": [],
-   "kalshi_markets": 0,
-   "matched": 0,
-   "note": "no Pinnacle fetch due this round",
-   "pinnacle_games": 0,
-   "requests_today": 47,
-   "samples": [],
-   "skipped": [
-    "football: next in 15 min",
-    "basketball: next in 0 min",
-    "hockey: next in 90 min",
-    "baseball: next in 0 min",
-    "soccer: next in 150 min",
-    "tennis: next in 345 min"
+   "fetched": [
+    "basketball",
+    "baseball"
    ],
-   "unmatched": {}
+   "kalshi_markets": 470,
+   "matched": 14,
+   "pinnacle_games": 26,
+   "requests_today": 49,
+   "samples": [
+    "no_pinnacle_match: Utah vs Portland: Utah wins",
+    "no_pinnacle_match: Utah vs Portland: Portland wins",
+    "no_pinnacle_match: Philadelphia vs Atlanta: Philadelphia wins",
+    "no_pinnacle_match: Philadelphia vs Atlanta: Atlanta wins",
+    "no_pinnacle_match: San Antonio vs Dallas: San Antonio wins",
+    "no_pinnacle_match: San Antonio vs Dallas: Dallas wins",
+    "no_pinnacle_match: Boston vs Detroit: Boston wins",
+    "no_pinnacle_match: Boston vs Detroit: Detroit wins"
+   ],
+   "skipped": [
+    "football: next in 0 min",
+    "hockey: next in 75 min",
+    "soccer: next in 135 min",
+    "tennis: next in 329 min"
+   ],
+   "unmatched": {
+    "no_pinnacle_match": 400,
+    "pinnacle_line_not_offered": 56
+   }
   },
   "prop_board": {
    "new_plays": 0,
-   "props": 0,
+   "props": 118,
    "pushed": 0,
    "settled": 0
   },
   "reconciled": true,
   "sharp_plays": {
-   "games": 0,
+   "games": 26,
    "new_plays": 0,
    "pushed": 0,
    "settled": 0
@@ -167,7 +182,7 @@
   "sleeper": {
    "edges": 0,
    "errors": [],
-   "lines": 1847,
+   "lines": 1854,
    "matched_props": 154,
    "unmatched_stats": [
     "anytime_touchdowns",
@@ -224,13 +239,13 @@
   "strategies": {
    "EV_FINDER_v2": {
     "filled": 0,
-    "no_fill": 0,
+    "no_fill": 3,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 3,
     "reconcile_problems": [],
-    "rejected": 0,
-    "scanned": 0,
+    "rejected": 2,
+    "scanned": 68,
     "settle": {
      "marked": 15,
      "pending": 16,
@@ -239,13 +254,13 @@
    },
    "EV_FINDER_v3": {
     "filled": 0,
-    "no_fill": 0,
+    "no_fill": 1,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 1,
     "reconcile_problems": [],
     "rejected": 0,
-    "scanned": 0,
+    "scanned": 68,
     "settle": {
      "marked": 6,
      "pending": 6,
@@ -254,6 +269,6 @@
    }
   }
  },
- "last_success": "2026-12-03T17:47:57.569232Z",
+ "last_success": "2026-12-03T18:03:05.588962Z",
  "report_sent": "20261031"
 }
