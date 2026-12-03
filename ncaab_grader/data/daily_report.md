@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-03
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-03T07:15:22+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-03T07:30:34+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -33,6 +33,6 @@ Bankroll $545.41 · 227-206-0 · logged this run 0 · open 7
 ## Data gaps
 
 - no line posted yet (5): Mitchell Mariners @ Central Connecticut Blue Devils, Virginia Lynchburg Dragons @ Radford Highlanders, St. Francis (IL) Fighting Saints @ Fordham Rams, Mission Patriots @ Southeast Missouri State Redhawks, North Central (MN) Rams @ St. Thomas Tommies
-- possession data coverage: 0.987
+- possession data coverage: 0.988
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
