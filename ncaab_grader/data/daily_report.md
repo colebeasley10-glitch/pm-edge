@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-03
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-03T22:45:25+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-03T23:00:36+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,9 +11,8 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (21) — positive EV but not a qualified bet
+## Watch list (19) — positive EV but not a qualified bet
 
-- Princeton Tigers ML -110 (-110) · Princeton Tigers at Vermont Catamounts · Thu 6:00 PM ET · EV +6.6% · min -118
 - Idaho Vandals ML -112 (-112) · Idaho Vandals at Northern Colorado Bears · Thu 8:00 PM ET · EV +4.2% · min -115
 - North Florida Ospreys ML -130 (-130) · South Dakota Coyotes at North Florida Ospreys · Thu 7:00 PM ET · EV +4.0% · min -133
 - UT Rio Grande Valley Vaqueros ML -115 (-115) · UT Rio Grande Valley Vaqueros at Nicholls Colonels · Thu 8:00 PM ET · EV +3.2% · min -116
@@ -25,6 +24,7 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 - OVER 147.5 (-104) · Kansas State Wildcats at Seton Hall Pirates · Fri 7:00 PM ET · EV +2.1% · min -102
 - UC Riverside Highlanders ML +490 (+490) · UC Riverside Highlanders at UC Irvine Anteaters · Thu 10:00 PM ET · EV +2.0% · min +496
 - UConn Huskies ML +205 (+205) · UConn Huskies at Illinois Fighting Illini · Fri 7:00 PM ET · EV +1.8% · min +209
+- OVER 142.5 (-105) · Sacred Heart Pioneers at Marist Red Foxes · Fri 7:00 PM ET · EV +1.8% · min -102
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
@@ -32,7 +32,7 @@ Bankroll $545.41 · 227-206-0 · logged this run 0 · open 11
 
 ## Data gaps
 
-- no line posted yet (15): Mitchell Mariners @ Central Connecticut Blue Devils, Virginia Lynchburg Dragons @ Radford Highlanders, St. Francis (IL) Fighting Saints @ Fordham Rams, Mission Patriots @ Southeast Missouri State Redhawks, North Central (MN) Rams @ St. Thomas Tommies, Jarvis Christian Bulldogs @ Prairie View A&M Panthers, Grambling Tigers @ Tennessee State Tigers, Columbia Lions @ New Haven Chargers, Brown Bears @ Bryant Bulldogs, Wagner Seahawks @ High Point Panthers, Rider Broncs @ Canisius Golden Griffins, Lafayette Leopards @ Fairleigh Dickinson Knights, Augustana (IL) Vikings @ Loyola Chicago Ramblers, Wartburg Knights @ Northern Iowa Panthers, Florida A&M Rattlers @ Norfolk State Spartans
+- no line posted yet (14): Mitchell Mariners @ Central Connecticut Blue Devils, Virginia Lynchburg Dragons @ Radford Highlanders, St. Francis (IL) Fighting Saints @ Fordham Rams, Mission Patriots @ Southeast Missouri State Redhawks, North Central (MN) Rams @ St. Thomas Tommies, Jarvis Christian Bulldogs @ Prairie View A&M Panthers, Grambling Tigers @ Tennessee State Tigers, Columbia Lions @ New Haven Chargers, Brown Bears @ Bryant Bulldogs, Wagner Seahawks @ High Point Panthers, Lafayette Leopards @ Fairleigh Dickinson Knights, Augustana (IL) Vikings @ Loyola Chicago Ramblers, Wartburg Knights @ Northern Iowa Panthers, Florida A&M Rattlers @ Norfolk State Spartans
 - possession data coverage: 0.988
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
