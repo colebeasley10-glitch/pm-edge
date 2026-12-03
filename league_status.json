@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-03T11:45:44.245474Z",
+ "ran_at": "2026-12-03T12:00:49.761406Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -54,10 +54,10 @@
    "shadow_opened": 0,
    "diag": {
     "poly_events": 600,
-    "poly_games": 214,
-    "kalshi_events": 1746,
-    "matched": 165,
-    "priced": 301,
+    "poly_games": 221,
+    "kalshi_events": 1743,
+    "matched": 169,
+    "priced": 313,
     "best_gaps": [
      [
       0.135,
@@ -81,15 +81,15 @@
      ],
      [
       0.015,
+      "KXSAUDIPLGAME-26DEC03SHAITT-ITT"
+     ],
+     [
+      0.015,
+      "KXNCAAWBGAME-26DEC03CLEMUK-CLEM"
+     ],
+     [
+      0.015,
       "KXNCAAMBGAME-26DEC03IDSTSUU-IDST"
-     ],
-     [
-      0.015,
-      "KXDOTA2GAME-26DEC030930LGDLIQUID-LIQUID"
-     ],
-     [
-      0.015,
-      "KXCS2GAME-26DEC031700LOWTDP-LOW"
      ]
     ]
    }
@@ -101,29 +101,80 @@
   },
   "sharp": {
    "picks_found": 4,
-   "opened": 1,
-   "skipped": {
-    "already_holding": 2,
-    "same_game": 1
-   },
+   "opened": 4,
+   "skipped": {},
    "diag": {
     "skipped_settles_late": 0
    }
   },
   "crypto": {
-   "picks_found": 0,
+   "picks_found": 4,
    "opened": 0,
    "skipped": {},
    "benched": true,
-   "shadow": [],
-   "shadow_opened": 0,
-   "diag": {
-    "markets_priced": 0,
-    "vol": {
-     "BTC-USD": 0.008806441115450378,
-     "ETH-USD": 0.00788278088029786
+   "shadow": [
+    {
+     "ticker": "KXBTCD-26DEC0317-T50249.99",
+     "side": "YES",
+     "ask": 0.81,
+     "fair": 0.8868,
+     "edge": 0.066
     },
-    "best": []
+    {
+     "ticker": "KXBTCD-26DEC0317-T50499.99",
+     "side": "YES",
+     "ask": 0.78,
+     "fair": 0.8571,
+     "edge": 0.0646
+    },
+    {
+     "ticker": "KXBTCD-26DEC0317-T49999.99",
+     "side": "YES",
+     "ask": 0.84,
+     "fair": 0.9119,
+     "edge": 0.0619
+    },
+    {
+     "ticker": "KXBTCD-26DEC0317-T50749.99",
+     "side": "YES",
+     "ask": 0.75,
+     "fair": 0.8227,
+     "edge": 0.0588
+    }
+   ],
+   "shadow_opened": 3,
+   "diag": {
+    "markets_priced": 608,
+    "vol": {
+     "BTC-USD": 0.00882434675418471,
+     "ETH-USD": 0.00786014778971033
+    },
+    "best": [
+     [
+      -0.26,
+      "KXETHD-26DEC0308-T1644.99"
+     ],
+     [
+      -0.24,
+      "KXETHD-26DEC0308-T1649.99"
+     ],
+     [
+      -0.24,
+      "KXETHD-26DEC0308-T1669.99"
+     ],
+     [
+      -0.21,
+      "KXETHD-26DEC0308-T1654.99"
+     ],
+     [
+      -0.16,
+      "KXETHD-26DEC0308-T1639.99"
+     ],
+     [
+      -0.16,
+      "KXETHD-26DEC0308-T1659.99"
+     ]
+    ]
    }
   }
  },
@@ -138,8 +189,8 @@
   "settled": 0
  },
  "shadow_update": {
-  "marked": 15,
-  "settled": 0
+  "marked": 13,
+  "settled": 1
  },
  "live_sharp": {
   "enabled": false,
@@ -165,16 +216,16 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 6519,
-   "open": 22,
-   "won": 3637,
+   "picks": 6523,
+   "open": 25,
+   "won": 3638,
    "lost": 2860,
-   "pl": -2092.019999999963,
-   "risked": 65110.53000000034,
-   "clv_sum": -3801.6100000000006,
-   "clv_n": 6420,
-   "roi": -0.03213028676006711,
-   "clv": -0.5921510903426792
+   "pl": -2081.049999999963,
+   "risked": 65120.56000000034,
+   "clv_sum": -3767.6100000000006,
+   "clv_n": 6421,
+   "roi": -0.03195688120618054,
+   "clv": -0.5867637439651145
   },
   {
    "strategy": "weather",
@@ -219,8 +270,8 @@
  "shadow_standings": [
   {
    "strategy": "crypto",
-   "picks": 549,
-   "open": 1,
+   "picks": 552,
+   "open": 4,
    "won": 74,
    "lost": 474,
    "pl": -683.2499999999964,
@@ -233,15 +284,15 @@
   {
    "strategy": "polymarket",
    "picks": 327,
-   "open": 14,
+   "open": 13,
    "won": 123,
-   "lost": 190,
-   "pl": -308.3799999999998,
-   "risked": 3171.930000000001,
-   "clv_sum": -192.5,
-   "clv_n": 265,
-   "roi": -0.09722156541916112,
-   "clv": -0.7264150943396226
+   "lost": 191,
+   "pl": -318.9599999999998,
+   "risked": 3182.510000000001,
+   "clv_sum": -198.0,
+   "clv_n": 266,
+   "roi": -0.10022278013266249,
+   "clv": -0.7443609022556391
   },
   {
    "strategy": "weather",
