@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-02
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-03T04:00:41+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-03T04:15:28+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -21,18 +21,18 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 - UC Riverside Highlanders ML +490 (+490) · UC Riverside Highlanders at UC Irvine Anteaters · Thu 10:00 PM ET · EV +2.0% · min +496
 - OVER 141.5 (-105) · UC Davis Aggies at North Dakota State Bison · Thu 8:00 PM ET · EV +1.8% · min -102
 - OVER 137.5 (-105) · Princeton Tigers at Vermont Catamounts · Thu 6:00 PM ET · EV +1.7% · min -102
-- OVER 147.5 (-105) · UC Santa Barbara Gauchos at Cal State Bakersfield Roadrunners · Thu 9:30 PM ET · EV +1.7% · min -102
 - Washington State Cougars ML -120 (-120) · Washington State Cougars at Southern Illinois Salukis · Thu 8:00 PM ET · EV +1.7% · min -117
+- OVER 147.5 (-105) · UC Santa Barbara Gauchos at Cal State Bakersfield Roadrunners · Thu 9:30 PM ET · EV +1.7% · min -102
 - OVER 149.5 (-105) · Washington State Cougars at Southern Illinois Salukis · Thu 8:00 PM ET · EV +1.7% · min -102
 - OVER 159.5 (-105) · Missouri State Bears at Arkansas State Red Wolves · Thu 8:00 PM ET · EV +1.6% · min -102
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $526.30 · 223-206-0 · logged this run 1 · open 10
+Bankroll $526.30 · 223-206-0 · logged this run 0 · open 10
 
 ## Data gaps
 
 - no line posted yet (5): Mitchell Mariners @ Central Connecticut Blue Devils, Virginia Lynchburg Dragons @ Radford Highlanders, St. Francis (IL) Fighting Saints @ Fordham Rams, Mission Patriots @ Southeast Missouri State Redhawks, North Central (MN) Rams @ St. Thomas Tommies
-- possession data coverage: 0.977
+- possession data coverage: 0.979
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
