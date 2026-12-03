@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-02
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-03T04:30:25+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-03T04:45:24+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,8 +11,10 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (13) — positive EV but not a qualified bet
+## Watch list (15) — positive EV but not a qualified bet
 
+- Princeton Tigers ML -110 (-110) · Princeton Tigers at Vermont Catamounts · Thu 6:00 PM ET · EV +6.6% · min -118
+- Idaho Vandals ML -112 (-112) · Idaho Vandals at Northern Colorado Bears · Thu 8:00 PM ET · EV +4.2% · min -115
 - North Florida Ospreys ML -130 (-130) · South Dakota Coyotes at North Florida Ospreys · Thu 7:00 PM ET · EV +4.0% · min -133
 - UT Rio Grande Valley Vaqueros ML -115 (-115) · UT Rio Grande Valley Vaqueros at Nicholls Colonels · Thu 8:00 PM ET · EV +3.2% · min -116
 - Northern Arizona Lumberjacks ML -135 (-135) · Montana Grizzlies at Northern Arizona Lumberjacks · Thu 8:00 PM ET · EV +2.9% · min -135
@@ -23,16 +25,14 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 - OVER 137.5 (-105) · Princeton Tigers at Vermont Catamounts · Thu 6:00 PM ET · EV +1.7% · min -102
 - Washington State Cougars ML -120 (-120) · Washington State Cougars at Southern Illinois Salukis · Thu 8:00 PM ET · EV +1.7% · min -117
 - OVER 147.5 (-105) · UC Santa Barbara Gauchos at Cal State Bakersfield Roadrunners · Thu 9:30 PM ET · EV +1.7% · min -102
-- OVER 149.5 (-105) · Washington State Cougars at Southern Illinois Salukis · Thu 8:00 PM ET · EV +1.7% · min -102
-- OVER 159.5 (-105) · Missouri State Bears at Arkansas State Red Wolves · Thu 8:00 PM ET · EV +1.6% · min -102
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $526.30 · 223-206-0 · logged this run 0 · open 10
+Bankroll $535.20 · 225-206-0 · logged this run 1 · open 9
 
 ## Data gaps
 
 - no line posted yet (5): Mitchell Mariners @ Central Connecticut Blue Devils, Virginia Lynchburg Dragons @ Radford Highlanders, St. Francis (IL) Fighting Saints @ Fordham Rams, Mission Patriots @ Southeast Missouri State Redhawks, North Central (MN) Rams @ St. Thomas Tommies
-- possession data coverage: 0.979
+- possession data coverage: 0.977
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
