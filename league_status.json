@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-03T10:15:42.266814Z",
+ "ran_at": "2026-12-03T10:30:46.890291Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -17,7 +17,7 @@
    }
   },
   "polymarket": {
-   "picks_found": 5,
+   "picks_found": 4,
    "opened": 0,
    "skipped": {},
    "benched": true,
@@ -25,16 +25,9 @@
     {
      "ticker": "KXSAUDIPLGAME-26DEC04AASFAI-AAS",
      "side": "NO",
-     "ask": 0.25,
+     "ask": 0.24,
      "fair": 0.915,
-     "edge": 0.6518
-    },
-    {
-     "ticker": "KXQSTARSGAME-26DEC03AHLSAD-AHL",
-     "side": "YES",
-     "ask": 0.17,
-     "fair": 0.285,
-     "edge": 0.105
+     "edge": 0.6621
     },
     {
      "ticker": "KXUFCFIGHT-26DEC05ADEMAG-MAG",
@@ -44,39 +37,43 @@
      "edge": 0.0377
     },
     {
-     "ticker": "KXFIFAWGAME-26DEC05ENGUKR-UKR",
-     "side": "NO",
-     "ask": 0.92,
-     "fair": 0.955,
-     "edge": 0.029
-    },
-    {
      "ticker": "KXUFCFIGHT-26DEC05ADEMAG-ADE",
      "side": "NO",
      "ask": 0.45,
      "fair": 0.495,
      "edge": 0.0273
+    },
+    {
+     "ticker": "KXVALORANTGAME-26DEC030930GSEF-EF",
+     "side": "YES",
+     "ask": 0.66,
+     "fair": 0.695,
+     "edge": 0.019
     }
    ],
-   "shadow_opened": 0,
+   "shadow_opened": 1,
    "diag": {
     "poly_events": 600,
-    "poly_games": 202,
-    "kalshi_events": 1751,
-    "matched": 157,
-    "priced": 278,
+    "poly_games": 207,
+    "kalshi_events": 1750,
+    "matched": 155,
+    "priced": 280,
     "best_gaps": [
-     [
-      0.115,
-      "KXQSTARSGAME-26DEC03AHLSAD-AHL"
-     ],
      [
       0.055,
       "KXUFCFIGHT-26DEC05ADEMAG-MAG"
      ],
      [
+      0.035,
+      "KXVALORANTGAME-26DEC030930GSEF-EF"
+     ],
+     [
       0.025,
       "KXUFCFIGHT-26DEC05TUCCUT-CUT"
+     ],
+     [
+      0.025,
+      "KXCOPADELREYGAME-26DEC03ZARBUR-ZAR"
      ],
      [
       0.015,
@@ -93,10 +90,6 @@
      [
       0.015,
       "KXCS2GAME-26DEC030900MOUZNPRIV-MOUZN"
-     ],
-     [
-      0.015,
-      "KXCS2GAME-26DEC030600SAWGL-GL"
      ]
     ]
    }
@@ -108,10 +101,12 @@
   },
   "sharp": {
    "picks_found": 4,
-   "opened": 4,
-   "skipped": {},
+   "opened": 2,
+   "skipped": {
+    "same_game": 2
+   },
    "diag": {
-    "skipped_settles_late": 4
+    "skipped_settles_late": 0
    }
   },
   "crypto": {
@@ -124,8 +119,8 @@
    "diag": {
     "markets_priced": 0,
     "vol": {
-     "BTC-USD": 0.00890803009640799,
-     "ETH-USD": 0.007877522020739715
+     "BTC-USD": 0.008915605572947563,
+     "ETH-USD": 0.007866821900590938
     },
     "best": []
    }
@@ -138,12 +133,12 @@
   "0": "20261027"
  },
  "update": {
-  "marked": 17,
+  "marked": 19,
   "settled": 1
  },
  "shadow_update": {
   "marked": 18,
-  "settled": 1
+  "settled": 0
  },
  "live_sharp": {
   "enabled": false,
@@ -169,16 +164,16 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 6507,
+   "picks": 6509,
    "open": 21,
-   "won": 3634,
-   "lost": 2852,
-   "pl": -2021.559999999963,
-   "risked": 65001.07000000034,
-   "clv_sum": -3489.1100000000006,
-   "clv_n": 6409,
-   "roi": -0.031100411116308586,
-   "clv": -0.5444078639413326
+   "won": 3635,
+   "lost": 2853,
+   "pl": -2027.359999999963,
+   "risked": 65020.87000000034,
+   "clv_sum": -3488.1100000000006,
+   "clv_n": 6411,
+   "roi": -0.031180142621898978,
+   "clv": -0.5440820464826082
   },
   {
    "strategy": "weather",
@@ -236,8 +231,8 @@
   },
   {
    "strategy": "polymarket",
-   "picks": 326,
-   "open": 14,
+   "picks": 327,
+   "open": 15,
    "won": 122,
    "lost": 190,
    "pl": -312.36999999999983,
