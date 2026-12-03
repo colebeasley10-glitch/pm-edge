@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-02
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-03T03:00:30+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-03T03:15:26+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -20,11 +20,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $531.85 · 221-203-0 · logged this run 0 · open 14
+Bankroll $521.75 · 222-206-0 · logged this run 0 · open 10
 
 ## Data gaps
 
 - no line posted yet (11): Princeton Tigers @ Vermont Catamounts, Mitchell Mariners @ Central Connecticut Blue Devils, South Dakota Coyotes @ North Florida Ospreys, Virginia Lynchburg Dragons @ Radford Highlanders, Coppin State Eagles @ VCU Rams, Binghamton Bearcats @ Le Moyne Dolphins, St. Francis (IL) Fighting Saints @ Fordham Rams, Mission Patriots @ Southeast Missouri State Redhawks, Grambling Tigers @ Howard Bison, UT Rio Grande Valley Vaqueros @ Nicholls Colonels, North Central (MN) Rams @ St. Thomas Tommies
-- possession data coverage: 0.96
+- possession data coverage: 0.954
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
