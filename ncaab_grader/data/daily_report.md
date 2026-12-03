@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-02
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-03T01:15:26+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-03T01:30:28+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,10 +11,9 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (6) — positive EV but not a qualified bet
+## Watch list (5) — positive EV but not a qualified bet
 
 - San Francisco Dons ML -108 (-108) · UNLV Rebels at San Francisco Dons · Wed 10:00 PM ET · EV +5.5% · min -114
-- Southern Miss Golden Eagles ML -135 (-135) · Tulane Green Wave at Southern Miss Golden Eagles · Wed 8:30 PM ET · EV +2.3% · min -133
 - OVER 141.5 (-105) · UC Davis Aggies at North Dakota State Bison · Thu 8:00 PM ET · EV +1.8% · min -102
 - OVER 147.5 (-105) · UC Santa Barbara Gauchos at Cal State Bakersfield Roadrunners · Thu 9:30 PM ET · EV +1.7% · min -102
 - OVER 149.5 (-105) · Washington State Cougars at Southern Illinois Salukis · Thu 8:00 PM ET · EV +1.7% · min -102
