@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-02
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-03T02:45:29+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-03T03:00:30+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,9 +11,8 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (5) — positive EV but not a qualified bet
+## Watch list (4) — positive EV but not a qualified bet
 
-- San Francisco Dons ML -108 (-108) · UNLV Rebels at San Francisco Dons · Wed 10:00 PM ET · EV +5.5% · min -114
 - OVER 141.5 (-105) · UC Davis Aggies at North Dakota State Bison · Thu 8:00 PM ET · EV +1.8% · min -102
 - OVER 147.5 (-105) · UC Santa Barbara Gauchos at Cal State Bakersfield Roadrunners · Thu 9:30 PM ET · EV +1.7% · min -102
 - OVER 149.5 (-105) · Washington State Cougars at Southern Illinois Salukis · Thu 8:00 PM ET · EV +1.7% · min -102
@@ -25,7 +24,7 @@ Bankroll $531.85 · 221-203-0 · logged this run 0 · open 14
 
 ## Data gaps
 
-- no line posted yet (12): Eastern Oregon Mountaineers @ Gonzaga Bulldogs, Princeton Tigers @ Vermont Catamounts, Mitchell Mariners @ Central Connecticut Blue Devils, South Dakota Coyotes @ North Florida Ospreys, Virginia Lynchburg Dragons @ Radford Highlanders, Coppin State Eagles @ VCU Rams, Binghamton Bearcats @ Le Moyne Dolphins, St. Francis (IL) Fighting Saints @ Fordham Rams, Mission Patriots @ Southeast Missouri State Redhawks, Grambling Tigers @ Howard Bison, UT Rio Grande Valley Vaqueros @ Nicholls Colonels, North Central (MN) Rams @ St. Thomas Tommies
-- possession data coverage: 0.959
+- no line posted yet (11): Princeton Tigers @ Vermont Catamounts, Mitchell Mariners @ Central Connecticut Blue Devils, South Dakota Coyotes @ North Florida Ospreys, Virginia Lynchburg Dragons @ Radford Highlanders, Coppin State Eagles @ VCU Rams, Binghamton Bearcats @ Le Moyne Dolphins, St. Francis (IL) Fighting Saints @ Fordham Rams, Mission Patriots @ Southeast Missouri State Redhawks, Grambling Tigers @ Howard Bison, UT Rio Grande Valley Vaqueros @ Nicholls Colonels, North Central (MN) Rams @ St. Thomas Tommies
+- possession data coverage: 0.96
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
