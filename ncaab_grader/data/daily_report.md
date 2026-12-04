@@ -1,17 +1,37 @@
 # NCAA Basketball Model — daily report 2026-12-03
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-04T01:45:22+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-04T02:00:31+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
-**Paper bankroll:** $522.91 (start $500, at risk $0.00) · ¼-Kelly comparison $526.97
+**Paper bankroll:** $522.91 (start $500, at risk $5.00) · ¼-Kelly comparison $526.97
 **Season to date (BET tier):** 30-25-0 · flat P/L $+22.91 (+8.6% on risk) · ¼-Kelly P/L $+26.97 · beat close 35%
 
-## Qualified bets (0)
+## Qualified bets (1)
 
-None. No game cleared a tested threshold — that's a normal day, not a failure.
+```
+GAME: Grambling Tigers at Tennessee State Tigers (neutral)
+TIPOFF: Fri 5:00 PM ET
 
-## Watch list (8) — positive EV but not a qualified bet
+SPORTSBOOK LINE: Grambling Tigers +7.5 (-104)
+MODEL LINE: Grambling Tigers +5
+PROJECTED SCORE: Grambling Tigers 76 - Tennessee State Tigers 81
+
+MODEL COVER PROBABILITY: 52.4%
+BREAK-EVEN PROBABILITY: 50.98%
+EXPECTED ROI: +2.9%
+
+RECOMMENDATION: Grambling Tigers +7.5
+MINIMUM ACCEPTABLE PRICE: -106
+SUGGESTED STAKE: $5.00 flat (1% of the $500 start) · ¼-Kelly comparison $3.72
+CONFIDENCE/UNCERTAINTY: MEDIUM — ratings blend prior and this season's games; calibrated win prob 52.4% (backtest-shrunk toward the market)
+FLAGS: neutral site; injuries/lineups not modeled — check before betting
+
+WHY: Model line Grambling Tigers +5 vs market +7.5 (+2.4 pts) from opponent-adjusted efficiency and venue.
+LOGGED: 2026-12-04T02:00:31+00:00 · model ncaab_v1
+```
+
+## Watch list (10) — positive EV but not a qualified bet
 
 - Siena Saints ML -175 (-175) · Merrimack Warriors at Siena Saints · Fri 7:00 PM ET · EV +3.1% · min -176
 - Iona Gaels ML -175 (-175) · Quinnipiac Bobcats at Iona Gaels · Fri 7:00 PM ET · EV +3.0% · min -175
@@ -20,15 +40,17 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 - UConn Huskies ML +205 (+205) · UConn Huskies at Illinois Fighting Illini · Fri 7:00 PM ET · EV +1.8% · min +209
 - OVER 142.5 (-105) · Sacred Heart Pioneers at Marist Red Foxes · Fri 7:00 PM ET · EV +1.8% · min -102
 - OVER 147.5 (-105) · UC Santa Barbara Gauchos at Cal State Bakersfield Roadrunners · Thu 9:30 PM ET · EV +1.7% · min -102
+- OVER 140.5 (-105) · Lafayette Leopards at Fairleigh Dickinson Knights · Fri 7:00 PM ET · EV +1.6% · min -102
 - UConn Huskies +5.5 (-105) · UConn Huskies at Illinois Fighting Illini · Fri 7:00 PM ET · EV +1.5% · min -104
+- Florida A&M Rattlers +5.5 (-104) · Florida A&M Rattlers at Norfolk State Spartans · Fri 8:30 PM ET · EV +1.5% · min -103
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $555.49 · 229-206-0 · logged this run 0 · open 9
+Bankroll $555.49 · 229-206-0 · logged this run 1 · open 10
 
 ## Data gaps
 
-- no line posted yet (9): Jarvis Christian Bulldogs @ Prairie View A&M Panthers, Grambling Tigers @ Tennessee State Tigers, Columbia Lions @ New Haven Chargers, Brown Bears @ Bryant Bulldogs, Wagner Seahawks @ High Point Panthers, Lafayette Leopards @ Fairleigh Dickinson Knights, Augustana (IL) Vikings @ Loyola Chicago Ramblers, Wartburg Knights @ Northern Iowa Panthers, Florida A&M Rattlers @ Norfolk State Spartans
+- no line posted yet (3): Jarvis Christian Bulldogs @ Prairie View A&M Panthers, Augustana (IL) Vikings @ Loyola Chicago Ramblers, Wartburg Knights @ Northern Iowa Panthers
 - possession data coverage: 0.987
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
