@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-04
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-04T11:19:12+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-04T11:30:26+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -50,7 +50,7 @@ Bankroll $544.97 · 231-210-0 · logged this run 0 · open 4
 
 ## Data gaps
 
-- no line posted yet (7): Jarvis Christian Bulldogs @ Prairie View A&M Panthers, Augustana (IL) Vikings @ Loyola Chicago Ramblers, Wartburg Knights @ Northern Iowa Panthers, Memphis Tigers @ Baylor Bears, Dayton Flyers @ Florida State Seminoles, Providence Friars @ Rhode Island Rams, Arizona State Sun Devils @ Oklahoma Sooners
+- no line posted yet (8): Jarvis Christian Bulldogs @ Prairie View A&M Panthers, Augustana (IL) Vikings @ Loyola Chicago Ramblers, Wartburg Knights @ Northern Iowa Panthers, Memphis Tigers @ Baylor Bears, Dayton Flyers @ Florida State Seminoles, Providence Friars @ Rhode Island Rams, Arizona State Sun Devils @ Oklahoma Sooners, Florida Atlantic Owls @ St. Bonaventure Bonnies
 - possession data coverage: 0.988
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
