@@ -1,35 +1,15 @@
 # NCAA Basketball Model — daily report 2026-12-04
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-04T21:45:21+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-04T22:00:28+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
 **Paper bankroll:** $522.91 (start $500, at risk $5.00) · ¼-Kelly comparison $526.97
 **Season to date (BET tier):** 30-25-0 · flat P/L $+22.91 (+8.6% on risk) · ¼-Kelly P/L $+26.97 · beat close 35%
 
-## Qualified bets (1)
+## Qualified bets (0)
 
-```
-GAME: Grambling Tigers at Tennessee State Tigers (neutral)
-TIPOFF: Fri 5:00 PM ET
-
-SPORTSBOOK LINE: Grambling Tigers +7.5 (-104)
-MODEL LINE: Grambling Tigers +5
-PROJECTED SCORE: Grambling Tigers 76 - Tennessee State Tigers 81
-
-MODEL COVER PROBABILITY: 52.4%
-BREAK-EVEN PROBABILITY: 50.98%
-EXPECTED ROI: +2.9%
-
-RECOMMENDATION: Grambling Tigers +7.5
-MINIMUM ACCEPTABLE PRICE: -106
-SUGGESTED STAKE: $5.00 flat (1% of the $500 start) · ¼-Kelly comparison $3.72
-CONFIDENCE/UNCERTAINTY: MEDIUM — ratings blend prior and this season's games; calibrated win prob 52.4% (backtest-shrunk toward the market)
-FLAGS: neutral site; injuries/lineups not modeled — check before betting
-
-WHY: Model line Grambling Tigers +5 vs market +7.5 (+2.4 pts) from opponent-adjusted efficiency and venue.
-LOGGED: 2026-12-04T02:00:31+00:00 · model ncaab_v1
-```
+None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Watch list (21) — positive EV but not a qualified bet
 
