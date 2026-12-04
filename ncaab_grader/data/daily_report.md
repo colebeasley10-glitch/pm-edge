@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-03
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-04T02:30:27+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-04T02:45:25+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -45,11 +45,11 @@ LOGGED: 2026-12-04T02:00:31+00:00 · model ncaab_v1
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $555.49 · 229-206-0 · logged this run 0 · open 10
+Bankroll $550.25 · 230-208-0 · logged this run 0 · open 7
 
 ## Data gaps
 
 - no line posted yet (3): Jarvis Christian Bulldogs @ Prairie View A&M Panthers, Augustana (IL) Vikings @ Loyola Chicago Ramblers, Wartburg Knights @ Northern Iowa Panthers
-- possession data coverage: 0.987
+- possession data coverage: 0.983
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
