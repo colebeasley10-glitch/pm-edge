@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-04T12:00:46.087022Z",
+ "ran_at": "2026-12-04T12:15:47.452797Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -17,30 +17,41 @@
    }
   },
   "polymarket": {
-   "picks_found": 1,
+   "picks_found": 2,
    "opened": 0,
    "skipped": {},
    "benched": true,
    "shadow": [
     {
+     "ticker": "KXCS2GAME-26DEC040900NOTTYLOO-NOT",
+     "side": "YES",
+     "ask": 0.14,
+     "fair": 0.175,
+     "edge": 0.0265
+    },
+    {
      "ticker": "KXNM1GAME-26DEC041400SALBOU-SAL",
      "side": "YES",
-     "ask": 0.22,
-     "fair": 0.295,
-     "edge": 0.0628
+     "ask": 0.25,
+     "fair": 0.285,
+     "edge": 0.0218
     }
    ],
-   "shadow_opened": 0,
+   "shadow_opened": 1,
    "diag": {
     "poly_events": 600,
-    "poly_games": 209,
-    "kalshi_events": 1765,
-    "matched": 155,
-    "priced": 290,
+    "poly_games": 212,
+    "kalshi_events": 1762,
+    "matched": 159,
+    "priced": 296,
     "best_gaps": [
      [
-      0.075,
+      0.035,
       "KXNM1GAME-26DEC041400SALBOU-SAL"
+     ],
+     [
+      0.035,
+      "KXCS2GAME-26DEC040900NOTTYLOO-NOT"
      ],
      [
       0.025,
@@ -56,7 +67,7 @@
      ],
      [
       0.015,
-      "KXEKSTRAKLASAGAME-26DEC04ZAGWIS-ZAG"
+      "KXDOTA2GAME-26DEC040930OGLIQUID-LIQUID"
      ],
      [
       0.01,
@@ -64,11 +75,7 @@
      ],
      [
       0.005,
-      "KXUKRPLGAME-26DEC05LNZKKO-KKO"
-     ],
-     [
-      0.005,
-      "KXUFCFIGHT-26DEC05TULPAR-TUL"
+      "KXVALORANTGAME-26DEC041100BARF9-BAR"
      ]
     ]
    }
@@ -80,81 +87,52 @@
   },
   "sharp": {
    "picks_found": 4,
-   "opened": 1,
+   "opened": 2,
    "skipped": {
-    "already_holding": 1,
-    "same_game": 2
+    "same_game": 1,
+    "already_holding": 1
    },
    "diag": {
-    "skipped_settles_late": 1
+    "skipped_settles_late": 0
    }
   },
   "crypto": {
-   "picks_found": 4,
+   "picks_found": 0,
    "opened": 0,
    "skipped": {},
    "benched": true,
-   "shadow": [
-    {
-     "ticker": "KXETHD-26DEC0408-T1549.99",
-     "side": "NO",
-     "ask": 0.15,
-     "fair": 0.2491,
-     "edge": 0.0902
-    },
-    {
-     "ticker": "KXBTCD-26DEC0408-T50399.99",
-     "side": "NO",
-     "ask": 0.11,
-     "fair": 0.2038,
-     "edge": 0.0869
-    },
-    {
-     "ticker": "KXBTCD-26DEC0408-T50599.99",
-     "side": "NO",
-     "ask": 0.19,
-     "fair": 0.2869,
-     "edge": 0.086
-    },
-    {
-     "ticker": "KXBTCD-26DEC0408-T50499.99",
-     "side": "NO",
-     "ask": 0.15,
-     "fair": 0.2435,
-     "edge": 0.0845
-    }
-   ],
+   "shadow": [],
    "shadow_opened": 0,
    "diag": {
-    "markets_priced": 608,
+    "markets_priced": 120,
     "vol": {
-     "BTC-USD": 0.011992056130818494,
-     "ETH-USD": 0.010035207726784512
+     "BTC-USD": 0.012014211747928046,
+     "ETH-USD": 0.010028536642977221
     },
     "best": [
      [
-      -0.38,
-      "KXETHD-26DEC0408-T1734.99"
+      0.058,
+      "KXETHD-26DEC0417-T1459.99"
      ],
      [
-      -0.36,
-      "KXETHD-26DEC0408-T1729.99"
+      -0.054,
+      "KXETHD-26DEC0417-T1659.99"
      ],
      [
-      -0.34,
-      "KXETHD-26DEC0408-T1724.99"
+      -0.052,
+      "KXBTCD-26DEC0417-T52999.99"
      ],
      [
-      -0.3,
-      "KXETHD-26DEC0408-T1719.99"
+      -0.05,
+      "KXBTCD-26DEC0417-T51999.99"
      ],
      [
-      -0.26,
-      "KXETHD-26DEC0408-T1714.99"
+      -0.049,
+      "KXBTCD-26DEC0417-T53499.99"
      ],
      [
-      -0.25,
-      "KXETHD-26DEC0408-T1709.99"
+      0.046,
+      "KXETHD-26DEC0417-T1499.99"
      ]
     ]
    }
@@ -167,8 +145,8 @@
   "0": "20261027"
  },
  "update": {
-  "marked": 18,
-  "settled": 1
+  "marked": 19,
+  "settled": 0
  },
  "shadow_update": {
   "marked": 8,
@@ -198,8 +176,8 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 6673,
-   "open": 19,
+   "picks": 6675,
+   "open": 21,
    "won": 3717,
    "lost": 2937,
    "pl": -2339.579999999957,
@@ -265,8 +243,8 @@
   },
   {
    "strategy": "polymarket",
-   "picks": 334,
-   "open": 9,
+   "picks": 335,
+   "open": 10,
    "won": 124,
    "lost": 201,
    "pl": -400.20999999999987,
