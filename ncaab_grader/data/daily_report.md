@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-04
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-04T21:15:24+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-04T21:30:28+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -31,20 +31,20 @@ WHY: Model line Grambling Tigers +5 vs market +7.5 (+2.4 pts) from opponent-adju
 LOGGED: 2026-12-04T02:00:31+00:00 · model ncaab_v1
 ```
 
-## Watch list (12) — positive EV but not a qualified bet
+## Watch list (21) — positive EV but not a qualified bet
 
+- Eastern Michigan Eagles ML -142 (-142) · Eastern Michigan Eagles at Ball State Cardinals · Sat 1:00 PM ET · EV +5.6% · min -151
+- Notre Dame Fighting Irish ML -110 (-110) · TCU Horned Frogs at Notre Dame Fighting Irish · Sat 2:00 PM ET · EV +5.1% · min -115
+- Richmond Spiders ML -110 (-110) · Richmond Spiders at Old Dominion Monarchs · Sat 2:00 PM ET · EV +5.0% · min -114
 - Nebraska Cornhuskers ML -112 (-112) · Nebraska Cornhuskers at Creighton Bluejays · Sat 1:00 PM ET · EV +4.1% · min -115
+- Notre Dame Fighting Irish -1.5 (+109) · TCU Horned Frogs at Notre Dame Fighting Irish · Sat 2:00 PM ET · EV +3.9% · min +105
+- Providence Friars ML -198 (-198) · Providence Friars at Rhode Island Rams · Sat 12:00 PM ET · EV +3.1% · min -199
 - Siena Saints ML -175 (-175) · Merrimack Warriors at Siena Saints · Fri 7:00 PM ET · EV +3.1% · min -176
 - Iona Gaels ML -175 (-175) · Quinnipiac Bobcats at Iona Gaels · Fri 7:00 PM ET · EV +3.0% · min -175
 - Canisius Golden Griffins ML -155 (-155) · Rider Broncs at Canisius Golden Griffins · Fri 7:00 PM ET · EV +2.7% · min -154
 - Nebraska Cornhuskers -1.5 (+106) · Nebraska Cornhuskers at Creighton Bluejays · Sat 1:00 PM ET · EV +2.3% · min +105
-- OVER 147.5 (-104) · Kansas State Wildcats at Seton Hall Pirates · Fri 7:00 PM ET · EV +2.1% · min -102
-- UConn Huskies ML +205 (+205) · UConn Huskies at Illinois Fighting Illini · Fri 7:00 PM ET · EV +1.8% · min +209
-- OVER 142.5 (-105) · Sacred Heart Pioneers at Marist Red Foxes · Fri 7:00 PM ET · EV +1.8% · min -102
-- OVER 140.5 (-105) · Lafayette Leopards at Fairleigh Dickinson Knights · Fri 7:00 PM ET · EV +1.6% · min -102
-- Michigan Wolverines ML +170 (+170) · Louisville Cardinals at Michigan Wolverines · Sat 12:00 PM ET · EV +1.6% · min +174
-- UConn Huskies +5.5 (-105) · UConn Huskies at Illinois Fighting Illini · Fri 7:00 PM ET · EV +1.5% · min -104
-- Florida A&M Rattlers +5.5 (-104) · Florida A&M Rattlers at Norfolk State Spartans · Fri 8:30 PM ET · EV +1.5% · min -103
+- Northern Kentucky Norse ML -175 (-175) · Northern Kentucky Norse at Detroit Mercy Titans · Sat 1:00 PM ET · EV +2.2% · min -171
+- OVER 153.5 (-104) · Dayton Flyers at Florida State Seminoles · Sat 12:00 PM ET · EV +2.2% · min -102
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
@@ -52,7 +52,7 @@ Bankroll $544.97 · 231-210-0 · logged this run 0 · open 4
 
 ## Data gaps
 
-- no line posted yet (30): Augustana (IL) Vikings @ Loyola Chicago Ramblers, Wartburg Knights @ Northern Iowa Panthers, Memphis Tigers @ Baylor Bears, Dayton Flyers @ Florida State Seminoles, Providence Friars @ Rhode Island Rams, Arizona State Sun Devils @ Oklahoma Sooners, Florida Atlantic Owls @ St. Bonaventure Bonnies, Christendom Crusaders @ Liberty Flames, Stony Brook Seawolves @ Maine Black Bears, App State Mountaineers @ Kentucky Wildcats, Johnson C. Smith Golden Bulls @ Georgia Southern Eagles, Holy Cross Crusaders @ Stonehill Skyhawks, Youngstown State Penguins @ Robert Morris Colonials, Northern Kentucky Norse @ Detroit Mercy Titans, East Tennessee State Buccaneers @ VMI Keydets …
+- no line posted yet (30): Augustana (IL) Vikings @ Loyola Chicago Ramblers, Wartburg Knights @ Northern Iowa Panthers, Christendom Crusaders @ Liberty Flames, Stony Brook Seawolves @ Maine Black Bears, Johnson C. Smith Golden Bulls @ Georgia Southern Eagles, Holy Cross Crusaders @ Stonehill Skyhawks, Queens University Royals @ Gardner-Webb Runnin' Bulldogs, La Salle Explorers @ Drexel Dragons, Omaha Mavericks @ Lindenwood Lions, Western Kentucky Hilltoppers @ Evansville Purple Aces, Monmouth Hawks @ Lehigh Mountain Hawks, South Carolina Upstate Spartans @ North Carolina Central Eagles, Pensacola Christian PENSACOLA CHRISTIAN @ West Florida Argonauts, Florida Polytechnic Phoenix @ North Florida Ospreys, North Carolina A&T Aggies @ Maryland Eastern Shore Hawks …
 - possession data coverage: 0.988
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
