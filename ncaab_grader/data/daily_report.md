@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-03
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-04T02:15:32+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-04T02:30:27+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -31,7 +31,7 @@ WHY: Model line Grambling Tigers +5 vs market +7.5 (+2.4 pts) from opponent-adju
 LOGGED: 2026-12-04T02:00:31+00:00 · model ncaab_v1
 ```
 
-## Watch list (10) — positive EV but not a qualified bet
+## Watch list (9) — positive EV but not a qualified bet
 
 - Siena Saints ML -175 (-175) · Merrimack Warriors at Siena Saints · Fri 7:00 PM ET · EV +3.1% · min -176
 - Iona Gaels ML -175 (-175) · Quinnipiac Bobcats at Iona Gaels · Fri 7:00 PM ET · EV +3.0% · min -175
@@ -39,7 +39,6 @@ LOGGED: 2026-12-04T02:00:31+00:00 · model ncaab_v1
 - UC Riverside Highlanders ML +490 (+490) · UC Riverside Highlanders at UC Irvine Anteaters · Thu 10:00 PM ET · EV +2.0% · min +496
 - UConn Huskies ML +205 (+205) · UConn Huskies at Illinois Fighting Illini · Fri 7:00 PM ET · EV +1.8% · min +209
 - OVER 142.5 (-105) · Sacred Heart Pioneers at Marist Red Foxes · Fri 7:00 PM ET · EV +1.8% · min -102
-- OVER 147.5 (-105) · UC Santa Barbara Gauchos at Cal State Bakersfield Roadrunners · Thu 9:30 PM ET · EV +1.7% · min -102
 - OVER 140.5 (-105) · Lafayette Leopards at Fairleigh Dickinson Knights · Fri 7:00 PM ET · EV +1.6% · min -102
 - UConn Huskies +5.5 (-105) · UConn Huskies at Illinois Fighting Illini · Fri 7:00 PM ET · EV +1.5% · min -104
 - Florida A&M Rattlers +5.5 (-104) · Florida A&M Rattlers at Norfolk State Spartans · Fri 8:30 PM ET · EV +1.5% · min -103
