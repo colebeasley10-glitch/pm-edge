@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-04T12:30:48.393170Z",
+ "ran_at": "2026-12-04T12:45:33.773147Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -17,36 +17,43 @@
    }
   },
   "polymarket": {
-   "picks_found": 2,
+   "picks_found": 3,
    "opened": 0,
    "skipped": {},
    "benched": true,
    "shadow": [
-    {
-     "ticker": "KXNM1GAME-26DEC041400SALBOU-SAL",
-     "side": "YES",
-     "ask": 0.24,
-     "fair": 0.285,
-     "edge": 0.0321
-    },
     {
      "ticker": "KXCS2GAME-26DEC040900NOTTYLOO-NOT",
      "side": "YES",
      "ask": 0.14,
      "fair": 0.175,
      "edge": 0.0265
+    },
+    {
+     "ticker": "KXNM1GAME-26DEC041400SALBOU-SAL",
+     "side": "YES",
+     "ask": 0.25,
+     "fair": 0.285,
+     "edge": 0.0218
+    },
+    {
+     "ticker": "KXCS2GAME-26DEC040900G2AINF-G2A",
+     "side": "YES",
+     "ask": 0.45,
+     "fair": 0.485,
+     "edge": 0.0173
     }
    ],
-   "shadow_opened": 0,
+   "shadow_opened": 1,
    "diag": {
     "poly_events": 600,
-    "poly_games": 209,
+    "poly_games": 214,
     "kalshi_events": 1755,
-    "matched": 155,
-    "priced": 290,
+    "matched": 159,
+    "priced": 297,
     "best_gaps": [
      [
-      0.045,
+      0.035,
       "KXNM1GAME-26DEC041400SALBOU-SAL"
      ],
      [
@@ -54,8 +61,16 @@
       "KXCS2GAME-26DEC040900NOTTYLOO-NOT"
      ],
      [
-      0.025,
+      0.035,
       "KXCS2GAME-26DEC040900G2AINF-G2A"
+     ],
+     [
+      0.025,
+      "KXDOTA2GAME-26DEC040930OGLIQUID-LIQUID"
+     ],
+     [
+      0.02,
+      "KXNCAAMBGAME-26DEC05LOUMICH-LOU"
      ],
      [
       0.015,
@@ -63,19 +78,11 @@
      ],
      [
       0.015,
-      "KXLIGUE2GAME-26DEC04GREEAG-EAG"
-     ],
-     [
-      0.01,
-      "KXDOTA2GAME-26DEC040930OGLIQUID-LIQUID"
+      "KXCS2GAME-26DEC041700PAINGLS-PAIN"
      ],
      [
       0.005,
       "KXUKRPLGAME-26DEC05LNZKKO-LNZ"
-     ],
-     [
-      0.005,
-      "KXUKRPLGAME-26DEC05LNZKKO-KKO"
      ]
     ]
    }
@@ -87,12 +94,13 @@
   },
   "sharp": {
    "picks_found": 4,
-   "opened": 3,
+   "opened": 1,
    "skipped": {
-    "already_holding": 1
+    "already_holding": 2,
+    "same_game": 1
    },
    "diag": {
-    "skipped_settles_late": 3
+    "skipped_settles_late": 0
    }
   },
   "crypto": {
@@ -105,33 +113,33 @@
    "diag": {
     "markets_priced": 120,
     "vol": {
-     "BTC-USD": 0.012363796040912136,
-     "ETH-USD": 0.010167566993701726
+     "BTC-USD": 0.012397222083179876,
+     "ETH-USD": 0.010181767380539728
     },
     "best": [
      [
-      -0.06,
+      -0.058,
       "KXETHD-26DEC0417-T1659.99"
      ],
      [
-      -0.057,
+      -0.052,
+      "KXBTCD-26DEC0417-T52499.99"
+     ],
+     [
+      -0.049,
+      "KXBTCD-26DEC0417-T52999.99"
+     ],
+     [
+      -0.049,
       "KXETHD-26DEC0417-T1619.99"
      ],
      [
       -0.048,
-      "KXBTCD-26DEC0417-T52499.99"
+      "KXBTCD-26DEC0417-T53499.99"
      ],
      [
-      -0.047,
-      "KXETHD-26DEC0417-T1699.99"
-     ],
-     [
-      -0.043,
-      "KXBTCD-26DEC0417-T52999.99"
-     ],
-     [
-      0.043,
-      "KXETHD-26DEC0417-T1499.99"
+      -0.042,
+      "KXBTCD-26DEC0417-T51999.99"
      ]
     ]
    }
@@ -144,7 +152,7 @@
   "0": "20261027"
  },
  "update": {
-  "marked": 20,
+  "marked": 22,
   "settled": 0
  },
  "shadow_update": {
@@ -175,16 +183,16 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 6678,
+   "picks": 6679,
    "open": 23,
-   "won": 3717,
+   "won": 3718,
    "lost": 2938,
-   "pl": -2349.9999999999573,
-   "risked": 66693.2200000003,
-   "clv_sum": -4562.610000000001,
-   "clv_n": 6577,
-   "roi": -0.035235965514934596,
-   "clv": -0.6937220617302723
+   "pl": -2343.719999999957,
+   "risked": 66702.94000000031,
+   "clv_sum": -4522.110000000001,
+   "clv_n": 6578,
+   "roi": -0.03513668213125158,
+   "clv": -0.6874597141988448
   },
   {
    "strategy": "weather",
@@ -242,8 +250,8 @@
   },
   {
    "strategy": "polymarket",
-   "picks": 335,
-   "open": 10,
+   "picks": 336,
+   "open": 11,
    "won": 124,
    "lost": 201,
    "pl": -400.20999999999987,
