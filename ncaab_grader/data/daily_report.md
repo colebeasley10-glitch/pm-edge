@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-04
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-04T23:45:27+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-05T00:00:30+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -53,7 +53,7 @@ WHY: Model line Northwestern Wildcats +10.5 vs market +15.5 (+4.9 pts) from oppo
 LOGGED: 2026-12-04T22:15:27+00:00 · model ncaab_v1
 ```
 
-## Watch list (33) — positive EV but not a qualified bet
+## Watch list (25) — positive EV but not a qualified bet
 
 - Colgate Raiders ML -180 (-180) · Cornell Big Red at Colgate Raiders · Sat 2:00 PM ET · EV +6.7% · min -200
 - Eastern Michigan Eagles ML -142 (-142) · Eastern Michigan Eagles at Ball State Cardinals · Sat 1:00 PM ET · EV +5.6% · min -151
@@ -63,14 +63,14 @@ LOGGED: 2026-12-04T22:15:27+00:00 · model ncaab_v1
 - Notre Dame Fighting Irish -1.5 (+109) · TCU Horned Frogs at Notre Dame Fighting Irish · Sat 2:00 PM ET · EV +3.9% · min +105
 - Cal State Bakersfield Roadrunners ML -115 (-115) · Cal State Northridge Matadors at Cal State Bakersfield Roadrunners · Sat 5:00 PM ET · EV +3.4% · min -116
 - Providence Friars ML -198 (-198) · Providence Friars at Rhode Island Rams · Sat 12:00 PM ET · EV +3.1% · min -199
-- Siena Saints ML -175 (-175) · Merrimack Warriors at Siena Saints · Fri 7:00 PM ET · EV +3.1% · min -176
-- Iona Gaels ML -175 (-175) · Quinnipiac Bobcats at Iona Gaels · Fri 7:00 PM ET · EV +3.0% · min -175
-- Canisius Golden Griffins ML -155 (-155) · Rider Broncs at Canisius Golden Griffins · Fri 7:00 PM ET · EV +2.7% · min -154
 - Austin Peay Governors ML -115 (-115) · Kennesaw State Owls at Austin Peay Governors · Sat 5:30 PM ET · EV +2.7% · min -114
+- La Salle Explorers -1.5 (+108) · La Salle Explorers at Drexel Dragons · Sat 2:00 PM ET · EV +2.3% · min +107
+- Nebraska Cornhuskers -1.5 (+106) · Nebraska Cornhuskers at Creighton Bluejays · Sat 1:00 PM ET · EV +2.3% · min +105
+- Northern Kentucky Norse ML -175 (-175) · Northern Kentucky Norse at Detroit Mercy Titans · Sat 1:00 PM ET · EV +2.2% · min -171
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $544.97 · 231-210-0 · logged this run 3 · open 16
+Bankroll $544.97 · 231-210-0 · logged this run 0 · open 16
 
 ## Data gaps
 
