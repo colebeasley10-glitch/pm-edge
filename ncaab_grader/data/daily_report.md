@@ -1,11 +1,11 @@
 # NCAA Basketball Model — daily report 2026-12-04
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-05T01:00:31+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-05T01:15:27+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
-**Paper bankroll:** $522.91 (start $500, at risk $15.00) · ¼-Kelly comparison $526.97
-**Season to date (BET tier):** 30-25-0 · flat P/L $+22.91 (+8.6% on risk) · ¼-Kelly P/L $+26.97 · beat close 35%
+**Paper bankroll:** $517.91 (start $500, at risk $10.00) · ¼-Kelly comparison $523.25
+**Season to date (BET tier):** 30-26-0 · flat P/L $+17.91 (+6.6% on risk) · ¼-Kelly P/L $+23.25 · beat close 34%
 
 ## Qualified bets (2)
 
@@ -75,6 +75,6 @@ Bankroll $544.97 · 231-210-0 · logged this run 0 · open 17
 ## Data gaps
 
 - no line posted yet (30): Christendom Crusaders @ Liberty Flames, Johnson C. Smith Golden Bulls @ Georgia Southern Eagles, Pensacola Christian PENSACOLA CHRISTIAN @ West Florida Argonauts, Florida Polytechnic Phoenix @ North Florida Ospreys, Eastern Illinois Panthers @ Bellarmine Knights, UMBC Retrievers @ Delaware State Hornets, Brescia Bearcats @ Chattanooga Mocs, Presbyterian Blue Hose @ Morehead State Eagles, St. Thomas Tommies @ Bucknell Bison, Incarnate Word Cardinals @ SE Louisiana Lions, Mercyhurst Lakers @ Morgan State Bears, Long Island University Sharks @ George Washington Revolutionaries, Kansas Christian Falcons @ Central Arkansas Bears, Southern Jaguars @ Fresno State Bulldogs, Winthrop Eagles @ Coastal Carolina Chanticleers …
-- possession data coverage: 0.988
+- possession data coverage: 0.986
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
