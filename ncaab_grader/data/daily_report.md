@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-05
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-05T16:45:21+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-05T17:00:28+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -53,7 +53,7 @@ WHY: Model line Northwestern Wildcats +10.5 vs market +15.5 (+4.9 pts) from oppo
 LOGGED: 2026-12-04T22:15:27+00:00 · model ncaab_v1
 ```
 
-## Watch list (39) — positive EV but not a qualified bet
+## Watch list (35) — positive EV but not a qualified bet
 
 - Northwestern Wildcats ML +850 (+850) · Northwestern Wildcats at BYU Cougars · Sat 4:00 PM ET · EV +16.4% · min +741
 - Colgate Raiders ML -180 (-180) · Cornell Big Red at Colgate Raiders · Sat 2:00 PM ET · EV +6.7% · min -200
@@ -66,11 +66,11 @@ LOGGED: 2026-12-04T22:15:27+00:00 · model ncaab_v1
 - Eastern Illinois Panthers ML +500 (+500) · Eastern Illinois Panthers at Bellarmine Knights · Sat 2:00 PM ET · EV +3.7% · min +496
 - Texas A&M-Corpus Christi Islanders ML -115 (-115) · Texas A&M-Corpus Christi Islanders at Nicholls Colonels · Sat 4:00 PM ET · EV +3.5% · min -116
 - Cal State Bakersfield Roadrunners ML -115 (-115) · Cal State Northridge Matadors at Cal State Bakersfield Roadrunners · Sat 5:00 PM ET · EV +3.4% · min -116
-- Providence Friars ML -198 (-198) · Providence Friars at Rhode Island Rams · Sat 12:00 PM ET · EV +3.1% · min -199
+- North Carolina A&T Aggies ML -175 (-175) · North Carolina A&T Aggies at Maryland Eastern Shore Hawks · Sat 2:00 PM ET · EV +3.1% · min -176
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $544.43 · 232-211-0 · logged this run 0 · open 27
+Bankroll $544.43 · 232-211-0 · logged this run 2 · open 29
 
 ## Data gaps
 
