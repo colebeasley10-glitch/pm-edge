@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-05
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-05T05:15:29+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-05T05:30:29+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -75,6 +75,6 @@ Bankroll $544.43 · 232-211-0 · logged this run 0 · open 23
 ## Data gaps
 
 - no line posted yet (8): Christendom Crusaders @ Liberty Flames, Johnson C. Smith Golden Bulls @ Georgia Southern Eagles, Pensacola Christian PENSACOLA CHRISTIAN @ West Florida Argonauts, Florida Polytechnic Phoenix @ North Florida Ospreys, Brescia Bearcats @ Chattanooga Mocs, Kansas Christian Falcons @ Central Arkansas Bears, Alfred State Pioneers @ Binghamton Bearcats, Rhodes Lynx @ Lipscomb Bisons
-- possession data coverage: 0.987
+- possession data coverage: 0.988
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
