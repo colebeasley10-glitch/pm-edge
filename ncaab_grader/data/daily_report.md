@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-04
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-05T01:45:22+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-05T02:00:28+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -53,7 +53,7 @@ WHY: Model line Northwestern Wildcats +10.5 vs market +15.5 (+4.9 pts) from oppo
 LOGGED: 2026-12-04T22:15:27+00:00 · model ncaab_v1
 ```
 
-## Watch list (26) — positive EV but not a qualified bet
+## Watch list (29) — positive EV but not a qualified bet
 
 - Colgate Raiders ML -180 (-180) · Cornell Big Red at Colgate Raiders · Sat 2:00 PM ET · EV +6.7% · min -200
 - UAlbany Great Danes ML -142 (-142) · Army Black Knights at UAlbany Great Danes · Sat 7:00 PM ET · EV +5.9% · min -152
@@ -66,15 +66,15 @@ LOGGED: 2026-12-04T22:15:27+00:00 · model ncaab_v1
 - Providence Friars ML -198 (-198) · Providence Friars at Rhode Island Rams · Sat 12:00 PM ET · EV +3.1% · min -199
 - North Carolina A&T Aggies ML -175 (-175) · North Carolina A&T Aggies at Maryland Eastern Shore Hawks · Sat 2:00 PM ET · EV +3.1% · min -176
 - Austin Peay Governors ML -115 (-115) · Kennesaw State Owls at Austin Peay Governors · Sat 5:30 PM ET · EV +2.7% · min -114
-- La Salle Explorers -1.5 (+108) · La Salle Explorers at Drexel Dragons · Sat 2:00 PM ET · EV +2.3% · min +107
+- Florida International Panthers ML -135 (-135) · Florida International Panthers at Jacksonville Dolphins · Sat 3:00 PM ET · EV +2.6% · min -134
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $544.97 · 231-210-0 · logged this run 0 · open 17
+Bankroll $544.43 · 232-211-0 · logged this run 4 · open 19
 
 ## Data gaps
 
-- no line posted yet (30): Christendom Crusaders @ Liberty Flames, Johnson C. Smith Golden Bulls @ Georgia Southern Eagles, Pensacola Christian PENSACOLA CHRISTIAN @ West Florida Argonauts, Florida Polytechnic Phoenix @ North Florida Ospreys, Eastern Illinois Panthers @ Bellarmine Knights, UMBC Retrievers @ Delaware State Hornets, Brescia Bearcats @ Chattanooga Mocs, Presbyterian Blue Hose @ Morehead State Eagles, St. Thomas Tommies @ Bucknell Bison, Incarnate Word Cardinals @ SE Louisiana Lions, Mercyhurst Lakers @ Morgan State Bears, Long Island University Sharks @ George Washington Revolutionaries, Kansas Christian Falcons @ Central Arkansas Bears, Southern Jaguars @ Fresno State Bulldogs, Winthrop Eagles @ Coastal Carolina Chanticleers …
-- possession data coverage: 0.986
+- no line posted yet (11): Christendom Crusaders @ Liberty Flames, Johnson C. Smith Golden Bulls @ Georgia Southern Eagles, Pensacola Christian PENSACOLA CHRISTIAN @ West Florida Argonauts, Florida Polytechnic Phoenix @ North Florida Ospreys, Brescia Bearcats @ Chattanooga Mocs, Kansas Christian Falcons @ Central Arkansas Bears, Alfred State Pioneers @ Binghamton Bearcats, Rhodes Lynx @ Lipscomb Bisons, UT Rio Grande Valley Vaqueros @ LSU New Orleans Privateers, Charleston Southern Buccaneers @ South Carolina State Bulldogs, UMass Lowell River Hawks @ Boston College Eagles
+- possession data coverage: 0.983
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
