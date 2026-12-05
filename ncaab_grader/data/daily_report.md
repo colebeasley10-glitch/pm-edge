@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-05
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-05T18:45:23+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-05T19:00:29+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -53,20 +53,20 @@ WHY: Model line Northwestern Wildcats +10.5 vs market +15.5 (+4.9 pts) from oppo
 LOGGED: 2026-12-04T22:15:27+00:00 · model ncaab_v1
 ```
 
-## Watch list (29) — positive EV but not a qualified bet
+## Watch list (17) — positive EV but not a qualified bet
 
 - Northwestern Wildcats ML +850 (+850) · Northwestern Wildcats at BYU Cougars · Sat 4:00 PM ET · EV +16.4% · min +741
-- Colgate Raiders ML -180 (-180) · Cornell Big Red at Colgate Raiders · Sat 2:00 PM ET · EV +6.7% · min -200
 - UAlbany Great Danes ML -142 (-142) · Army Black Knights at UAlbany Great Danes · Sat 7:00 PM ET · EV +5.9% · min -152
-- Notre Dame Fighting Irish ML -110 (-110) · TCU Horned Frogs at Notre Dame Fighting Irish · Sat 2:00 PM ET · EV +5.1% · min -115
-- Richmond Spiders ML -110 (-110) · Richmond Spiders at Old Dominion Monarchs · Sat 2:00 PM ET · EV +5.0% · min -114
-- Notre Dame Fighting Irish -1.5 (+109) · TCU Horned Frogs at Notre Dame Fighting Irish · Sat 2:00 PM ET · EV +3.9% · min +105
-- Eastern Illinois Panthers ML +500 (+500) · Eastern Illinois Panthers at Bellarmine Knights · Sat 2:00 PM ET · EV +3.7% · min +496
 - Texas A&M-Corpus Christi Islanders ML -115 (-115) · Texas A&M-Corpus Christi Islanders at Nicholls Colonels · Sat 4:00 PM ET · EV +3.5% · min -116
 - Cal State Bakersfield Roadrunners ML -115 (-115) · Cal State Northridge Matadors at Cal State Bakersfield Roadrunners · Sat 5:00 PM ET · EV +3.4% · min -116
-- North Carolina A&T Aggies ML -175 (-175) · North Carolina A&T Aggies at Maryland Eastern Shore Hawks · Sat 2:00 PM ET · EV +3.1% · min -176
 - Austin Peay Governors ML -115 (-115) · Kennesaw State Owls at Austin Peay Governors · Sat 5:30 PM ET · EV +2.7% · min -114
 - Florida International Panthers ML -135 (-135) · Florida International Panthers at Jacksonville Dolphins · Sat 3:00 PM ET · EV +2.6% · min -134
+- Utah Tech Trailblazers ML -135 (-135) · Idaho State Bengals at Utah Tech Trailblazers · Sat 9:00 PM ET · EV +2.5% · min -133
+- Southern Utah Thunderbirds ML -155 (-155) · Weber State Wildcats at Southern Utah Thunderbirds · Sat 8:30 PM ET · EV +2.4% · min -153
+- OVER 133.5 (-104) · UMass Lowell River Hawks at Boston College Eagles · Sat 7:00 PM ET · EV +2.1% · min -102
+- OVER 152.5 (-104) · Stetson Hatters at Miami Hurricanes · Sat 5:00 PM ET · EV +2.1% · min -102
+- OVER 154.5 (-104) · Northwestern State Demons at Lamar Cardinals · Sat 7:00 PM ET · EV +2.0% · min -102
+- Florida Gulf Coast Eagles ML +350 (+350) · Florida Gulf Coast Eagles at Pepperdine Waves · Sat 8:00 PM ET · EV +1.7% · min +356
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
@@ -74,7 +74,7 @@ Bankroll $544.43 · 232-211-0 · logged this run 0 · open 31
 
 ## Data gaps
 
-- no line posted yet (30): Pensacola Christian PENSACOLA CHRISTIAN @ West Florida Argonauts, Florida Polytechnic Phoenix @ North Florida Ospreys, Brescia Bearcats @ Chattanooga Mocs, Kansas Christian Falcons @ Central Arkansas Bears, Alfred State Pioneers @ Binghamton Bearcats, Rhodes Lynx @ Lipscomb Bisons, Vermont Catamounts @ Florida Gators, Maryland Terrapins @ Ohio State Buckeyes, UT Martin Skyhawks @ South Carolina Gamecocks, Fairfield Stags @ Merrimack Warriors, Southern Indiana Screaming Eagles @ Indiana State Sycamores, Marist Red Foxes @ Iona Gaels, Princeton Tigers @ Northeastern Huskies, Mount St. Mary's Mountaineers @ Canisius Golden Griffins, Le Moyne Dolphins @ Clemson Tigers …
+- no line posted yet (30): Alfred State Pioneers @ Binghamton Bearcats, Rhodes Lynx @ Lipscomb Bisons, Vermont Catamounts @ Florida Gators, Maryland Terrapins @ Ohio State Buckeyes, UT Martin Skyhawks @ South Carolina Gamecocks, Fairfield Stags @ Merrimack Warriors, Southern Indiana Screaming Eagles @ Indiana State Sycamores, Marist Red Foxes @ Iona Gaels, Princeton Tigers @ Northeastern Huskies, Mount St. Mary's Mountaineers @ Canisius Golden Griffins, Le Moyne Dolphins @ Clemson Tigers, American University Eagles @ UCF Knights, Wake Forest Demon Deacons @ Massachusetts Minutemen, North Alabama Lions @ Charlotte 49ers, Davidson Wildcats @ Charleston Cougars …
 - possession data coverage: 0.988
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
