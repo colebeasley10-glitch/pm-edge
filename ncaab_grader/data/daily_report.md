@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-05
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-05T17:45:31+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-05T18:00:28+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -53,28 +53,28 @@ WHY: Model line Northwestern Wildcats +10.5 vs market +15.5 (+4.9 pts) from oppo
 LOGGED: 2026-12-04T22:15:27+00:00 · model ncaab_v1
 ```
 
-## Watch list (35) — positive EV but not a qualified bet
+## Watch list (29) — positive EV but not a qualified bet
 
 - Northwestern Wildcats ML +850 (+850) · Northwestern Wildcats at BYU Cougars · Sat 4:00 PM ET · EV +16.4% · min +741
 - Colgate Raiders ML -180 (-180) · Cornell Big Red at Colgate Raiders · Sat 2:00 PM ET · EV +6.7% · min -200
 - UAlbany Great Danes ML -142 (-142) · Army Black Knights at UAlbany Great Danes · Sat 7:00 PM ET · EV +5.9% · min -152
-- Eastern Michigan Eagles ML -142 (-142) · Eastern Michigan Eagles at Ball State Cardinals · Sat 1:00 PM ET · EV +5.6% · min -151
 - Notre Dame Fighting Irish ML -110 (-110) · TCU Horned Frogs at Notre Dame Fighting Irish · Sat 2:00 PM ET · EV +5.1% · min -115
 - Richmond Spiders ML -110 (-110) · Richmond Spiders at Old Dominion Monarchs · Sat 2:00 PM ET · EV +5.0% · min -114
-- Nebraska Cornhuskers ML -112 (-112) · Nebraska Cornhuskers at Creighton Bluejays · Sat 1:00 PM ET · EV +4.1% · min -115
 - Notre Dame Fighting Irish -1.5 (+109) · TCU Horned Frogs at Notre Dame Fighting Irish · Sat 2:00 PM ET · EV +3.9% · min +105
 - Eastern Illinois Panthers ML +500 (+500) · Eastern Illinois Panthers at Bellarmine Knights · Sat 2:00 PM ET · EV +3.7% · min +496
 - Texas A&M-Corpus Christi Islanders ML -115 (-115) · Texas A&M-Corpus Christi Islanders at Nicholls Colonels · Sat 4:00 PM ET · EV +3.5% · min -116
 - Cal State Bakersfield Roadrunners ML -115 (-115) · Cal State Northridge Matadors at Cal State Bakersfield Roadrunners · Sat 5:00 PM ET · EV +3.4% · min -116
 - North Carolina A&T Aggies ML -175 (-175) · North Carolina A&T Aggies at Maryland Eastern Shore Hawks · Sat 2:00 PM ET · EV +3.1% · min -176
+- Austin Peay Governors ML -115 (-115) · Kennesaw State Owls at Austin Peay Governors · Sat 5:30 PM ET · EV +2.7% · min -114
+- Florida International Panthers ML -135 (-135) · Florida International Panthers at Jacksonville Dolphins · Sat 3:00 PM ET · EV +2.6% · min -134
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $544.43 · 232-211-0 · logged this run 2 · open 31
+Bankroll $544.43 · 232-211-0 · logged this run 0 · open 31
 
 ## Data gaps
 
-- no line posted yet (30): Christendom Crusaders @ Liberty Flames, Johnson C. Smith Golden Bulls @ Georgia Southern Eagles, Pensacola Christian PENSACOLA CHRISTIAN @ West Florida Argonauts, Florida Polytechnic Phoenix @ North Florida Ospreys, Brescia Bearcats @ Chattanooga Mocs, Kansas Christian Falcons @ Central Arkansas Bears, Alfred State Pioneers @ Binghamton Bearcats, Rhodes Lynx @ Lipscomb Bisons, Vermont Catamounts @ Florida Gators, Maryland Terrapins @ Ohio State Buckeyes, UT Martin Skyhawks @ South Carolina Gamecocks, Fairfield Stags @ Merrimack Warriors, Southern Indiana Screaming Eagles @ Indiana State Sycamores, Marist Red Foxes @ Iona Gaels, Princeton Tigers @ Northeastern Huskies …
+- no line posted yet (30): Pensacola Christian PENSACOLA CHRISTIAN @ West Florida Argonauts, Florida Polytechnic Phoenix @ North Florida Ospreys, Brescia Bearcats @ Chattanooga Mocs, Kansas Christian Falcons @ Central Arkansas Bears, Alfred State Pioneers @ Binghamton Bearcats, Rhodes Lynx @ Lipscomb Bisons, Vermont Catamounts @ Florida Gators, Maryland Terrapins @ Ohio State Buckeyes, UT Martin Skyhawks @ South Carolina Gamecocks, Fairfield Stags @ Merrimack Warriors, Southern Indiana Screaming Eagles @ Indiana State Sycamores, Marist Red Foxes @ Iona Gaels, Princeton Tigers @ Northeastern Huskies, Mount St. Mary's Mountaineers @ Canisius Golden Griffins, Le Moyne Dolphins @ Clemson Tigers …
 - possession data coverage: 0.988
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
