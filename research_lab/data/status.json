@@ -20,7 +20,7 @@
   "title": "\ud83e\uddea Research Lab (PAPER) 12/03"
  },
  "last_run": {
-  "at": "2026-12-05T00:44:19.024834Z",
+  "at": "2026-12-05T00:47:59.172750Z",
   "best_price": {
    "compared": 0,
    "new_picks": 0,
@@ -35,14 +35,14 @@
   },
   "book_errors": 0,
   "coles_plays": {
-   "app_props": 12877,
+   "app_props": 12884,
    "apps": {
     "PrizePicks": {
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.prizepicks.com/projections?per_page=2000&single_stat=true&game_mode=pickem",
      "props": null,
      "skipped": {
-      "event_type": 1760,
-      "not_standard": 42317
+      "event_type": 1744,
+      "not_standard": 42353
      },
      "tried": [
       "partner-api.prizepicks.com/projections: 200 but 0 usable",
@@ -52,7 +52,7 @@
     },
     "Sleeper": {
      "error": null,
-     "props": 2559,
+     "props": 2566,
      "tried": null,
      "url": null
     },
@@ -75,14 +75,14 @@
     ]
    },
    "closest": [
-    "Sleeper Roman Kantserov Under 0.5 Assists -294 vs fair -258 (-3.5%)",
     "Sleeper Beckett Sennecke Under 0.5 Assists -161 vs fair -146 (-3.8%)",
+    "Sleeper Roman Kantserov Under 0.5 Assists -303 vs fair -258 (-4.2%)",
     "Sleeper Drew O'Connor Over 1.5 Shots On Goal -112 vs fair -102 (-4.4%)",
     "Sleeper Brock Boeser Over 0.5 Points -189 vs fair -166 (-4.6%)",
+    "Sleeper Sam Rinzel Over 0.5 Points -104 vs fair +106 (-5.1%)",
     "Sleeper Dylan Harper Over 17.5 Points -125 vs fair -111 (-5.2%)",
     "Sleeper Konsta Helenius Under 0.5 Points -256 vs fair -213 (-5.4%)",
-    "Sleeper Jack Quinn Under 0.5 Goals -244 vs fair -204 (-5.4%)",
-    "Sleeper Konsta Helenius Under 0.5 Assists -556 vs fair -403 (-5.5%)"
+    "Sleeper Jack Quinn Under 0.5 Goals -244 vs fair -204 (-5.4%)"
    ],
    "clv_tracked": 0,
    "edges": 0,
@@ -94,6 +94,7 @@
   },
   "data_failures": [],
   "ev": {
+   "book_offers": 220,
    "books": {
     "credits_today": 6,
     "daily_credits": 6,
@@ -104,11 +105,13 @@
     "taken_at": "2026-12-04T09:17:39.058424Z"
    },
    "errors": [],
-   "games": 0,
-   "picks": 0
+   "games": 27,
+   "kalshi_offers": 40,
+   "picks": 258,
+   "polymarket_offers": 52
   },
   "maker_candidates": {
-   "candidates": 0,
+   "candidates": 60,
    "sharp_agrees": 0
   },
   "my_bets": {
@@ -124,42 +127,55 @@
    "settled": 0
   },
   "odds_fam_board": {
-   "arbs_possible": 0,
+   "arbs_possible": 256,
    "bets_graded": 0,
    "clv_scored": 0,
    "props": 548,
-   "rows": 548
+   "rows": 806
   },
   "paper_only": true,
   "pinnacle": {
    "budget": 90,
    "errors": [],
-   "fetched": [],
-   "kalshi_markets": 0,
-   "matched": 0,
-   "note": "no Pinnacle fetch due this round",
-   "pinnacle_games": 0,
-   "requests_today": 78,
-   "samples": [],
+   "fetched": [
+    "football",
+    "basketball"
+   ],
+   "kalshi_markets": 1842,
+   "matched": 142,
+   "ncaaf_lines_saved": 8,
+   "pinnacle_games": 31,
+   "requests_today": 80,
+   "samples": [
+    "no_pinnacle_match: Jacksonville St. vs Liberty: Liberty wins",
+    "no_pinnacle_match: Jacksonville St. vs Liberty: Jacksonville St. wins",
+    "no_pinnacle_match: Louisiana Tech vs Georgia Southern: Georgia Southern wins",
+    "no_pinnacle_match: Louisiana Tech vs Georgia Southern: Louisiana Tech wins",
+    "no_pinnacle_match: North Dakota St. vs New Mexico: New Mexico wins",
+    "no_pinnacle_match: North Dakota St. vs New Mexico: North Dakota St. wins",
+    "no_pinnacle_match: Tennessee Tech vs Youngstown St.: Youngstown St. wins",
+    "no_pinnacle_match: Tennessee Tech vs Youngstown St.: Tennessee Tech wins"
+   ],
    "skipped": [
-    "football: next in 2 min",
-    "basketball: next in 2 min",
     "hockey: saving budget for game windows",
     "baseball: saving budget for game windows",
     "soccer: saving budget for game windows",
     "tennis: saving budget for game windows"
    ],
-   "unmatched": {}
+   "unmatched": {
+    "no_pinnacle_match": 1246,
+    "pinnacle_line_not_offered": 454
+   }
   },
   "prop_board": {
    "new_plays": 0,
-   "props": 0,
+   "props": 119,
    "pushed": 0,
    "settled": 0
   },
   "reconciled": true,
   "sharp_plays": {
-   "games": 0,
+   "games": 15,
    "new_plays": 0,
    "pushed": 0,
    "settled": 0
@@ -221,13 +237,13 @@
   "strategies": {
    "EV_FINDER_v2": {
     "filled": 0,
-    "no_fill": 0,
+    "no_fill": 1,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 3,
     "reconcile_problems": [],
-    "rejected": 0,
-    "scanned": 0,
+    "rejected": 2,
+    "scanned": 258,
     "settle": {
      "marked": 14,
      "pending": 17,
@@ -242,7 +258,7 @@
     "qualified": 0,
     "reconcile_problems": [],
     "rejected": 0,
-    "scanned": 0,
+    "scanned": 258,
     "settle": {
      "marked": 8,
      "pending": 10,
@@ -251,6 +267,6 @@
    }
   }
  },
- "last_success": "2026-12-05T00:44:19.024834Z",
+ "last_success": "2026-12-05T00:47:59.172750Z",
  "report_sent": "20261031"
 }
