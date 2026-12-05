@@ -1,17 +1,17 @@
 # NCAA Basketball Model — daily report 2026-12-05
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-05T22:45:22+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-05T23:00:30+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
-**Paper bankroll:** $517.91 (start $500, at risk $10.00) · ¼-Kelly comparison $523.25
-**Season to date (BET tier):** 30-26-0 · flat P/L $+17.91 (+6.6% on risk) · ¼-Kelly P/L $+23.25 · beat close 34%
+**Paper bankroll:** $512.91 (start $500, at risk $5.00) · ¼-Kelly comparison $519.80
+**Season to date (BET tier):** 30-27-0 · flat P/L $+12.91 (+4.7% on risk) · ¼-Kelly P/L $+19.80 · beat close 35%
 
 ## Qualified bets (0)
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (13) — positive EV but not a qualified bet
+## Watch list (14) — positive EV but not a qualified bet
 
 - Missouri Tigers ML +220 (+220) · Kansas Jayhawks at Missouri Tigers · Sun 5:00 PM ET · EV +6.9% · min +208
 - UAlbany Great Danes ML -142 (-142) · Army Black Knights at UAlbany Great Danes · Sat 7:00 PM ET · EV +5.9% · min -152
@@ -28,11 +28,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $542.49 · 240-219-0 · logged this run 0 · open 16
+Bankroll $532.49 · 240-221-0 · logged this run 4 · open 18
 
 ## Data gaps
 
-- no line posted yet (15): Vermont Catamounts @ Florida Gators, Le Moyne Dolphins @ Clemson Tigers, American University Eagles @ UCF Knights, Alice Lloyd Eagles @ UNC Asheville Bulldogs, North Carolina Wesleyan Battling Bishops @ Elon Phoenix, William Peace Pacers @ High Point Panthers, Maine Maritime Mariners @ Dartmouth Big Green, Navy Midshipmen @ Air Force Falcons, Calumet St. Joseph Crimson Wave @ UIC Flames, Brown Bears @ Central Connecticut Blue Devils, Mississippi Valley State Delta Devils @ North Texas Mean Green, Longwood Lancers @ James Madison Dukes, Arkansas-Pine Bluff Golden Lions @ Texas A&M Aggies, Medgar Evers Cougars @ New Haven Chargers, Life University Running Eagles @ West Georgia Wolves
-- possession data coverage: 0.964
+- no line posted yet (8): Alice Lloyd Eagles @ UNC Asheville Bulldogs, North Carolina Wesleyan Battling Bishops @ Elon Phoenix, William Peace Pacers @ High Point Panthers, Maine Maritime Mariners @ Dartmouth Big Green, Calumet St. Joseph Crimson Wave @ UIC Flames, Brown Bears @ Central Connecticut Blue Devils, Medgar Evers Cougars @ New Haven Chargers, Life University Running Eagles @ West Georgia Wolves
+- possession data coverage: 0.98
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
