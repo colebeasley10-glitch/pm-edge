@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-05T10:00:48.013630Z",
+ "ran_at": "2026-12-05T10:15:39.821460Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -17,7 +17,7 @@
    }
   },
   "polymarket": {
-   "picks_found": 6,
+   "picks_found": 7,
    "opened": 0,
    "skipped": {},
    "benched": true,
@@ -51,6 +51,13 @@
      "edge": 0.1954
     },
     {
+     "ticker": "KXISLGAME-26DEC051315HAHIRG-HAH",
+     "side": "NO",
+     "ask": 0.56,
+     "fair": 0.735,
+     "edge": 0.1574
+    },
+    {
      "ticker": "KXNCAAHGAME-26DEC05BCUML-UML",
      "side": "NO",
      "ask": 0.77,
@@ -60,18 +67,18 @@
     {
      "ticker": "KXHNLGAME-26DEC05SLAHAJ-HAJ",
      "side": "NO",
-     "ask": 0.52,
+     "ask": 0.53,
      "fair": 0.565,
-     "edge": 0.0271
+     "edge": 0.0172
     }
    ],
-   "shadow_opened": 0,
+   "shadow_opened": 1,
    "diag": {
     "poly_events": 600,
-    "poly_games": 283,
-    "kalshi_events": 1649,
-    "matched": 201,
-    "priced": 377,
+    "poly_games": 287,
+    "kalshi_events": 1646,
+    "matched": 204,
+    "priced": 387,
     "best_gaps": [
      [
       0.32,
@@ -99,11 +106,11 @@
      ],
      [
       0.015,
-      "KXENGNLGAME-26DEC05GATHOR-GAT"
+      "KXECULPGAME-26DEC05MANMUR-MUR"
      ],
      [
-      0.015,
-      "KXECULPGAME-26DEC05MANMUR-MUR"
+      0.01,
+      "KXHUNNB1GAME-26DEC05NYIMTK-NYI"
      ]
     ]
    }
@@ -115,80 +122,29 @@
   },
   "sharp": {
    "picks_found": 4,
-   "opened": 4,
-   "skipped": {},
+   "opened": 2,
+   "skipped": {
+    "same_game": 1,
+    "already_holding": 1
+   },
    "diag": {
-    "skipped_settles_late": 0
+    "skipped_settles_late": 2
    }
   },
   "crypto": {
-   "picks_found": 4,
+   "picks_found": 0,
    "opened": 0,
    "skipped": {},
    "benched": true,
-   "shadow": [
-    {
-     "ticker": "KXETHD-26DEC0506-T1379.99",
-     "side": "NO",
-     "ask": 0.12,
-     "fair": 0.2574,
-     "edge": 0.13
-    },
-    {
-     "ticker": "KXBTCD-26DEC0506-T43899.99",
-     "side": "NO",
-     "ask": 0.09,
-     "fair": 0.2152,
-     "edge": 0.1195
-    },
-    {
-     "ticker": "KXETHD-26DEC0506-T1374.99",
-     "side": "NO",
-     "ask": 0.07,
-     "fair": 0.1924,
-     "edge": 0.1178
-    },
-    {
-     "ticker": "KXBTCD-26DEC0506-T43999.99",
-     "side": "NO",
-     "ask": 0.13,
-     "fair": 0.2542,
-     "edge": 0.1162
-    }
-   ],
+   "shadow": [],
    "shadow_opened": 0,
    "diag": {
-    "markets_priced": 488,
+    "markets_priced": 0,
     "vol": {
-     "BTC-USD": 0.014422633979953102,
-     "ETH-USD": 0.01341828523214331
+     "BTC-USD": 0.014482734213960987,
+     "ETH-USD": 0.013533449569434058
     },
-    "best": [
-     [
-      -0.52,
-      "KXETHD-26DEC0506-T1564.99"
-     ],
-     [
-      -0.42,
-      "KXETHD-26DEC0506-T1559.99"
-     ],
-     [
-      -0.41,
-      "KXETHD-26DEC0506-T1554.99"
-     ],
-     [
-      -0.37,
-      "KXETHD-26DEC0506-T1539.99"
-     ],
-     [
-      -0.37,
-      "KXETHD-26DEC0506-T1549.99"
-     ],
-     [
-      -0.35,
-      "KXETHD-26DEC0506-T1534.99"
-     ]
-    ]
+    "best": []
    }
   }
  },
@@ -199,8 +155,8 @@
   "0": "20261027"
  },
  "update": {
-  "marked": 23,
-  "settled": 1
+  "marked": 26,
+  "settled": 0
  },
  "shadow_update": {
   "marked": 5,
@@ -229,19 +185,6 @@
  },
  "standings": [
   {
-   "strategy": "sharp",
-   "picks": 6805,
-   "open": 27,
-   "won": 3779,
-   "lost": 2999,
-   "pl": -2544.459999999955,
-   "risked": 67929.68000000023,
-   "clv_sum": -5339.01,
-   "clv_n": 6699,
-   "roi": -0.03745726463012849,
-   "clv": -0.7969861173309449
-  },
-  {
    "strategy": "weather",
    "picks": 67,
    "open": 0,
@@ -253,6 +196,19 @@
    "clv_n": 20,
    "roi": -0.3250743750277521,
    "clv": -0.8
+  },
+  {
+   "strategy": "sharp",
+   "picks": 6807,
+   "open": 28,
+   "won": 3779,
+   "lost": 3000,
+   "pl": -2554.4699999999552,
+   "risked": 67939.69000000022,
+   "clv_sum": -5365.51,
+   "clv_n": 6700,
+   "roi": -0.03759908236260641,
+   "clv": -0.8008223880597015
   },
   {
    "strategy": "crypto",
@@ -297,8 +253,8 @@
   },
   {
    "strategy": "polymarket",
-   "picks": 346,
-   "open": 6,
+   "picks": 347,
+   "open": 7,
    "won": 131,
    "lost": 209,
    "pl": -423.79999999999995,
