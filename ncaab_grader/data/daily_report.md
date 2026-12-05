@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-05
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-05T19:00:29+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-05T19:15:27+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -75,6 +75,6 @@ Bankroll $544.43 · 232-211-0 · logged this run 0 · open 31
 ## Data gaps
 
 - no line posted yet (30): Alfred State Pioneers @ Binghamton Bearcats, Rhodes Lynx @ Lipscomb Bisons, Vermont Catamounts @ Florida Gators, Maryland Terrapins @ Ohio State Buckeyes, UT Martin Skyhawks @ South Carolina Gamecocks, Fairfield Stags @ Merrimack Warriors, Southern Indiana Screaming Eagles @ Indiana State Sycamores, Marist Red Foxes @ Iona Gaels, Princeton Tigers @ Northeastern Huskies, Mount St. Mary's Mountaineers @ Canisius Golden Griffins, Le Moyne Dolphins @ Clemson Tigers, American University Eagles @ UCF Knights, Wake Forest Demon Deacons @ Massachusetts Minutemen, North Alabama Lions @ Charlotte 49ers, Davidson Wildcats @ Charleston Cougars …
-- possession data coverage: 0.988
+- possession data coverage: 0.986
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
