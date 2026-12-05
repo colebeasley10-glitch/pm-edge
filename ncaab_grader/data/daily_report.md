@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-04
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-05T00:45:23+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-05T01:00:31+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -74,7 +74,7 @@ Bankroll $544.97 · 231-210-0 · logged this run 0 · open 17
 
 ## Data gaps
 
-- no line posted yet (30): Augustana (IL) Vikings @ Loyola Chicago Ramblers, Wartburg Knights @ Northern Iowa Panthers, Christendom Crusaders @ Liberty Flames, Johnson C. Smith Golden Bulls @ Georgia Southern Eagles, Pensacola Christian PENSACOLA CHRISTIAN @ West Florida Argonauts, Florida Polytechnic Phoenix @ North Florida Ospreys, Eastern Illinois Panthers @ Bellarmine Knights, UMBC Retrievers @ Delaware State Hornets, Brescia Bearcats @ Chattanooga Mocs, Presbyterian Blue Hose @ Morehead State Eagles, St. Thomas Tommies @ Bucknell Bison, Incarnate Word Cardinals @ SE Louisiana Lions, Mercyhurst Lakers @ Morgan State Bears, Long Island University Sharks @ George Washington Revolutionaries, Kansas Christian Falcons @ Central Arkansas Bears …
+- no line posted yet (30): Christendom Crusaders @ Liberty Flames, Johnson C. Smith Golden Bulls @ Georgia Southern Eagles, Pensacola Christian PENSACOLA CHRISTIAN @ West Florida Argonauts, Florida Polytechnic Phoenix @ North Florida Ospreys, Eastern Illinois Panthers @ Bellarmine Knights, UMBC Retrievers @ Delaware State Hornets, Brescia Bearcats @ Chattanooga Mocs, Presbyterian Blue Hose @ Morehead State Eagles, St. Thomas Tommies @ Bucknell Bison, Incarnate Word Cardinals @ SE Louisiana Lions, Mercyhurst Lakers @ Morgan State Bears, Long Island University Sharks @ George Washington Revolutionaries, Kansas Christian Falcons @ Central Arkansas Bears, Southern Jaguars @ Fresno State Bulldogs, Winthrop Eagles @ Coastal Carolina Chanticleers …
 - possession data coverage: 0.988
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
