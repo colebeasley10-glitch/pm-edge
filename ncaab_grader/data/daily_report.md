@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-05
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-06T03:45:24+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-06T04:00:33+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -30,6 +30,6 @@ Bankroll $535.72 · 246-226-0 · logged this run 0 · open 11
 ## Data gaps
 
 - no line posted yet (7): Alice Lloyd Eagles @ UNC Asheville Bulldogs, North Carolina Wesleyan Battling Bishops @ Elon Phoenix, William Peace Pacers @ High Point Panthers, Maine Maritime Mariners @ Dartmouth Big Green, Calumet St. Joseph Crimson Wave @ UIC Flames, Medgar Evers Cougars @ New Haven Chargers, Life University Running Eagles @ West Georgia Wolves
-- possession data coverage: 0.978
+- possession data coverage: 0.985
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
