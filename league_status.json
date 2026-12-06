@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-06T08:00:44.700955Z",
+ "ran_at": "2026-12-06T08:15:41.152303Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -40,10 +40,10 @@
    "shadow_opened": 0,
    "diag": {
     "poly_events": 600,
-    "poly_games": 180,
-    "kalshi_events": 1338,
-    "matched": 130,
-    "priced": 241,
+    "poly_games": 181,
+    "kalshi_events": 1335,
+    "matched": 132,
+    "priced": 243,
     "best_gaps": [
      [
       0.325,
@@ -59,23 +59,23 @@
      ],
      [
       0.015,
+      "KXNCAAMBGAME-26DEC06MSMCAN-MSM"
+     ],
+     [
+      0.015,
       "KXLIGUE1GAME-26DEC06RENSTB-REN"
      ],
      [
       0.015,
-      "KXDOTA2GAME-26DEC060600TYLIQUID-TY"
+      "KXDOTA2GAME-26DEC060600NEMPLAT-NEM"
      ],
      [
       0.015,
+      "KXCS2GAME-26DEC060400LTNIC-LT"
+     ],
+     [
+      0.01,
       "KXCS2GAME-26DEC061700PAINTDP-PAIN"
-     ],
-     [
-      0.005,
-      "KXUCLGAME-26DEC08AEKGAL-GAL"
-     ],
-     [
-      0.005,
-      "KXTFF1LIGGAME-26DEC06MUGANT-MUG"
      ]
     ]
    }
@@ -87,82 +87,28 @@
   },
   "sharp": {
    "picks_found": 4,
-   "opened": 2,
+   "opened": 3,
    "skipped": {
-    "same_game": 2
+    "already_holding": 1
    },
    "diag": {
-    "skipped_settles_late": 0
+    "skipped_settles_late": 1
    }
   },
   "crypto": {
-   "picks_found": 4,
+   "picks_found": 0,
    "opened": 0,
    "skipped": {},
    "benched": true,
-   "shadow": [
-    {
-     "ticker": "KXBTCD-26DEC0604-T44599.99",
-     "side": "YES",
-     "ask": 0.11,
-     "fair": 0.2898,
-     "edge": 0.1729
-    },
-    {
-     "ticker": "KXBTCD-26DEC0604-T44499.99",
-     "side": "YES",
-     "ask": 0.15,
-     "fair": 0.3279,
-     "edge": 0.169
-    },
-    {
-     "ticker": "KXBTCD-26DEC0604-T44699.99",
-     "side": "YES",
-     "ask": 0.08,
-     "fair": 0.2539,
-     "edge": 0.1688
-    },
-    {
-     "ticker": "KXBTCD-26DEC0604-T43499.99",
-     "side": "NO",
-     "ask": 0.09,
-     "fair": 0.2572,
-     "edge": 0.1615
-    }
-   ],
+   "shadow": [],
    "shadow_opened": 0,
    "diag": {
-    "markets_priced": 488,
+    "markets_priced": 0,
     "vol": {
-     "BTC-USD": 0.01667135793434327,
-     "ETH-USD": 0.016812297790304017
+     "BTC-USD": 0.016653912859529153,
+     "ETH-USD": 0.016813517176346653
     },
-    "best": [
-     [
-      -0.8,
-      "KXETHD-26DEC0604-T1514.99"
-     ],
-     [
-      -0.76,
-      "KXETHD-26DEC0604-T1539.99"
-     ],
-     [
-      -0.76,
-      "KXETHD-26DEC0604-T1544.99"
-     ],
-     [
-      -0.76,
-      "KXETHD-26DEC0604-T1564.99"
-     ],
-     [
-      -0.75,
-      "KXETHD-26DEC0604-T1524.99"
-     ],
-     [
-      -0.75,
-      "KXETHD-26DEC0604-T1569.99"
-     ]
-    ]
+    "best": []
    }
   }
  },
@@ -173,12 +119,12 @@
   "0": "20261027"
  },
  "update": {
-  "marked": 16,
+  "marked": 17,
   "settled": 0
  },
  "shadow_update": {
   "marked": 2,
-  "settled": 0
+  "settled": 4
  },
  "live_sharp": {
   "enabled": false,
@@ -204,16 +150,16 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 6938,
-   "open": 18,
+   "picks": 6941,
+   "open": 20,
    "won": 3868,
-   "lost": 3052,
-   "pl": -2452.769999999949,
-   "risked": 69344.99000000017,
-   "clv_sum": -4903.610000000001,
-   "clv_n": 6840,
-   "roi": -0.035370543711952994,
-   "clv": -0.7169020467836258
+   "lost": 3053,
+   "pl": -2463.139999999949,
+   "risked": 69355.36000000016,
+   "clv_sum": -4927.110000000001,
+   "clv_n": 6841,
+   "roi": -0.035514774921504885,
+   "clv": -0.720232422160503
   },
   {
    "strategy": "weather",
@@ -259,15 +205,15 @@
   {
    "strategy": "crypto",
    "picks": 588,
-   "open": 4,
+   "open": 0,
    "won": 81,
-   "lost": 503,
-   "pl": -832.0299999999964,
-   "risked": 6137.030000000003,
-   "clv_sum": 762.5,
-   "clv_n": 584,
-   "roi": -0.13557535159515205,
-   "clv": 1.3056506849315068
+   "lost": 507,
+   "pl": -874.3399999999965,
+   "risked": 6179.340000000004,
+   "clv_sum": 728.5,
+   "clv_n": 588,
+   "roi": -0.14149407541905704,
+   "clv": 1.2389455782312926
   },
   {
    "strategy": "polymarket",
