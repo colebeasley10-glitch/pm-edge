@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-06
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-06T20:15:24+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-06T20:30:26+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,12 +11,11 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (5) — positive EV but not a qualified bet
+## Watch list (4) — positive EV but not a qualified bet
 
 - Missouri Tigers ML +220 (+220) · Kansas Jayhawks at Missouri Tigers · Sun 5:00 PM ET · EV +6.9% · min +208
 - NC State Wolfpack ML +170 (+170) · NC State Wolfpack at Tennessee Volunteers · Sun 7:00 PM ET · EV +4.0% · min +168
 - OVER 146.5 (-105) · NC State Wolfpack at Tennessee Volunteers · Sun 7:00 PM ET · EV +1.6% · min -102
-- OVER 130.5 (-105) · Brown Bears at Central Connecticut Blue Devils · Sun 3:30 PM ET · EV +1.6% · min -102
 - OVER 143.5 (-105) · Mississippi Valley State Delta Devils at North Texas Mean Green · Sun 4:00 PM ET · EV +1.5% · min -102
 
 ## Home-court spread TEST (paper, own $500 — not bets)
