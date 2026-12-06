@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-06
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-06T19:45:24+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-06T20:00:27+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -21,11 +21,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $525.72 · 246-228-0 · logged this run 0 · open 11
+Bankroll $529.94 · 248-229-0 · logged this run 0 · open 8
 
 ## Data gaps
 
-- no line posted yet (21): Calumet St. Joseph Crimson Wave @ UIC Flames, Medgar Evers Cougars @ New Haven Chargers, Life University Running Eagles @ West Georgia Wolves, Southern Virginia Knights @ Western Carolina Catamounts, Christendom Crusaders @ VMI Keydets, York (NY) Cardinals @ Army Black Knights, Indiana Hoosiers @ Iowa Hawkeyes, Pennsylvania Quakers @ Lafayette Leopards, East Texas A&M Lions @ Lamar Cardinals, NJIT Highlanders @ Seton Hall Pirates, Houston Christian Huskies @ SE Louisiana Lions, North Carolina Central Eagles @ VCU Rams, Mercyhurst Lakers @ Coppin State Eagles, Warren Wilson Owls @ Charleston Southern Buccaneers, Fairleigh Dickinson Knights @ Fordham Rams …
-- possession data coverage: 0.987
+- no line posted yet (21): Medgar Evers Cougars @ New Haven Chargers, Life University Running Eagles @ West Georgia Wolves, Southern Virginia Knights @ Western Carolina Catamounts, Christendom Crusaders @ VMI Keydets, York (NY) Cardinals @ Army Black Knights, Pennsylvania Quakers @ Lafayette Leopards, East Texas A&M Lions @ Lamar Cardinals, NJIT Highlanders @ Seton Hall Pirates, Houston Christian Huskies @ SE Louisiana Lions, North Carolina Central Eagles @ VCU Rams, Mercyhurst Lakers @ Coppin State Eagles, Warren Wilson Owls @ Charleston Southern Buccaneers, Fairleigh Dickinson Knights @ Fordham Rams, Alabama A&M Bulldogs @ Mississippi State Bulldogs, Welch Flames @ Tennessee Tech Golden Eagles …
+- possession data coverage: 0.985
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
