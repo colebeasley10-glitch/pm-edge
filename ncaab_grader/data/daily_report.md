@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-06
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-06T22:00:32+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-06T22:15:23+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -23,6 +23,6 @@ Bankroll $534.60 · 250-230-0 · logged this run 0 · open 5
 ## Data gaps
 
 - no line posted yet (19): Life University Running Eagles @ West Georgia Wolves, Southern Virginia Knights @ Western Carolina Catamounts, Christendom Crusaders @ VMI Keydets, York (NY) Cardinals @ Army Black Knights, Pennsylvania Quakers @ Lafayette Leopards, East Texas A&M Lions @ Lamar Cardinals, NJIT Highlanders @ Seton Hall Pirates, Houston Christian Huskies @ SE Louisiana Lions, North Carolina Central Eagles @ VCU Rams, Mercyhurst Lakers @ Coppin State Eagles, Warren Wilson Owls @ Charleston Southern Buccaneers, Fairleigh Dickinson Knights @ Fordham Rams, Alabama A&M Bulldogs @ Mississippi State Bulldogs, Welch Flames @ Tennessee Tech Golden Eagles, Texas A&M-Corpus Christi Islanders @ LSU New Orleans Privateers …
-- possession data coverage: 0.984
+- possession data coverage: 0.983
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
