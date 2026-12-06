@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-05
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-06T02:30:27+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-06T02:45:27+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,11 +11,12 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (9) — positive EV but not a qualified bet
+## Watch list (10) — positive EV but not a qualified bet
 
 - Missouri Tigers ML +220 (+220) · Kansas Jayhawks at Missouri Tigers · Sun 5:00 PM ET · EV +6.9% · min +208
 - UT Martin Skyhawks ML +850 (+850) · UT Martin Skyhawks at South Carolina Gamecocks · Sun 12:00 PM ET · EV +5.5% · min +828
 - NC State Wolfpack ML +170 (+170) · NC State Wolfpack at Tennessee Volunteers · Sun 7:00 PM ET · EV +4.0% · min +168
+- Princeton Tigers ML -115 (-115) · Princeton Tigers at Northeastern Huskies · Sun 1:00 PM ET · EV +3.5% · min -116
 - OVER 140.5 (-105) · Rider Broncs at Niagara Purple Eagles · Sun 2:00 PM ET · EV +1.7% · min -102
 - OVER 134.5 (-105) · Louisiana Ragin' Cajuns at Tulane Green Wave · Sun 2:00 PM ET · EV +1.7% · min -102
 - OVER 146.5 (-105) · NC State Wolfpack at Tennessee Volunteers · Sun 7:00 PM ET · EV +1.6% · min -102
@@ -25,11 +26,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $521.80 · 242-225-0 · logged this run 0 · open 15
+Bankroll $526.41 · 244-226-0 · logged this run 0 · open 12
 
 ## Data gaps
 
 - no line posted yet (7): Alice Lloyd Eagles @ UNC Asheville Bulldogs, North Carolina Wesleyan Battling Bishops @ Elon Phoenix, William Peace Pacers @ High Point Panthers, Maine Maritime Mariners @ Dartmouth Big Green, Calumet St. Joseph Crimson Wave @ UIC Flames, Medgar Evers Cougars @ New Haven Chargers, Life University Running Eagles @ West Georgia Wolves
-- possession data coverage: 0.986
+- possession data coverage: 0.979
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
