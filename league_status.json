@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-06T14:30:43.464060Z",
+ "ran_at": "2026-12-06T14:45:40.444114Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -17,7 +17,7 @@
    }
   },
   "polymarket": {
-   "picks_found": 1,
+   "picks_found": 2,
    "opened": 0,
    "skipped": {},
    "benched": true,
@@ -26,29 +26,36 @@
      "ticker": "KXEREDIVISIEGAME-26DEC06ADOEXC-ADO",
      "side": "NO",
      "ask": 0.62,
-     "fair": 0.99,
-     "edge": 0.3531
+     "fair": 0.992,
+     "edge": 0.3551
+    },
+    {
+     "ticker": "KXEREDIVISIEGAME-26DEC06ADOEXC-EXC",
+     "side": "NO",
+     "ask": 0.69,
+     "fair": 0.9855,
+     "edge": 0.2805
     }
    ],
    "shadow_opened": 0,
    "diag": {
     "poly_events": 600,
-    "poly_games": 137,
-    "kalshi_events": 1240,
-    "matched": 92,
-    "priced": 175,
+    "poly_games": 130,
+    "kalshi_events": 1234,
+    "matched": 87,
+    "priced": 166,
     "best_gaps": [
      [
       0.015,
+      "KXNCAAWBGAME-26DEC06VILLDREX-DREX"
+     ],
+     [
+      0.015,
+      "KXNCAAMBGAME-26DEC06NAVYAFA-NAVY"
+     ],
+     [
+      0.015,
       "KXDOTA2GAME-26DEC061300ICGL-GL"
-     ],
-     [
-      0.01,
-      "KXCODGAME-26DEC061530M80C9NY-M80"
-     ],
-     [
-      0.005,
-      "KXUCLGAME-26DEC09SLOSHA-SLO"
      ],
      [
       0.005,
@@ -60,11 +67,11 @@
      ],
      [
       0.005,
-      "KXSLGREECEGAME-26DEC06OFITRI-TRI"
+      "KXUCLGAME-26DEC08BARMCI-BAR"
      ],
      [
       0.005,
-      "KXNCAAMBGAME-26DEC06UNACHAR-UNA"
+      "KXSLGREECEGAME-26DEC06OFITRI-TRI"
      ],
      [
       0.005,
@@ -80,12 +87,13 @@
   },
   "sharp": {
    "picks_found": 4,
-   "opened": 3,
+   "opened": 2,
    "skipped": {
-    "already_holding": 1
+    "already_holding": 1,
+    "same_game": 1
    },
    "diag": {
-    "skipped_settles_late": 0
+    "skipped_settles_late": 3
    }
   },
   "crypto": {
@@ -97,63 +105,63 @@
     {
      "ticker": "KXETHD-26DEC0617-T1389.99",
      "side": "NO",
-     "ask": 0.13,
-     "fair": 0.2855,
-     "edge": 0.1475
+     "ask": 0.16,
+     "fair": 0.3198,
+     "edge": 0.1503
     },
     {
      "ticker": "KXETHD-26DEC0617-T1469.99",
      "side": "YES",
-     "ask": 0.19,
-     "fair": 0.335,
-     "edge": 0.134
+     "ask": 0.14,
+     "fair": 0.2937,
+     "edge": 0.1453
     },
     {
-     "ticker": "KXETHD-26DEC0617-T1509.99",
-     "side": "YES",
-     "ask": 0.05,
-     "fair": 0.1834,
-     "edge": 0.1301
+     "ticker": "KXBTCD-26DEC0617-T44249.99",
+     "side": "NO",
+     "ask": 0.1,
+     "fair": 0.2435,
+     "edge": 0.1371
     },
     {
-     "ticker": "KXBTCD-26DEC0617-T48249.99",
+     "ticker": "KXBTCD-26DEC0617-T47749.99",
      "side": "YES",
-     "ask": 0.09,
-     "fair": 0.2221,
-     "edge": 0.1263
+     "ask": 0.1,
+     "fair": 0.2324,
+     "edge": 0.1261
     }
    ],
    "shadow_opened": 0,
    "diag": {
     "markets_priced": 120,
     "vol": {
-     "BTC-USD": 0.015912950947452792,
-     "ETH-USD": 0.016481024066730597
+     "BTC-USD": 0.01587382792928434,
+     "ETH-USD": 0.016464143647895862
     },
     "best": [
      [
-      -0.166,
+      -0.17,
       "KXETHD-26DEC0617-T1389.99"
      ],
      [
-      -0.148,
-      "KXBTCD-26DEC0617-T44749.99"
-     ],
-     [
-      -0.145,
-      "KXBTCD-26DEC0617-T44499.99"
-     ],
-     [
-      0.145,
+      0.154,
       "KXETHD-26DEC0617-T1469.99"
      ],
      [
-      -0.143,
-      "KXBTCD-26DEC0617-T44999.99"
+      -0.153,
+      "KXBTCD-26DEC0617-T44249.99"
      ],
      [
-      -0.139,
-      "KXBTCD-26DEC0617-T45249.99"
+      -0.148,
+      "KXBTCD-26DEC0617-T44499.99"
+     ],
+     [
+      -0.134,
+      "KXBTCD-26DEC0617-T44749.99"
+     ],
+     [
+      0.132,
+      "KXBTCD-26DEC0617-T47749.99"
      ]
     ]
    }
@@ -166,7 +174,7 @@
   "0": "20261027"
  },
  "update": {
-  "marked": 37,
+  "marked": 40,
   "settled": 0
  },
  "shadow_update": {
@@ -197,8 +205,8 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 6992,
-   "open": 41,
+   "picks": 6994,
+   "open": 43,
    "won": 3888,
    "lost": 3063,
    "pl": -2389.8699999999476,
