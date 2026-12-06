@@ -1,6 +1,6 @@
-# NCAA Basketball Model — daily report 2026-12-05
+# NCAA Basketball Model — daily report 2026-12-06
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-06T04:45:23+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-06T05:00:31+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,7 +11,7 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (14) — positive EV but not a qualified bet
+## Watch list (15) — positive EV but not a qualified bet
 
 - North Alabama Lions ML +1200 (+1200) · North Alabama Lions at Charlotte 49ers · Sun 2:00 PM ET · EV +7.1% · min +1150
 - Missouri Tigers ML +220 (+220) · Kansas Jayhawks at Missouri Tigers · Sun 5:00 PM ET · EV +6.9% · min +208
@@ -20,11 +20,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 - Princeton Tigers ML -115 (-115) · Princeton Tigers at Northeastern Huskies · Sun 1:00 PM ET · EV +3.5% · min -116
 - Sacred Heart Pioneers ML -115 (-115) · Sacred Heart Pioneers at Saint Peter's Peacocks · Sun 2:00 PM ET · EV +3.1% · min -115
 - Siena Saints ML -155 (-155) · Siena Saints at Quinnipiac Bobcats · Sun 2:00 PM ET · EV +2.2% · min -152
+- Massachusetts Minutemen ML +500 (+500) · Wake Forest Demon Deacons at Massachusetts Minutemen · Sun 1:00 PM ET · EV +2.1% · min +506
 - OVER 140.5 (-105) · Rider Broncs at Niagara Purple Eagles · Sun 2:00 PM ET · EV +1.7% · min -102
 - OVER 134.5 (-105) · Louisiana Ragin' Cajuns at Tulane Green Wave · Sun 2:00 PM ET · EV +1.7% · min -102
 - OVER 146.5 (-105) · NC State Wolfpack at Tennessee Volunteers · Sun 7:00 PM ET · EV +1.6% · min -102
 - OVER 130.5 (-105) · Brown Bears at Central Connecticut Blue Devils · Sun 3:30 PM ET · EV +1.6% · min -102
-- OVER 143.5 (-105) · Mississippi Valley State Delta Devils at North Texas Mean Green · Sun 4:00 PM ET · EV +1.5% · min -102
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
@@ -33,6 +33,6 @@ Bankroll $530.72 · 246-227-0 · logged this run 0 · open 10
 ## Data gaps
 
 - no line posted yet (7): Alice Lloyd Eagles @ UNC Asheville Bulldogs, North Carolina Wesleyan Battling Bishops @ Elon Phoenix, William Peace Pacers @ High Point Panthers, Maine Maritime Mariners @ Dartmouth Big Green, Calumet St. Joseph Crimson Wave @ UIC Flames, Medgar Evers Cougars @ New Haven Chargers, Life University Running Eagles @ West Georgia Wolves
-- possession data coverage: 0.98
+- possession data coverage: 0.985
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
