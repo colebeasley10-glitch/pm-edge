@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-06T13:25:01.024576Z",
+ "ran_at": "2026-12-06T13:33:35.164026Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -17,7 +17,7 @@
    }
   },
   "polymarket": {
-   "picks_found": 2,
+   "picks_found": 1,
    "opened": 0,
    "skipped": {},
    "benched": true,
@@ -28,27 +28,16 @@
      "ask": 0.62,
      "fair": 0.989,
      "edge": 0.3521
-    },
-    {
-     "ticker": "KXCS2GAME-26DEC060900KALTYLOO-KAL",
-     "side": "YES",
-     "ask": 0.11,
-     "fair": 0.135,
-     "edge": 0.0181
     }
    ],
    "shadow_opened": 0,
    "diag": {
     "poly_events": 600,
     "poly_games": 150,
-    "kalshi_events": 1279,
-    "matched": 105,
+    "kalshi_events": 1274,
+    "matched": 104,
     "priced": 194,
     "best_gaps": [
-     [
-      0.025,
-      "KXCS2GAME-26DEC060900KALTYLOO-KAL"
-     ],
      [
       0.015,
       "KXDOTA2GAME-26DEC061300ICGL-GL"
@@ -64,6 +53,10 @@
      [
       0.015,
       "KXCS2GAME-26DEC061700PAINTDP-PAIN"
+     ],
+     [
+      0.015,
+      "KXCS2GAME-26DEC060900KALTYLOO-KAL"
      ],
      [
       0.01,
@@ -87,12 +80,12 @@
   },
   "sharp": {
    "picks_found": 4,
-   "opened": 2,
+   "opened": 3,
    "skipped": {
-    "already_holding": 2
+    "same_game": 1
    },
    "diag": {
-    "skipped_settles_late": 2
+    "skipped_settles_late": 0
    }
   },
   "crypto": {
@@ -102,65 +95,65 @@
    "benched": true,
    "shadow": [
     {
+     "ticker": "KXBTCD-26DEC0617-T44499.99",
+     "side": "NO",
+     "ask": 0.09,
+     "fair": 0.2542,
+     "edge": 0.1584
+    },
+    {
      "ticker": "KXETHD-26DEC0617-T1389.99",
      "side": "NO",
-     "ask": 0.18,
-     "fair": 0.3375,
-     "edge": 0.1471
+     "ask": 0.2,
+     "fair": 0.3619,
+     "edge": 0.1507
+    },
+    {
+     "ticker": "KXBTCD-26DEC0617-T44749.99",
+     "side": "NO",
+     "ask": 0.13,
+     "fair": 0.2863,
+     "edge": 0.1483
     },
     {
      "ticker": "KXBTCD-26DEC0617-T44999.99",
      "side": "NO",
-     "ask": 0.14,
-     "fair": 0.2889,
-     "edge": 0.1404
-    },
-    {
-     "ticker": "KXBTCD-26DEC0617-T48499.99",
-     "side": "YES",
-     "ask": 0.09,
-     "fair": 0.2324,
-     "edge": 0.1367
-    },
-    {
-     "ticker": "KXBTCD-26DEC0617-T48249.99",
-     "side": "YES",
-     "ask": 0.12,
-     "fair": 0.2604,
-     "edge": 0.133
+     "ask": 0.17,
+     "fair": 0.32,
+     "edge": 0.14
     }
    ],
    "shadow_opened": 0,
    "diag": {
     "markets_priced": 120,
     "vol": {
-     "BTC-USD": 0.015886482899206064,
-     "ETH-USD": 0.01648410797321174
+     "BTC-USD": 0.015890747089963415,
+     "ETH-USD": 0.016481796978184148
     },
     "best": [
      [
-      -0.168,
-      "KXETHD-26DEC0617-T1389.99"
-     ],
-     [
-      -0.159,
-      "KXBTCD-26DEC0617-T44999.99"
-     ],
-     [
-      -0.152,
-      "KXBTCD-26DEC0617-T45249.99"
-     ],
-     [
-      -0.147,
+      -0.174,
       "KXBTCD-26DEC0617-T44499.99"
      ],
      [
-      -0.147,
+      -0.172,
+      "KXETHD-26DEC0617-T1389.99"
+     ],
+     [
+      -0.166,
       "KXBTCD-26DEC0617-T44749.99"
      ],
      [
-      -0.147,
-      "KXBTCD-26DEC0617-T45499.99"
+      -0.16,
+      "KXBTCD-26DEC0617-T44999.99"
+     ],
+     [
+      -0.155,
+      "KXBTCD-26DEC0617-T45249.99"
+     ],
+     [
+      -0.154,
+      "KXBTCD-26DEC0617-T44249.99"
      ]
     ]
    }
@@ -173,8 +166,8 @@
   "0": "20261027"
  },
  "update": {
-  "marked": 31,
-  "settled": 0
+  "marked": 33,
+  "settled": 1
  },
  "shadow_update": {
   "marked": 5,
@@ -204,16 +197,16 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 6978,
-   "open": 34,
-   "won": 3883,
+   "picks": 6981,
+   "open": 36,
+   "won": 3884,
    "lost": 3061,
-   "pl": -2402.579999999948,
-   "risked": 69585.80000000013,
-   "clv_sum": -4653.110000000001,
-   "clv_n": 6863,
-   "roi": -0.03452687186178708,
-   "clv": -0.6779994171645054
+   "pl": -2392.929999999948,
+   "risked": 69596.15000000014,
+   "clv_sum": -4603.610000000001,
+   "clv_n": 6864,
+   "roi": -0.03438308009853912,
+   "clv": -0.6706891025641026
   },
   {
    "strategy": "weather",
