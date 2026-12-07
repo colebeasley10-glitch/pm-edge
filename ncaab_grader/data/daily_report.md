@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-06
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-07T02:30:33+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-07T02:45:23+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,17 +11,18 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (0) — positive EV but not a qualified bet
+## Watch list (2) — positive EV but not a qualified bet
 
-- none
+- Houston Christian Huskies ML -115 (-115) · Houston Christian Huskies at SE Louisiana Lions · Mon 7:00 PM ET · EV +3.5% · min -116
+- Houston Christian Huskies -1.5 (+107) · Houston Christian Huskies at SE Louisiana Lions · Mon 7:00 PM ET · EV +3.5% · min +104
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $528.91 · 251-232-0 · logged this run 0 · open 2
+Bankroll $523.91 · 251-233-0 · logged this run 1 · open 2
 
 ## Data gaps
 
-- no line posted yet (18): Southern Virginia Knights @ Western Carolina Catamounts, Christendom Crusaders @ VMI Keydets, York (NY) Cardinals @ Army Black Knights, Pennsylvania Quakers @ Lafayette Leopards, East Texas A&M Lions @ Lamar Cardinals, NJIT Highlanders @ Seton Hall Pirates, Houston Christian Huskies @ SE Louisiana Lions, North Carolina Central Eagles @ VCU Rams, Mercyhurst Lakers @ Coppin State Eagles, Warren Wilson Owls @ Charleston Southern Buccaneers, Fairleigh Dickinson Knights @ Fordham Rams, Alabama A&M Bulldogs @ Mississippi State Bulldogs, Welch Flames @ Tennessee Tech Golden Eagles, Texas A&M-Corpus Christi Islanders @ LSU New Orleans Privateers, Incarnate Word Cardinals @ McNeese Cowboys …
-- possession data coverage: 0.989
+- no line posted yet (6): Southern Virginia Knights @ Western Carolina Catamounts, Christendom Crusaders @ VMI Keydets, York (NY) Cardinals @ Army Black Knights, Warren Wilson Owls @ Charleston Southern Buccaneers, Welch Flames @ Tennessee Tech Golden Eagles, West Coast Baptist Eagles @ Montana State Bobcats
+- possession data coverage: 0.988
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
