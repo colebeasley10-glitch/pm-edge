@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-07
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-07T16:45:25+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-07T17:00:31+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -23,7 +23,7 @@ Bankroll $523.91 · 251-233-0 · logged this run 0 · open 6
 
 ## Data gaps
 
-- no line posted yet (5): Christendom Crusaders @ VMI Keydets, York (NY) Cardinals @ Army Black Knights, Warren Wilson Owls @ Charleston Southern Buccaneers, Welch Flames @ Tennessee Tech Golden Eagles, West Coast Baptist Eagles @ Montana State Bobcats
+- no line posted yet (6): Christendom Crusaders @ VMI Keydets, York (NY) Cardinals @ Army Black Knights, Warren Wilson Owls @ Charleston Southern Buccaneers, Welch Flames @ Tennessee Tech Golden Eagles, West Coast Baptist Eagles @ Montana State Bobcats, Bucknell Bison @ UMBC Retrievers
 - possession data coverage: 0.989
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
