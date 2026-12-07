@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-06
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-07T03:15:26+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-07T03:30:26+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,18 +11,19 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (2) — positive EV but not a qualified bet
+## Watch list (3) — positive EV but not a qualified bet
 
 - Houston Christian Huskies ML -115 (-115) · Houston Christian Huskies at SE Louisiana Lions · Mon 7:00 PM ET · EV +3.5% · min -116
 - Houston Christian Huskies -1.5 (+107) · Houston Christian Huskies at SE Louisiana Lions · Mon 7:00 PM ET · EV +3.5% · min +104
+- Mississippi State Bulldogs ML -10000 (-10000) · Alabama A&M Bulldogs at Mississippi State Bulldogs · Mon 7:00 PM ET · EV +0.1% · min -2541
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $523.91 · 251-233-0 · logged this run 0 · open 2
+Bankroll $523.91 · 251-233-0 · logged this run 1 · open 3
 
 ## Data gaps
 
 - no line posted yet (6): Southern Virginia Knights @ Western Carolina Catamounts, Christendom Crusaders @ VMI Keydets, York (NY) Cardinals @ Army Black Knights, Warren Wilson Owls @ Charleston Southern Buccaneers, Welch Flames @ Tennessee Tech Golden Eagles, West Coast Baptist Eagles @ Montana State Bobcats
-- possession data coverage: 0.988
+- possession data coverage: 0.987
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
