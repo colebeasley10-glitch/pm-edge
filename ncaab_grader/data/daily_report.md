@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-08
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-08T23:15:26+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-08T23:30:31+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -32,7 +32,7 @@ Bankroll $523.43 · 254-236-0 · logged this run 0 · open 18
 
 ## Data gaps
 
-- no line posted yet (30): SUNY Canton Roos @ Stony Brook Seawolves, Bob Jones Bruins @ Winthrop Eagles, St. Ambrose Fighting Bees @ Western Illinois Leathernecks, Mission Patriots @ Lindenwood Lions, Defiance Yellow Jackets @ Northern Kentucky Norse, Bryant & Stratton-Albany Bobcats @ Princeton Tigers, Johnson & Wales Griffins @ Holy Cross Crusaders, Point Skyhawks @ Chattanooga Mocs, UNT Dallas Trailblazers @ Tarleton State Texans, Saint Xavier Cougars @ Valparaiso Beacons, Northwest University Eagles @ Eastern Washington Eagles, Grace (CA) Talons @ San Francisco Dons, Evergreen State Geoducks @ Portland State Vikings, UMass Lowell River Hawks @ Sacred Heart Pioneers, Dillard Blue Devils @ Tulane Green Wave …
+- no line posted yet (30): St. Ambrose Fighting Bees @ Western Illinois Leathernecks, Mission Patriots @ Lindenwood Lions, Defiance Yellow Jackets @ Northern Kentucky Norse, Bryant & Stratton-Albany Bobcats @ Princeton Tigers, Johnson & Wales Griffins @ Holy Cross Crusaders, Point Skyhawks @ Chattanooga Mocs, UNT Dallas Trailblazers @ Tarleton State Texans, Saint Xavier Cougars @ Valparaiso Beacons, Northwest University Eagles @ Eastern Washington Eagles, Grace (CA) Talons @ San Francisco Dons, Evergreen State Geoducks @ Portland State Vikings, UMass Lowell River Hawks @ Sacred Heart Pioneers, Dillard Blue Devils @ Tulane Green Wave, Wheaton (MA) WHEATON (MA) @ Brown Bears, Cheyney (PA) Wolves @ Temple Owls …
 - possession data coverage: 0.989
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
