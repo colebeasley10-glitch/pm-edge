@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-07
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-08T03:45:23+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-08T04:00:29+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,22 +11,26 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (6) — positive EV but not a qualified bet
+## Watch list (10) — positive EV but not a qualified bet
 
 - Idaho Vandals ML -115 (-115) · North Dakota State Bison at Idaho Vandals · Tue 9:00 PM ET · EV +3.8% · min -117
 - Bradley Braves ML -115 (-115) · Green Bay Phoenix at Bradley Braves · Tue 8:00 PM ET · EV +3.2% · min -115
 - Georgia Bulldogs ML +550 (+550) · Georgia Bulldogs at Duke Blue Devils · Tue 9:00 PM ET · EV +3.1% · min +549
 - Montana Grizzlies ML -180 (-180) · South Dakota Coyotes at Montana Grizzlies · Tue 9:00 PM ET · EV +2.2% · min -176
+- OVER 141.5 (-104) · Morgan State Bears at George Mason Patriots · Tue 7:00 PM ET · EV +2.0% · min -102
 - OVER 136.5 (-105) · Hofstra Pride at Columbia Lions · Tue 7:00 PM ET · EV +1.7% · min -102
+- OVER 155.5 (-105) · Jackson State Tigers at Texas Longhorns · Tue 8:00 PM ET · EV +1.6% · min -102
 - OVER 143.5 (-105) · Omaha Mavericks at Texas Tech Red Raiders · Tue 7:30 PM ET · EV +1.6% · min -102
+- Wake Forest Demon Deacons ML -5000 (-5000) · Hampton Pirates at Wake Forest Demon Deacons · Tue 7:00 PM ET · EV +0.2% · min -2077
+- Notre Dame Fighting Irish ML -10000 (-10000) · Long Island University Sharks at Notre Dame Fighting Irish · Tue 7:00 PM ET · EV +0.1% · min -2556
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $523.43 · 254-236-0 · logged this run 0 · open 7
+Bankroll $523.43 · 254-236-0 · logged this run 5 · open 12
 
 ## Data gaps
 
-- no line posted yet (30): Bucknell Bison @ UMBC Retrievers, Wagner Seahawks @ St. John's Red Storm, SUNY Canton Roos @ Stony Brook Seawolves, Bob Jones Bruins @ Winthrop Eagles, Bethune-Cookman Wildcats @ Virginia Cavaliers, Mississippi Valley State Delta Devils @ UConn Huskies, St. Ambrose Fighting Bees @ Western Illinois Leathernecks, Mission Patriots @ Lindenwood Lions, Defiance Yellow Jackets @ Northern Kentucky Norse, Presbyterian Blue Hose @ East Tennessee State Buccaneers, Bryant & Stratton-Albany Bobcats @ Princeton Tigers, UAlbany Great Danes @ Cornell Big Red, Johnson & Wales Griffins @ Holy Cross Crusaders, Loyola Maryland Greyhounds @ Manhattan Jaspers, Point Skyhawks @ Chattanooga Mocs …
-- possession data coverage: 0.981
+- no line posted yet (13): SUNY Canton Roos @ Stony Brook Seawolves, Bob Jones Bruins @ Winthrop Eagles, St. Ambrose Fighting Bees @ Western Illinois Leathernecks, Mission Patriots @ Lindenwood Lions, Defiance Yellow Jackets @ Northern Kentucky Norse, Bryant & Stratton-Albany Bobcats @ Princeton Tigers, Johnson & Wales Griffins @ Holy Cross Crusaders, Point Skyhawks @ Chattanooga Mocs, UNT Dallas Trailblazers @ Tarleton State Texans, Saint Xavier Cougars @ Valparaiso Beacons, Northwest University Eagles @ Eastern Washington Eagles, Grace (CA) Talons @ San Francisco Dons, Evergreen State Geoducks @ Portland State Vikings
+- possession data coverage: 0.986
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
