@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-08
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-08T23:30:31+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-08T23:45:24+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,7 +11,7 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (15) — positive EV but not a qualified bet
+## Watch list (17) — positive EV but not a qualified bet
 
 - Idaho Vandals ML -115 (-115) · North Dakota State Bison at Idaho Vandals · Tue 9:00 PM ET · EV +3.8% · min -117
 - Bradley Braves ML -115 (-115) · Green Bay Phoenix at Bradley Braves · Tue 8:00 PM ET · EV +3.2% · min -115
@@ -23,12 +23,12 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 - OVER 136.5 (-105) · West Virginia Mountaineers at Pittsburgh Panthers · Wed 6:00 PM ET · EV +1.7% · min -102
 - OVER 136.5 (-105) · Hofstra Pride at Columbia Lions · Tue 7:00 PM ET · EV +1.7% · min -102
 - OVER 148.5 (-105) · Rider Broncs at Georgetown Hoyas · Wed 6:30 PM ET · EV +1.6% · min -102
+- OVER 152.5 (-105) · Kent State Golden Flashes at Central Michigan Chippewas · Wed 7:00 PM ET · EV +1.6% · min -102
 - OVER 155.5 (-105) · Jackson State Tigers at Texas Longhorns · Tue 8:00 PM ET · EV +1.6% · min -102
-- OVER 143.5 (-105) · Omaha Mavericks at Texas Tech Red Raiders · Tue 7:30 PM ET · EV +1.6% · min -102
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $523.43 · 254-236-0 · logged this run 0 · open 18
+Bankroll $523.43 · 254-236-0 · logged this run 1 · open 19
 
 ## Data gaps
 
