@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-08
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-08T19:45:27+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-08T20:00:32+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,13 +11,15 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (10) — positive EV but not a qualified bet
+## Watch list (12) — positive EV but not a qualified bet
 
 - Idaho Vandals ML -115 (-115) · North Dakota State Bison at Idaho Vandals · Tue 9:00 PM ET · EV +3.8% · min -117
 - Bradley Braves ML -115 (-115) · Green Bay Phoenix at Bradley Braves · Tue 8:00 PM ET · EV +3.2% · min -115
 - Georgia Bulldogs ML +550 (+550) · Georgia Bulldogs at Duke Blue Devils · Tue 9:00 PM ET · EV +3.1% · min +549
 - Montana Grizzlies ML -180 (-180) · South Dakota Coyotes at Montana Grizzlies · Tue 9:00 PM ET · EV +2.2% · min -176
 - OVER 141.5 (-104) · Morgan State Bears at George Mason Patriots · Tue 7:00 PM ET · EV +2.0% · min -102
+- West Virginia Mountaineers ML -125 (-125) · West Virginia Mountaineers at Pittsburgh Panthers · Wed 6:00 PM ET · EV +1.8% · min -122
+- OVER 136.5 (-105) · West Virginia Mountaineers at Pittsburgh Panthers · Wed 6:00 PM ET · EV +1.7% · min -102
 - OVER 136.5 (-105) · Hofstra Pride at Columbia Lions · Tue 7:00 PM ET · EV +1.7% · min -102
 - OVER 155.5 (-105) · Jackson State Tigers at Texas Longhorns · Tue 8:00 PM ET · EV +1.6% · min -102
 - OVER 143.5 (-105) · Omaha Mavericks at Texas Tech Red Raiders · Tue 7:30 PM ET · EV +1.6% · min -102
