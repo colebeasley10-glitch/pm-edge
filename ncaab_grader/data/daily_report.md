@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-08
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-08T05:45:24+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-08T06:00:31+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -31,6 +31,6 @@ Bankroll $523.43 · 254-236-0 · logged this run 0 · open 13
 ## Data gaps
 
 - no line posted yet (13): SUNY Canton Roos @ Stony Brook Seawolves, Bob Jones Bruins @ Winthrop Eagles, St. Ambrose Fighting Bees @ Western Illinois Leathernecks, Mission Patriots @ Lindenwood Lions, Defiance Yellow Jackets @ Northern Kentucky Norse, Bryant & Stratton-Albany Bobcats @ Princeton Tigers, Johnson & Wales Griffins @ Holy Cross Crusaders, Point Skyhawks @ Chattanooga Mocs, UNT Dallas Trailblazers @ Tarleton State Texans, Saint Xavier Cougars @ Valparaiso Beacons, Northwest University Eagles @ Eastern Washington Eagles, Grace (CA) Talons @ San Francisco Dons, Evergreen State Geoducks @ Portland State Vikings
-- possession data coverage: 0.988
+- possession data coverage: 0.989
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
