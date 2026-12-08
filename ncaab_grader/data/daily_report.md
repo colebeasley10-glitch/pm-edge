@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-07
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-08T03:00:32+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-08T03:15:25+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -22,11 +22,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $513.63 · 252-236-0 · logged this run 0 · open 9
+Bankroll $523.43 · 254-236-0 · logged this run 0 · open 7
 
 ## Data gaps
 
 - no line posted yet (30): Bucknell Bison @ UMBC Retrievers, Wagner Seahawks @ St. John's Red Storm, SUNY Canton Roos @ Stony Brook Seawolves, Bob Jones Bruins @ Winthrop Eagles, Bethune-Cookman Wildcats @ Virginia Cavaliers, Mississippi Valley State Delta Devils @ UConn Huskies, St. Ambrose Fighting Bees @ Western Illinois Leathernecks, Mission Patriots @ Lindenwood Lions, Defiance Yellow Jackets @ Northern Kentucky Norse, Presbyterian Blue Hose @ East Tennessee State Buccaneers, Bryant & Stratton-Albany Bobcats @ Princeton Tigers, UAlbany Great Danes @ Cornell Big Red, Johnson & Wales Griffins @ Holy Cross Crusaders, Loyola Maryland Greyhounds @ Manhattan Jaspers, Point Skyhawks @ Chattanooga Mocs …
-- possession data coverage: 0.983
+- possession data coverage: 0.981
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
