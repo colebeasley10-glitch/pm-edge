@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-09
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-09T20:45:37+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-09T21:00:30+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,7 +11,7 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (18) — positive EV but not a qualified bet
+## Watch list (16) — positive EV but not a qualified bet
 
 - Robert Morris Colonials ML +470 (+470) · Duquesne Dukes at Robert Morris Colonials · Wed 8:30 PM ET · EV +12.4% · min +422
 - Delaware Blue Hens ML -110 (-110) · William & Mary Tribe at Delaware Blue Hens · Thu 7:00 PM ET · EV +5.9% · min -117
