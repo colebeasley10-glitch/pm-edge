@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-08
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-09T03:45:33+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-09T04:00:31+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -25,11 +25,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $520.78 · 261-243-0 · logged this run 0 · open 10
+Bankroll $525.33 · 262-243-0 · logged this run 0 · open 9
 
 ## Data gaps
 
 - no line posted yet (16): Dillard Blue Devils @ Tulane Green Wave, Wheaton (MA) WHEATON (MA) @ Brown Bears, Cheyney (PA) Wolves @ Temple Owls, Bryant & Stratton-Syracuse Bobcats @ Cornell Big Red, Voorhees Tigers @ Charleston Cougars, Cornerstone CORNERSTNE @ Wright State Raiders, Apprentice School Builders @ Norfolk State Spartans, Rhode Island College Anchormen @ Yale Bulldogs, Barry Buccaneers @ Florida Atlantic Owls, Arkansas Baptist Buffaloes @ Louisiana Tech Bulldogs, Jarvis Christian Bulldogs @ Grambling Tigers, Oakwood Ambassadors @ Tennessee State Tigers, Hardin Simmons Cowboys @ Abilene Christian Wildcats, Western Oregon Wolves @ Oregon Ducks, Bethesda Flames @ Sacramento State Hornets …
-- possession data coverage: 0.973
+- possession data coverage: 0.981
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
