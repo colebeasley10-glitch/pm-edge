@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-09
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-09T10:00:40+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-09T10:15:26+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,7 +11,7 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (14) — positive EV but not a qualified bet
+## Watch list (15) — positive EV but not a qualified bet
 
 - Robert Morris Colonials ML +470 (+470) · Duquesne Dukes at Robert Morris Colonials · Wed 8:30 PM ET · EV +12.4% · min +422
 - Wofford Terriers ML -218 (-218) · Georgia Southern Eagles at Wofford Terriers · Wed 6:00 PM ET · EV +4.6% · min -229
