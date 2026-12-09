@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-08
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-09T03:15:24+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-09T03:30:29+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,23 +11,25 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (7) — positive EV but not a qualified bet
+## Watch list (9) — positive EV but not a qualified bet
 
 - Michigan Wolverines ML -175 (-175) · Michigan Wolverines at Rutgers Scarlet Knights · Wed 6:30 PM ET · EV +2.9% · min -175
 - West Virginia Mountaineers ML -125 (-125) · West Virginia Mountaineers at Pittsburgh Panthers · Wed 6:00 PM ET · EV +1.8% · min -122
+- OVER 150.5 (-105) · UMass Lowell River Hawks at Sacred Heart Pioneers · Wed 11:00 AM ET · EV +1.7% · min -102
 - OVER 136.5 (-105) · West Virginia Mountaineers at Pittsburgh Panthers · Wed 6:00 PM ET · EV +1.7% · min -102
 - OVER 148.5 (-105) · Rider Broncs at Georgetown Hoyas · Wed 6:30 PM ET · EV +1.6% · min -102
 - OVER 152.5 (-105) · Kent State Golden Flashes at Central Michigan Chippewas · Wed 7:00 PM ET · EV +1.6% · min -102
+- OVER 155.5 (-105) · Jacksonville Dolphins at South Florida Bulls · Wed 7:00 PM ET · EV +1.6% · min -102
 - Robert Morris Colonials +9.5 (-103) · Duquesne Dukes at Robert Morris Colonials · Wed 8:30 PM ET · EV +1.5% · min -102
 - Denver Pioneers +7.5 (-108) · Sam Houston Bearkats at Denver Pioneers · Wed 4:00 PM ET · EV +1.2% · min -106
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $520.78 · 261-243-0 · logged this run 0 · open 7
+Bankroll $520.78 · 261-243-0 · logged this run 3 · open 10
 
 ## Data gaps
 
-- no line posted yet (26): UMass Lowell River Hawks @ Sacred Heart Pioneers, Dillard Blue Devils @ Tulane Green Wave, Wheaton (MA) WHEATON (MA) @ Brown Bears, Cheyney (PA) Wolves @ Temple Owls, Bryant & Stratton-Syracuse Bobcats @ Cornell Big Red, Voorhees Tigers @ Charleston Cougars, Cornerstone CORNERSTNE @ Wright State Raiders, Apprentice School Builders @ Norfolk State Spartans, Rhode Island College Anchormen @ Yale Bulldogs, Barry Buccaneers @ Florida Atlantic Owls, NJIT Highlanders @ New Haven Chargers, Jacksonville Dolphins @ South Florida Bulls, American University Eagles @ George Washington Revolutionaries, Arkansas Baptist Buffaloes @ Louisiana Tech Bulldogs, UT Arlington Mavericks @ Stephen F. Austin Lumberjacks …
-- possession data coverage: 0.972
+- no line posted yet (16): Dillard Blue Devils @ Tulane Green Wave, Wheaton (MA) WHEATON (MA) @ Brown Bears, Cheyney (PA) Wolves @ Temple Owls, Bryant & Stratton-Syracuse Bobcats @ Cornell Big Red, Voorhees Tigers @ Charleston Cougars, Cornerstone CORNERSTNE @ Wright State Raiders, Apprentice School Builders @ Norfolk State Spartans, Rhode Island College Anchormen @ Yale Bulldogs, Barry Buccaneers @ Florida Atlantic Owls, Arkansas Baptist Buffaloes @ Louisiana Tech Bulldogs, Jarvis Christian Bulldogs @ Grambling Tigers, Oakwood Ambassadors @ Tennessee State Tigers, Hardin Simmons Cowboys @ Abilene Christian Wildcats, Western Oregon Wolves @ Oregon Ducks, Bethesda Flames @ Sacramento State Hornets …
+- possession data coverage: 0.973
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
