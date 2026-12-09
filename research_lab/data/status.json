@@ -20,7 +20,7 @@
   "title": "\ud83e\uddea Research Lab (PAPER) 12/08"
  },
  "last_run": {
-  "at": "2026-12-09T15:32:46.644463Z",
+  "at": "2026-12-09T15:48:01.938814Z",
   "best_price": {
    "compared": 0,
    "new_picks": 0,
@@ -35,14 +35,14 @@
   },
   "book_errors": 0,
   "coles_plays": {
-   "app_props": 8801,
+   "app_props": 9004,
    "apps": {
     "PrizePicks": {
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.prizepicks.com/projections?per_page=2000&single_stat=true&game_mode=pickem",
      "props": null,
      "skipped": {
-      "event_type": 853,
-      "not_standard": 28852
+      "event_type": 852,
+      "not_standard": 29027
      },
      "tried": [
       "partner-api.prizepicks.com/projections: 200 but 0 usable",
@@ -52,13 +52,13 @@
     },
     "Sleeper": {
      "error": null,
-     "props": 1551,
+     "props": 1633,
      "tried": null,
      "url": null
     },
     "Underdog": {
      "error": null,
-     "props": 7250,
+     "props": 7371,
      "tried": [
       "api.underdogfantasy.com/beta/v7/over_under_lines: 404",
       "api.underdogfantasy.com/beta/v6/over_under_lines: 426"
@@ -86,7 +86,7 @@
    ],
    "clv_tracked": 0,
    "edges": 0,
-   "matched": 193,
+   "matched": 349,
    "new_plays": 0,
    "pushed": 0,
    "settled": 0,
@@ -94,6 +94,7 @@
   },
   "data_failures": [],
   "ev": {
+   "book_offers": 412,
    "books": {
     "credits_today": 6,
     "daily_credits": 6,
@@ -104,11 +105,13 @@
     "taken_at": "2026-12-09T09:03:09.075869Z"
    },
    "errors": [],
-   "games": 0,
-   "picks": 0
+   "games": 58,
+   "kalshi_offers": 102,
+   "picks": 356,
+   "polymarket_offers": 10
   },
   "maker_candidates": {
-   "candidates": 0,
+   "candidates": 32,
    "sharp_agrees": 0
   },
   "my_bets": {
@@ -120,46 +123,59 @@
    "bets_settled": 0,
    "digest": 0,
    "pushed": 0,
-   "sent": 0,
+   "sent": 1,
    "settled": 0
   },
   "odds_fam_board": {
-   "arbs_possible": 0,
+   "arbs_possible": 344,
    "bets_graded": 0,
    "clv_scored": 0,
-   "props": 268,
-   "rows": 268
+   "props": 432,
+   "rows": 788
   },
   "paper_only": true,
   "pinnacle": {
    "budget": 90,
    "errors": [],
-   "fetched": [],
-   "kalshi_markets": 0,
-   "matched": 0,
-   "note": "no Pinnacle fetch due this round",
-   "pinnacle_games": 0,
-   "requests_today": 37,
-   "samples": [],
-   "skipped": [
-    "football: next in 14 min",
-    "basketball: next in 44 min",
-    "hockey: next in 0 min",
-    "baseball: next in 14 min",
-    "soccer: next in 105 min",
-    "tennis: next in 105 min"
+   "fetched": [
+    "football",
+    "hockey",
+    "baseball"
    ],
-   "unmatched": {}
+   "kalshi_markets": 1394,
+   "matched": 222,
+   "ncaaf_lines_saved": 39,
+   "pinnacle_games": 58,
+   "requests_today": 40,
+   "samples": [
+    "no_pinnacle_match: Mercer vs Montana St.: Montana St. wins",
+    "no_pinnacle_match: Mercer vs Montana St.: Mercer wins",
+    "no_pinnacle_match: Prairie View A&M vs South Carolina St.: South Carolina St. wins",
+    "no_pinnacle_match: Prairie View A&M vs South Carolina St.: Prairie View A&M wins",
+    "no_pinnacle_match: Youngstown St. vs South Dakota St.: South Dakota St. wins",
+    "no_pinnacle_match: Youngstown St. vs South Dakota St.: Youngstown St. wins",
+    "no_pinnacle_match: Austin Peay vs Stephen F. Austin: Stephen F. Austin wins",
+    "no_pinnacle_match: Austin Peay vs Stephen F. Austin: Austin Peay wins"
+   ],
+   "skipped": [
+    "basketball: next in 29 min",
+    "soccer: next in 90 min",
+    "tennis: next in 90 min"
+   ],
+   "unmatched": {
+    "no_pinnacle_match": 757,
+    "pinnacle_line_not_offered": 415
+   }
   },
   "prop_board": {
-   "new_plays": 0,
-   "props": 0,
+   "new_plays": 1,
+   "props": 216,
    "pushed": 0,
    "settled": 0
   },
   "reconciled": true,
   "sharp_plays": {
-   "games": 0,
+   "games": 5,
    "new_plays": 0,
    "pushed": 0,
    "settled": 0
@@ -167,7 +183,7 @@
   "sleeper": {
    "edges": 0,
    "errors": [],
-   "lines": 1153,
+   "lines": 1190,
    "matched_props": 36,
    "unmatched_stats": [
     "anytime_touchdowns",
@@ -176,6 +192,7 @@
     "extra_point_made",
     "fantasy_points",
     "field_goal_made",
+    "first_qtr_assists",
     "first_qtr_points",
     "first_qtr_rebounds",
     "first_touchdown",
@@ -195,6 +212,7 @@
     "pts_reb_ast",
     "rebounds",
     "rebounds_and_assists",
+    "receiving_touchdowns",
     "receiving_yards",
     "receptions",
     "rushing_and_receiving_yards",
@@ -219,10 +237,10 @@
     "no_fill": 0,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 2,
     "reconcile_problems": [],
-    "rejected": 0,
-    "scanned": 0,
+    "rejected": 2,
+    "scanned": 356,
     "settle": {
      "marked": 17,
      "pending": 18,
@@ -237,7 +255,7 @@
     "qualified": 0,
     "reconcile_problems": [],
     "rejected": 0,
-    "scanned": 0,
+    "scanned": 356,
     "settle": {
      "marked": 13,
      "pending": 13,
@@ -246,6 +264,6 @@
    }
   }
  },
- "last_success": "2026-12-09T15:32:46.644463Z",
+ "last_success": "2026-12-09T15:48:01.938814Z",
  "report_sent": "20261031"
 }
