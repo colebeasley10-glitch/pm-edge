@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-09
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-09T21:15:27+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-09T21:30:28+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -32,7 +32,7 @@ Bankroll $530.00 · 263-243-0 · logged this run 0 · open 11
 
 ## Data gaps
 
-- no line posted yet (27): Dillard Blue Devils @ Tulane Green Wave, Wheaton (MA) WHEATON (MA) @ Brown Bears, Cheyney (PA) Wolves @ Temple Owls, Bryant & Stratton-Syracuse Bobcats @ Cornell Big Red, Voorhees Tigers @ Charleston Cougars, Cornerstone CORNERSTNE @ Wright State Raiders, Apprentice School Builders @ Norfolk State Spartans, Rhode Island College Anchormen @ Yale Bulldogs, Barry Buccaneers @ Florida Atlantic Owls, Arkansas Baptist Buffaloes @ Louisiana Tech Bulldogs, Jarvis Christian Bulldogs @ Grambling Tigers, Oakwood Ambassadors @ Tennessee State Tigers, Hardin Simmons Cowboys @ Abilene Christian Wildcats, Western Oregon Wolves @ Oregon Ducks, Bethesda Flames @ Sacramento State Hornets …
+- no line posted yet (26): Dillard Blue Devils @ Tulane Green Wave, Wheaton (MA) WHEATON (MA) @ Brown Bears, Cheyney (PA) Wolves @ Temple Owls, Bryant & Stratton-Syracuse Bobcats @ Cornell Big Red, Voorhees Tigers @ Charleston Cougars, Cornerstone CORNERSTNE @ Wright State Raiders, Apprentice School Builders @ Norfolk State Spartans, Rhode Island College Anchormen @ Yale Bulldogs, Barry Buccaneers @ Florida Atlantic Owls, Arkansas Baptist Buffaloes @ Louisiana Tech Bulldogs, Jarvis Christian Bulldogs @ Grambling Tigers, Oakwood Ambassadors @ Tennessee State Tigers, Hardin Simmons Cowboys @ Abilene Christian Wildcats, Western Oregon Wolves @ Oregon Ducks, Bethesda Flames @ Sacramento State Hornets …
 - possession data coverage: 0.989
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
