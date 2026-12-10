@@ -8,6 +8,9 @@ that's Cole's Plays, plus (Nov 13, 2026) his Clay's/Chappy's pool card changes:
   * ncaa_pool   -- pool card changes (ncaa_pool/recheck.py): picks added/dropped, keys changed,
                    early-game heads-ups and the Saturday "not locked" reminder
 
+  * sharp_plays -- (Dec 10, 2026) every Sharp Plays line-steam alert except NFL; the link opens
+                   the Sharp Plays page to log "got it" (book, stake, odds) or "missed"
+
 Muted (still tracked on paper): prop_board, bet_queue, btb_nfl.
 (Nov 1 - Nov 4: huge-EV Bet Queue + BreakTheBank NFL. Nov 4 - Nov 12: Prop Board + Bet Queue.)
 
@@ -26,7 +29,7 @@ import os
 import requests
 
 PUSH_URL = "https://api.pushover.net/1/messages.json"
-ALLOWED = frozenset({"coles_plays", "ncaa_pool"})
+ALLOWED = frozenset({"coles_plays", "ncaa_pool", "sharp_plays"})   # Dec 10, 2026: + Sharp Plays
 
 
 def allowed() -> frozenset:

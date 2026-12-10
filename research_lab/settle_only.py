@@ -45,6 +45,8 @@ def run(now=None, base: Path | None = None, *, box=None, scores=None, kalshi=Non
             if n:
                 sharp_plays._save(rows, base)
             out["sharp_plays"] = n
+            from research_lab import sharp_bets   # Dec 10, 2026: Cole's real bets on those plays
+            out["sharp_bets"] = sharp_bets.settle(rows, now, base, scores)
         except Exception as exc:
             out["sharp_plays"] = f"error: {type(exc).__name__}: {str(exc)[:120]}"
         # Odds Fam: plays (props from box scores, price gaps from Kalshi), then bets riding on them

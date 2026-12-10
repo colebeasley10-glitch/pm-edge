@@ -209,7 +209,7 @@ def test_new_plays_push_once_each(tmp_path, monkeypatch):
 def test_alert_gate_allows_coles_plays_and_pool(monkeypatch):
     import alert_gate
     monkeypatch.delenv("SHARPIQ_ALERTS", raising=False)
-    assert alert_gate.allowed() == frozenset({"coles_plays", "ncaa_pool"})
+    assert alert_gate.allowed() == frozenset({"coles_plays", "ncaa_pool", "sharp_plays"})   # Dec 10, 2026: + Sharp Plays
 
 
 def test_prizepicks_skips_quarter_half_and_discount_lines():

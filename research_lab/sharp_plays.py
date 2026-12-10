@@ -38,6 +38,7 @@ PROB_MOVE = 0.04             # fair win-probability shift of the original line's
 POINT_MOVE = {"NFL": {"total": 1.5, "spread": 1.0}, "NCAA": {"total": 2.0, "spread": 1.5},
               "NBA": {"total": 2.5, "spread": 1.5}, "NHL": {"total": 0.5, "spread": 99}}
 ESPN_CODE = {"NFL": "nfl", "NCAA": "cfb", "NBA": "nba", "NHL": "nhl", "NCAAB": "cbb"}   # Nov 10: + NCAAB
+NO_ALERT = {"NFL"}           # Dec 10, 2026: NFL steam loses on paper (-12%); still tracked, never buzzes
 SPORT_IDS = {5, 3, 4}        # football, basketball, hockey
 FIELDS = ["play_id", "alert_time", "league", "game", "home", "away", "game_start", "market", "pick", "side",
           "line", "open_line", "move", "fair_prob", "fair_odds", "target_odds", "target_decimal", "pushed",
@@ -178,7 +179,7 @@ def alert_text(play: dict) -> tuple[str, str]:
             f"{play['game']} · {play['league']} {play['market']} · {_eastern(start) if start else ''}\n"
             f"Why: {play['move']} (sharp money)\n"
             f"Fair {play['fair_odds']} · worst price {play['target_odds']}: bet at {play['target_odds']} or better on any book, pass on anything lower\n"
-            f"Size: 1u{old}")
+            f"Size: 1u{old}\nTap to log it: got it (stake + odds) or missed.")
 
 
 # ------------------------------------------------------------------ storage
@@ -253,10 +254,13 @@ def update(pinnacle_events: dict, now: datetime, base: Path | None = None, *, pu
             continue
         games_alerted.add(gid)
         sent_today += 1
-        if push:
+        if push and play["league"] not in NO_ALERT:
             title, msg = alert_text(play)
             try:
-                play["pushed"] = bool(push(title, msg))
+                try:
+                    play["pushed"] = bool(push(title, msg, play))
+                except TypeError:
+                    play["pushed"] = bool(push(title, msg))
             except Exception:
                 play["pushed"] = False
         info["pushed"] += play["pushed"] is True

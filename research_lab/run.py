@@ -47,6 +47,16 @@ def _prop_board_push(title: str, message: str) -> bool:
                            url_title="Open SharpIQ")
 
 
+def _sharp_plays_push(title: str, message: str, play: dict | None = None) -> bool:
+    """Sharp Plays alerts go to Cole's phone (Dec 10, 2026); the link opens the page to log the bet."""
+    import os
+    from urllib.parse import quote
+    import alert_gate
+    app = (os.getenv("STREAMLIT_APP_URL") or "").rstrip("/")
+    url = f"{app}/Research_Lab_Sharp_Plays?play={quote(play['play_id'])}" if app and play else (app or None)
+    return alert_gate.send("sharp_plays", title, message, url, url_title="Log this bet")
+
+
 def status_path(base: Path | None = None) -> Path:
     return Path(base or config.DATA_DIR) / "status.json"
 
@@ -202,9 +212,15 @@ def run_round(*, now: datetime | None = None, kalshi=None, base: Path | None = N
             from trader_follow.scores import ScoreResolver
             out["sharp_plays"] = sharp_plays.update(
                 getattr(ctx, "pinnacle_events", {}) or {}, now, base,
-                push=None, scores=ScoreResolver())   # Odds Fam sends the alerts
+                push=_sharp_plays_push if send_report else None,   # Dec 10, 2026: buzzes Cole directly
+                scores=ScoreResolver())
         except Exception as exc:
             out["sharp_plays"] = {"error": f"{type(exc).__name__}: {str(exc)[:160]}"}
+        try:   # Dec 10, 2026: settle Cole's real Sharp Plays bets
+            from research_lab import sharp_bets
+            out["sharp_bets"] = sharp_bets.settle(sharp_plays.load(base), now, base, ScoreResolver())
+        except Exception as exc:
+            out["sharp_bets"] = {"error": f"{type(exc).__name__}: {str(exc)[:160]}"}
         try:   # Prop Board: Pinnacle player props, fair prices + prop steam alerts (paper + push)
             from research_lab import prop_board
             out["prop_board"] = prop_board.update(
