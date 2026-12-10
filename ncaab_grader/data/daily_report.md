@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-09
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-10T04:00:38+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-10T04:15:28+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,21 +11,22 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (5) — positive EV but not a qualified bet
+## Watch list (6) — positive EV but not a qualified bet
 
 - Delaware Blue Hens ML -110 (-110) · William & Mary Tribe at Delaware Blue Hens · Thu 7:00 PM ET · EV +5.9% · min -117
 - Portland Pilots ML -110 (-110) · Lamar Cardinals at Portland Pilots · Thu 4:00 PM ET · EV +5.2% · min -115
 - Loyola Chicago Ramblers ML -114 (-114) · Loyola Chicago Ramblers at Howard Bison · Thu 8:00 PM ET · EV +4.0% · min -116
 - OVER 132.5 (-104) · Maryland Eastern Shore Hawks at Virginia Tech Hokies · Thu 7:00 PM ET · EV +2.2% · min -102
 - OVER 166.5 (-105) · Air Force Falcons at Austin Peay Governors · Thu 8:00 PM ET · EV +1.6% · min -102
+- Bryant Bulldogs ML +680 (+680) · Bryant Bulldogs at Fordham Rams · Thu 7:00 PM ET · EV +0.5% · min +700
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $503.81 · 265-250-0 · logged this run 0 · open 7
+Bankroll $508.57 · 266-250-0 · logged this run 0 · open 6
 
 ## Data gaps
 
 - no line posted yet (5): Hawaiʻi Hilo Vulcans @ Hawai'i Rainbow Warriors, Bluefield Ramblin' Rams @ VMI Keydets, Spalding Pelicans @ Bellarmine Knights, Nelson American Indian Warriors @ Northern Arizona Lumberjacks, Justice Lions @ Utah Tech Trailblazers
-- possession data coverage: 0.985
+- possession data coverage: 0.982
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
