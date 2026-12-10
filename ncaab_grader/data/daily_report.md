@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-09
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-10T04:15:28+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-10T04:30:33+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -27,6 +27,6 @@ Bankroll $508.57 · 266-250-0 · logged this run 0 · open 6
 ## Data gaps
 
 - no line posted yet (5): Hawaiʻi Hilo Vulcans @ Hawai'i Rainbow Warriors, Bluefield Ramblin' Rams @ VMI Keydets, Spalding Pelicans @ Bellarmine Knights, Nelson American Indian Warriors @ Northern Arizona Lumberjacks, Justice Lions @ Utah Tech Trailblazers
-- possession data coverage: 0.982
+- possession data coverage: 0.984
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
