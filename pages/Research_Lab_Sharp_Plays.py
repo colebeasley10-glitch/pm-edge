@@ -58,6 +58,9 @@ if want and want not in choices:
 label = {r["play_id"]: f"{r['pick']} · {r['game']} · max {sb.pct(r['target_decimal'])}"
          + (" ✅" if conf.get(r["play_id"], {}).get("action") == "took" else
             " ❌" if conf.get(r["play_id"], {}).get("action") == "missed" else "") for r in recent_open}
+if st.session_state.get("sharp_saved"):
+    st.success(st.session_state.pop("sharp_saved"))
+st.caption("Logging the same play again replaces your earlier entry for it.")
 if choices:
     with st.form("log_sharp_bet"):
         pid = st.selectbox("Play", choices, index=choices.index(want) if want in choices else 0,
@@ -80,7 +83,9 @@ if choices:
                 else:
                     bet = sb.make_bet(play, action="missed")
                 sb.append_remote(bet)
-                st.success(f"Saved: {play['pick']} — " + (f"${bet['stake']:.2f} at {bet['odds']}" if got == "Got it" else "missed"))
+                st.session_state["sharp_saved"] = (f"Saved: {play['pick']} — "
+                                                   + (f"${bet['stake']:.2f} at {bet['odds']}" if got == "Got it" else "missed"))
+                st.rerun()      # reload so the totals and the table include it right away
             except Exception as exc:
                 st.error(f"Not saved: {exc}")
 

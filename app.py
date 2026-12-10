@@ -744,10 +744,38 @@ FAB_CSS = ("<style>.st-key-oc_fab{bottom:calc(4.4rem + env(safe-area-inset-botto
 st.markdown(FAB_CSS, unsafe_allow_html=True)
 best = paper_active[0] if paper_active else None
 
+
+def _my_bets():
+    """Dec 10, 2026: Cole's real bets (Sharp Plays), straight from GitHub so a new one shows right away."""
+    sys.modules.pop("research_lab.sharp_bets", None)
+    from research_lab import sharp_bets as sb
+    from research_lab import sharp_plays as sp
+    try:
+        bets = sb.read_remote()[0]
+    except Exception:
+        bets = sb.load_bets()
+    res, plays_ = sb.load_results(), {r["play_id"]: r for r in sp.load()}
+    return sb, bets, res, plays_, sb.summary(list(plays_.values()), bets, res)
+
+
+try:
+    _sb, _mb, _mr, _mp, _ms = _my_bets()
+except Exception:
+    _ms = None
+
+if _ms:
+    _rec = f"{_ms['won']}-{_ms['lost']}" + (f" · {_ms['open']} open" if _ms["open"] else "")
+    _roi = "" if _ms["roi"] is None else f" · ROI {_ms['roi'] * 100:+.1f}%"
+    my_kpi = (f"<div class='kpi'><div class='l'>My real bets</div>"
+              f"<div class='v {tone(_ms['pl']) if _ms['pl'] else ''}'>{'+' if _ms['pl'] >= 0 else '−'}${abs(_ms['pl']):,.2f}</div>"
+              f"<div class='s'>{_rec} · ${_ms['staked']:,.0f} staked{_roi}</div></div>")
+else:
+    my_kpi = (f"<div class='kpi'><div class='l'>Kalshi cash</div><div class='v'>{'—' if cash is None else f'${cash:,.0f}'}</div>"
+              f"<div class='s'>{f'${riding:,.0f} in {len(live_open)} open bets' if live_open else 'No open live bets'}</div></div>")
+
 st.markdown(
     "<div class='kpis'>"
-    f"<div class='kpi'><div class='l'>Kalshi cash</div><div class='v'>{'—' if cash is None else f'${cash:,.0f}'}</div>"
-    f"<div class='s'>{f'${riding:,.0f} in {len(live_open)} open bets' if live_open else 'No open live bets'}</div></div>"
+    + my_kpi +
     f"<div class='kpi'><div class='l'>Open plays</div><div class='v'>{len(plays)}</div>"
     f"<div class='s'>from lanes on paper</div></div>"
     f"<div class='kpi'><div class='l'>Lanes ahead</div><div class='v'>{len(ahead)}<em>/{len(called)}</em></div>"
@@ -755,6 +783,24 @@ st.markdown(
     f"<div class='kpi'><div class='l'>Top lane</div><div class='v sm'>{esc(best['name']) if best else '—'}</div>"
     f"<div class='s {tone(best['roi']) if best else ''}'>{roi_txt(best['roi']) if best else ''} ROI</div></div>"
     "</div>", unsafe_allow_html=True)
+
+if _ms and (_ms["took"]):
+    # Dec 10, 2026: the bets Cole actually got, right on the home page
+    st.markdown(f"<div class='section'><span>My real bets</span><span class='n'>{_ms['took']} placed"
+                + (f" · {_ms['missed']} missed" if _ms["missed"] else "") + "</span></div>", unsafe_allow_html=True)
+    _items = []
+    for b in sorted([b for b in _sb.latest(_mb).values() if b.get("action") == "took"],
+                    key=lambda b: b.get("logged_at") or "", reverse=True)[:6]:
+        p_, r_ = _mp.get(b["play_id"], {}), _mr.get(b["bet_id"])
+        line_ = f" (your line {b['line_taken']})" if b.get("line_taken") else ""
+        sub_ = " · ".join(x for x in (esc(b["game"]), "Game " + esc(stamp(p_.get("game_start"))) if p_.get("game_start") else "",
+                                      f"{esc((b.get('book') or 'book?').strip())} ${float(b['stake']):.2f} at {pct(b.get('decimal'))}",
+                                      r_["status"] if r_ else "open") if x)
+        pl_ = r_["pl"] if r_ else None
+        _items.append((esc(b["pick"]) + esc(line_), sub_,
+                       "" if pl_ is None else f"{'+' if pl_ >= 0 else '−'}${abs(pl_):,.2f}", "" if pl_ is None else tone(pl_)))
+    row_list(_items)
+    st.page_link("pages/Research_Lab_Sharp_Plays.py", label="Log a bet / see all", icon="📝")
 
 view = st.segmented_control("View", ["Leaderboard", "Today", "Real money"], default="Leaderboard",
                             key="home_view", label_visibility="collapsed", width="stretch") or "Leaderboard"
