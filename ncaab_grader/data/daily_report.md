@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-09
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-10T01:45:25+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-10T02:00:35+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -16,16 +16,16 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 - Delaware Blue Hens ML -110 (-110) · William & Mary Tribe at Delaware Blue Hens · Thu 7:00 PM ET · EV +5.9% · min -117
 - Portland Pilots ML -110 (-110) · Lamar Cardinals at Portland Pilots · Thu 4:00 PM ET · EV +5.2% · min -115
 - Loyola Chicago Ramblers ML -114 (-114) · Loyola Chicago Ramblers at Howard Bison · Thu 8:00 PM ET · EV +4.0% · min -116
-- Fresno State Bulldogs ML -135 (-135) · Cal State Northridge Matadors at Fresno State Bulldogs · Wed 9:00 PM ET · EV +2.5% · min -134
+- OVER 132.5 (-104) · Maryland Eastern Shore Hawks at Virginia Tech Hokies · Thu 7:00 PM ET · EV +2.2% · min -102
 - OVER 166.5 (-105) · Air Force Falcons at Austin Peay Governors · Thu 8:00 PM ET · EV +1.6% · min -102
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $530.00 · 263-243-0 · logged this run 0 · open 13
+Bankroll $510.00 · 263-247-0 · logged this run 3 · open 12
 
 ## Data gaps
 
-- no line posted yet (12): Western Oregon Wolves @ Oregon Ducks, Bethesda Flames @ Sacramento State Hornets, Hawaiʻi Hilo Vulcans @ Hawai'i Rainbow Warriors, Bluefield Ramblin' Rams @ VMI Keydets, Spalding Pelicans @ Bellarmine Knights, Mount St. Mary's Mountaineers @ Coppin State Eagles, Vermont Catamounts @ Merrimack Warriors, Maryland Eastern Shore Hawks @ Virginia Tech Hokies, Bryant Bulldogs @ Fordham Rams, Nelson American Indian Warriors @ Northern Arizona Lumberjacks, UNC Asheville Bulldogs @ St. Thomas Tommies, Justice Lions @ Utah Tech Trailblazers
-- possession data coverage: 0.988
+- no line posted yet (6): Bethesda Flames @ Sacramento State Hornets, Hawaiʻi Hilo Vulcans @ Hawai'i Rainbow Warriors, Bluefield Ramblin' Rams @ VMI Keydets, Spalding Pelicans @ Bellarmine Knights, Nelson American Indian Warriors @ Northern Arizona Lumberjacks, Justice Lions @ Utah Tech Trailblazers
+- possession data coverage: 0.983
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
