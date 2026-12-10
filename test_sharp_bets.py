@@ -62,3 +62,10 @@ def test_bad_input_rejected():
 
 def test_sharp_plays_alerts_allowed():
     assert "sharp_plays" in alert_gate.ALLOWED
+
+
+def test_price_as_percent():
+    assert round(sb.parse_price("48%"), 4) == 2.0833 and round(sb.parse_price("48"), 4) == 2.0833
+    assert sb.parse_price("+108") == 2.08 and sb.pct(2.0833) == "48%"
+    b = sb.make_bet(play(), action="took", stake=5, odds="48%")
+    assert b["odds"] == "48%" and b["decimal"] == 2.0833

@@ -169,6 +169,11 @@ def make_play(ev, league: str, market: str, first: dict, now_m: dict, st: dict, 
             "close_prob": "", "clv": "", "status": "open", "settled_time": "", "pl": ""}
 
 
+def _pct(dec) -> str:
+    from research_lab.sharp_bets import pct
+    return pct(dec)
+
+
 def alert_text(play: dict) -> tuple[str, str]:
     from trader_follow.core import _eastern
     start = parse_dt(play["game_start"])
@@ -178,7 +183,7 @@ def alert_text(play: dict) -> tuple[str, str]:
     return (f"🎯 Sharp play: {play['pick']}",
             f"{play['game']} · {play['league']} {play['market']} · {_eastern(start) if start else ''}\n"
             f"Why: {play['move']} (sharp money)\n"
-            f"Fair {play['fair_odds']} · worst price {play['target_odds']}: bet at {play['target_odds']} or better on any book, pass on anything lower\n"
+            f"Fair {_pct(1 / float(play['fair_prob']))} · max price {_pct(play['target_decimal'])}: bet at {_pct(play['target_decimal'])} or lower on any book, pass on anything higher\n"
             f"Size: 1u{old}\nTap to log it: got it (stake + odds) or missed.")
 
 

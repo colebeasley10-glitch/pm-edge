@@ -22,7 +22,7 @@ except Exception:
     pass
 st.title("Sharp Plays")
 st.info("📝 **ALERTS + PAPER.** When Pinnacle's line moves hard on an NFL, college football, college basketball, NBA or NHL game "
-        "(sharp money), you get the side that got bet, its fair price, and the worst odds still worth taking. "
+        "(sharp money), you get the side that got bet, its fair price, and the highest price (%) still worth paying. "
         "Shop it on Rebet, Betr or any book; soft books often lag the move. Paper: 1u ($10) at the target price. "
         f"At most {sp.MAX_PER_DAY} a day, one per game. Your phone buzzes for every one except NFL; log what you got below.")
 
@@ -42,7 +42,7 @@ m2.metric("P/L", f"${ms['pl']:+.2f}")
 m3.metric("ROI", "—" if ms["roi"] is None else f"{ms['roi'] * 100:+.1f}%")
 m4.metric("Got the bet", "—" if ms["fill_rate"] is None else f"{ms['fill_rate'] * 100:.0f}%")
 st.caption(f"Staked ${ms['staked']:,.2f} on {ms['took']} bets · missed {ms['missed']}"
-           + ("" if ms["at_or_better"] is None else f" · got the worst price or better {ms['at_or_better'] * 100:.0f}% of the time")
+           + ("" if ms["at_or_better"] is None else f" · got the max price or lower {ms['at_or_better'] * 100:.0f}% of the time")
            + ("" if ms["avg_ev"] is None else f" · avg EV at your odds {ms['avg_ev'] * 100:+.1f}%"))
 
 conf = sb.latest(my_bets)
@@ -55,7 +55,7 @@ if want and want not in choices:
     if hit:
         recent_open.insert(0, hit[0])
         choices.insert(0, want)
-label = {r["play_id"]: f"{r['pick']} · {r['game']} · worst {r['target_odds']}"
+label = {r["play_id"]: f"{r['pick']} · {r['game']} · max {sb.pct(r['target_decimal'])}"
          + (" ✅" if conf.get(r["play_id"], {}).get("action") == "took" else
             " ❌" if conf.get(r["play_id"], {}).get("action") == "missed" else "") for r in recent_open}
 if choices:
@@ -66,7 +66,7 @@ if choices:
         got = st.radio("Did you get it?", ["Got it", "Missed"], horizontal=True)
         c1, c2 = st.columns(2)
         stake = c1.number_input("Stake ($)", min_value=0.0, value=5.0, step=1.0)
-        odds = c2.text_input("Odds you got", value=play["target_odds"])
+        odds = c2.text_input("Price you got (%)", value=sb.pct(play["target_decimal"]))
         c3, c4 = st.columns(2)
         own = sb.pick_line(play)
         line = c3.text_input("Line you got", value="" if own is None else f"{own:+g}" if play["market"] == "spread" else f"{own:g}")
@@ -87,8 +87,8 @@ if choices:
 took = [b for b in conf.values() if b.get("action") == "took"]
 if took:
     st.dataframe([{"When": (b.get("logged_at") or "")[:16].replace("T", " "), "Bet": b["pick"], "Book": b.get("book") or "—",
-                   "Stake": f"${float(b['stake']):.2f}", "Odds": b["odds"], "Line": b.get("line_taken") or "alert line",
-                   "Target": b.get("target_odds") or "—",
+                   "Stake": f"${float(b['stake']):.2f}", "Price": sb.pct(b["decimal"]), "Line": b.get("line_taken") or "alert line",
+                   "Max price": sb.pct(sb.parse_price(b.get("target_odds"))) or "—",
                    "Result": my_res.get(b["bet_id"], {}).get("status", "open"),
                    "P/L": "—" if b["bet_id"] not in my_res else f"${my_res[b['bet_id']]['pl']:+.2f}"}
                   for b in sorted(took, key=lambda b: b.get("logged_at") or "", reverse=True)],
@@ -109,7 +109,7 @@ if not rows:
 else:
     recent = sorted(rows, key=lambda r: r.get("alert_time") or "", reverse=True)[:80]
     st.dataframe([{"When": (r["alert_time"] or "")[:16].replace("T", " "), "Play": r["pick"], "Game": r["game"],
-                   "Why": r["move"], "Fair": r["fair_odds"], "Worst price": r["target_odds"],
+                   "Why": r["move"], "Fair": sb.pct(1 / float(r["fair_prob"])), "Max price": sb.pct(r["target_decimal"]),
                    "CLV (pts)": "—" if r.get("clv") in ("", None) else f"{float(r['clv']) * 100:+.1f}",
                    "Result": r["status"], "P/L": r.get("pl") or "—"} for r in recent],
                  hide_index=True, width="stretch")

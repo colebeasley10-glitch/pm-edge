@@ -120,13 +120,13 @@ def bet_view(r: dict, pl_col: str) -> dict:
         game = ""
     game_at = _first(r, "game_start", "commence_time", "kickoff", "starts", "ends_at", "close_time")
     placed = _first(r, "placed_at", "opened_at", "alert_time", "sent_at", "logged_at", "first_buy")
+    # Dec 10, 2026: every price shows as a percent (what it costs: 48% = 48¢ to win $1)
     cents = _num(_first(r, "avg_price", "entry_price", "copy_price", "price", "limit_price"))
-    price = f"{cents * 100:.0f}¢" if cents is not None and 0 < cents < 1 else ""
+    price = pct(1 / cents) if cents is not None and 0 < cents < 1 else ""
     if not price:
         o = _first(r, "bet_at", "target_odds", "odds")
-        if (x := _num(o)) is not None:
-            o = f"+{x:.0f}" if x > 0 else f"{x:.0f}"
-        price = o
+        d = _dec_from_american(o)
+        price = pct(d) if d else (o or "")
     status = str(r.get("status") or r.get("result") or "").lower()
     pl = _num(r.get(pl_col))
     settled = pl is not None and status not in HIDDEN | {"open", "alert"}
@@ -175,20 +175,29 @@ def fair_value(r: dict) -> dict | None:
                 break
     if src == "Copy price":       # no outside price to compare against: nothing honest to show
         return None
-    fair = f"{p * 100:.0f}¢" if cents else _am(1 / p)
+    fair = pct(1 / p)
     ev = p * dec - 1 if dec else None
     return {"p": p, "fair": fair, "ev": ev, "src": "our model's estimate" if src == "Model" else "Pinnacle no-vig"}
+
+
+def pct(dec) -> str:
+    """Decimal odds -> the price as a percent (Dec 10, 2026: Cole reads every price this way; 48% ≈ +108)."""
+    try:
+        x = 100.0 / float(dec)
+    except (TypeError, ValueError, ZeroDivisionError):
+        return ""
+    return f"{x:.1f}".rstrip("0").rstrip(".") + "%"
 
 
 def fair_html(fv: dict | None) -> str:
     if not fv:
         return ""
-    txt = f"Fair {fv['fair']} ({fv['p'] * 100:.1f}%, {fv['src']})"
+    txt = f"Fair {fv['fair']} ({fv['src']})"
     if fv["ev"] is None:
         return f"<br><span class='fair'>{esc(txt)}</span>"
     good = fv["ev"] > 0
-    verdict = (f"+EV — worth it at {fv['fair']} or better" if good
-               else f"no value here — only worth it at {fv['fair']} or better")
+    verdict = (f"+EV — worth it at {fv['fair']} or lower" if good
+               else f"no value here — only worth it at {fv['fair']} or lower")
     return (f"<br><span class='fair'>{esc(txt)} · <b class='{'up' if good else 'down'}'>EV {fv['ev'] * 100:+.1f}%</b>"
             f" · {esc(verdict)}</span>")
 
@@ -401,8 +410,8 @@ def my_sharp_bets() -> None:
         r = res.get(b["bet_id"])
         line = f" (your line {b['line_taken']})" if b.get("line_taken") else ""
         sub = " · ".join(x for x in (esc(b["game"]), "Game " + esc(stamp(p.get("game_start"))) if p.get("game_start") else "",
-                                     f"{esc(b.get('book') or 'book?')} ${float(b['stake']):.2f} at {esc(b['odds'])}",
-                                     f"target {esc(b.get('target_odds') or '—')}",
+                                     f"{esc(b.get('book') or 'book?')} ${float(b['stake']):.2f} at {pct(b.get('decimal'))}",
+                                     f"target {pct(_dec_from_american(b.get('target_odds'))) or '—'}",
                                      r["status"] if r else "open") if x)
         pl = r["pl"] if r else None
         items.append((esc(b["pick"]) + esc(line), sub,
@@ -589,10 +598,9 @@ def open_plays() -> list[dict]:
             return
         f = _num(fair)
         ev = f * dec - 1 if (f and dec) else None
-        if f:
-            fair_txt = f"{f * 100:.0f}¢" if cents else _am(1 / f)
-        else:
-            fair_txt = ""
+        fair_txt = pct(1 / f) if f else ""
+        if dec:
+            price = pct(dec)            # Dec 10, 2026: prices as percents
         plays.append({"start": start, "league": league, "title": title, "sub": sub, "lane": lane, "price": price,
                       "fair": fair_txt, "fair_src": fair_src, "ev": ev, "live": age >= 0,
                       "bet": {**(bet or {}), "league": league, "start": start}})
@@ -662,13 +670,13 @@ def queue_plays() -> list[dict]:
             continue
         d = when(r.get("game_start"))
         f, dec = _num(r.get("fair_prob")), _num(r.get("decimal"))
-        fair_txt = (f"{f * 100:.0f}¢" if r.get("fair_src") == "Copy price" else _am(1 / f)) if f else ""
+        fair_txt = pct(1 / f) if f else ""
         status = r.get("status") or "open"
         out.append({"start": r.get("game_start"), "league": r.get("league") or "", "title": r.get("pick") or "",
                     "sub": " · ".join(x for x in (r.get("game"), f"¼ Kelly ${float(r.get('stake_kelly') or 0):,.0f}")
                                       if x) + ("" if status == "open" else f" · {status}")
                            + (f" · ⚠️ {r['injury']}" if r.get("injury") else ""),
-                    "lane": f"Queue · {r.get('lane')}", "price": r.get("bet_at") or "", "fair": fair_txt,
+                    "lane": f"Queue · {r.get('lane')}", "price": pct(dec) if dec else (r.get("bet_at") or ""), "fair": fair_txt,
                     "fair_src": "Model" if r.get("fair_src") == "Model" else "Pinnacle",
                     "ev": (f * dec - 1) if (f and dec) else None, "live": bool(d) and d <= NOW and status == "open",
                     "bet": {}, "queue": True})
@@ -691,10 +699,10 @@ def play_cards(plays: list[dict]) -> None:
         if p.get("queue") and p["fair"]:
             # Nov 1, 2026: fair value + EV up front, so a better price at another book can be judged on sight
             ev = p["ev"]
-            cents = p["fair"].endswith("¢")
+            cents = False
             ev_b = "" if ev is None else (f"<span>EV <b class='{'up' if ev > 0 else 'down'}'>{ev * 100:+.1f}%</b>"
                                           f" at {esc(p['price'])}</span>")
-            hint = (f"<span class='qh'>Any price better than {esc(p['fair'])} is +EV</span>" if not cents else "")
+            hint = (f"<span class='qh'>Any price lower than {esc(p['fair'])} is +EV</span>" if not cents else "")
             qv = (f"<div class='qv'><span>{esc(p['fair_src'])} fair <b>{esc(p['fair'])}</b></span>{ev_b}{hint}</div>")
         lv = p.get("lv")
         live_line = ""
@@ -798,7 +806,7 @@ elif view == "Today":
                 unsafe_allow_html=True)
     if upcoming_:
         play_cards(upcoming_[:30])
-        st.markdown("<div class='fine'>All paper. Bet one by hand at the listed price or better, then log it so it "
+        st.markdown("<div class='fine'>All paper. Bet one by hand at the listed % or lower, then log it so it "
                     "gets graded. NBA plays don't account for injuries; check the report first.</div>",
                     unsafe_allow_html=True)
     if not plays:

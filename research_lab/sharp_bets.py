@@ -68,6 +68,31 @@ def latest(bets: list[dict]) -> dict[str, dict]:
     return out
 
 
+def pct(dec) -> str:
+    """Decimal odds -> price as a percent (48% = 48 cents to win $1 = about +108)."""
+    try:
+        x = 100.0 / float(dec)
+    except (TypeError, ValueError, ZeroDivisionError):
+        return ""
+    return f"{x:.1f}".rstrip("0").rstrip(".") + "%"
+
+
+def parse_price(text) -> float | None:
+    """Decimal odds from '48%', '48', '0.48', '48c' or American odds ('+108', '-110')."""
+    t = str(text or "").strip().lower().replace("¢", "").replace("c", "")
+    is_pct = t.endswith("%")
+    t = t.rstrip("%").strip()
+    try:
+        x = float(t)
+    except ValueError:
+        return None
+    if 0 < x < 1 and not is_pct:
+        return 1 / x
+    if is_pct or 1 <= x < 100:
+        return 100 / x if 0 < x < 100 else None
+    return american_to_decimal(t)
+
+
 def make_bet(play: dict, *, action: str, book: str = "", stake=None, odds: str = "", line_taken: str = "",
              note: str = "") -> dict:
     """One confirmation row. action: 'took' or 'missed'. Raises ValueError on bad input."""
@@ -77,15 +102,15 @@ def make_bet(play: dict, *, action: str, book: str = "", stake=None, odds: str =
            "league": play["league"], "target_odds": play.get("target_odds", ""),
            "fair_prob": play.get("fair_prob", ""), "note": note}
     if action == "took":
-        dec = american_to_decimal(odds)
-        if dec is None:
-            raise ValueError("Odds must be American odds like -110 or +105")
+        dec = parse_price(odds)
+        if dec is None or dec <= 1:
+            raise ValueError("Price must be a percent like 48% (or odds like +108)")
         stake = float(stake or 0)
         if stake <= 0:
             raise ValueError("Stake must be more than $0")
         if line_taken not in ("", None):
             float(line_taken)
-        row.update(book=book, stake=round(stake, 2), odds=american(dec), decimal=round(dec, 4),
+        row.update(book=book, stake=round(stake, 2), odds=pct(dec), decimal=round(dec, 4),
                    line_taken="" if line_taken in ("", None) else f"{float(line_taken):g}")
     row["bet_id"] = uuid.uuid4().hex[:12]
     row["logged_at"] = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")

@@ -31,7 +31,7 @@ def test_total_steam_becomes_under_play_with_target_price(tmp_path):
     r = rows[0]
     assert r["pick"] == "Under 61" and r["market"] == "total" and r["side"] == "under"
     assert r["target_odds"].startswith("-") and float(r["target_decimal"]) > 1 / float(r["fair_prob"])
-    assert "Under 61" in pushes[0][0] and "63.5 → 61" in pushes[0][1] and "or better" in pushes[0][1]
+    assert "Under 61" in pushes[0][0] and "63.5 → 61" in pushes[0][1] and "or lower" in pushes[0][1] and "%" in pushes[0][1]
 
 
 def test_small_move_and_too_soon_do_nothing(tmp_path):
