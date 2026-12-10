@@ -285,7 +285,7 @@ def update(now: datetime, base: Path | None = None, *, new_props=(), new_lines=(
         info["pushed"] += play["pushed"] is True
     if push and not quiet:
         info["digest"] = morning_digest(rows, now, push)
-    info["settled"] = grade(rows, now, base, markets or {}, box)
+    info["settled"] = grade(rows, now, base, markets or {}, box, scores)
     _write_csv(_dir(base) / "plays.csv", rows, FIELDS)
     info["bets_settled"] = settle_bets(rows, now, base, scores)
     return info
@@ -322,7 +322,21 @@ def _leg(market: dict | None) -> str | None:
     return leg_outcome(market) if market else None
 
 
-def grade(rows: list[dict], now: datetime, base: Path | None, markets: dict, box=None) -> int:
+def _gap_espn_row(r: dict) -> dict | None:
+    """Dec 10, 2026: a Polymarket price-gap moneyline has no Kalshi ticker, so grade it from ESPN's final."""
+    from research_lab import sharp_plays
+    if r.get("market") != "moneyline" or " at " not in r.get("game", "") or not r.get("pick", "").endswith(" ML"):
+        return None
+    away, home = r["game"].split(" at ", 1)
+    team = r["pick"][:-3]
+    if team not in (home, away):
+        return None
+    code = sharp_plays.ESPN_CODE.get(r.get("league", ""), "")
+    return {"sport": code, "event_slug": code, "game_start": r["game_start"], "home": home, "away": away,
+            "question": f"{home} vs. {away}", "outcome": team, "market_type": "moneyline"}
+
+
+def grade(rows: list[dict], now: datetime, base: Path | None, markets: dict, box=None, scores=None) -> int:
     src = _source_rows(base)
     n = 0
     for r in rows:
@@ -345,9 +359,16 @@ def grade(rows: list[dict], now: datetime, base: Path | None, markets: dict, box
             res = "void" if actual == line else ("won" if (actual > line) == (r["side"] == "over") else "lost")
         elif r["kind"] == "Price gap":
             out = _leg(markets.get(r.get("settle_ticker") or ""))
-            if out is None:
-                continue
-            res = "void" if out == "void" else ("won" if (out == "yes") == (r["settle_side"] == "YES") else "lost")
+            if out is not None:
+                res = "void" if out == "void" else ("won" if (out == "yes") == (r["settle_side"] == "YES") else "lost")
+            else:
+                start = parse_dt(r["game_start"])
+                er = _gap_espn_row(r) if scores is not None and not r.get("settle_ticker") else None
+                if not er or not start or now - start < SETTLE_AFTER:
+                    continue
+                res = scores(er)
+                if res not in {"won", "lost", "void"}:
+                    continue
         else:
             s = src.get(r["source_id"])
             if not s:

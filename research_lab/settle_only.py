@@ -58,7 +58,7 @@ def run(now=None, base: Path | None = None, *, box=None, scores=None, kalshi=Non
                 except Exception:
                     markets = {}
             rows = odds_fam.load(base)
-            n = odds_fam.grade(rows, now, base, markets, box)
+            n = odds_fam.grade(rows, now, base, markets, box, scores)
             if n:
                 odds_fam._write_csv(odds_fam._dir(base) / "plays.csv", rows, odds_fam.FIELDS)
             out["odds_fam"] = n

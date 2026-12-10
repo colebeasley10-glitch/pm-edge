@@ -39,7 +39,7 @@ ALIASES = {
     "texas san antonio": "utsa", "mississippi": "ole miss", "florida international": "fiu",
     "college of charleston": "charleston", "tennessee martin": "ut martin", "cal poly slo": "cal poly",
     "saint marys ca": "saint mary s", "los angeles clippers": "la clippers",
-    "se missouri state": "southeast missouri state", "nebraska omaha": "omaha", "nc asheville": "unc asheville",
+    "central florida": "ucf", "miami ohio": "miami oh", "se missouri state": "southeast missouri state", "nebraska omaha": "omaha", "nc asheville": "unc asheville",
 }
 
 
@@ -216,6 +216,13 @@ def fetch_scoreboard(path: str, day: str, session=requests) -> dict:
     params = {"dates": day, "limit": 300}
     if "mens-college-basketball" in path:
         params["groups"] = 50          # Nov 10, 2026: all of Division I, not just ESPN's featured games
+    if "college-football" in path:     # Dec 10, 2026: FBS (80) + FCS (81); the default board skips FCS games
+        out = {"events": []}
+        for g in (80, 81):
+            r = session.get(ESPN.format(path=path), params={**params, "groups": g}, timeout=20)
+            r.raise_for_status()
+            out["events"] += r.json().get("events") or []
+        return out
     r = session.get(ESPN.format(path=path), params=params, timeout=20)
     r.raise_for_status()
     return r.json()

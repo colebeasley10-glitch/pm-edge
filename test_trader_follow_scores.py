@@ -123,3 +123,30 @@ def test_pair_match_never_grades_the_wrong_game():
     er = sharp_plays.espn_row(row)
     hit = find_game(er, evs)
     assert hit is None or decide(er, *hit) is None or hit[0]["teams"][hit[1]]["team"]["displayName"] != "Ohio Bobcats"
+
+
+def test_cfb_scoreboard_pulls_fbs_and_fcs():
+    from trader_follow.scores import fetch_scoreboard
+    seen = []
+
+    class R:
+        def __init__(self, g): self.g = g
+        def raise_for_status(self): pass
+        def json(self): return {"events": [{"id": self.g}]}
+
+    class S:
+        def get(self, url, params, timeout): seen.append(params["groups"]); return R(params["groups"])
+    out = fetch_scoreboard("football/college-football", "20261031", session=S())
+    assert seen == [80, 81] and len(out["events"]) == 2
+
+
+def test_odds_fam_price_gap_settles_from_espn():
+    from datetime import datetime, timezone
+    from research_lab import odds_fam
+    row = {"of_id": "gap-1", "kind": "Price gap", "league": "NCAAB", "game": "Duke at Connecticut", "pick": "Duke ML",
+           "market": "moneyline", "game_start": "2026-11-26T00:00:00Z", "settle_ticker": "", "settle_side": "YES",
+           "bet_at_decimal": "2.25", "best_decimal": "2.2502", "status": "open", "source_id": "gap:1"}
+    evs = [_ev("2026-11-26T00:00Z", "UConn Huskies", 70, "Duke Blue Devils", 75)]
+    scores = lambda r: decide(r, *find_game(r, evs))   # noqa: E731
+    n = odds_fam.grade([row], datetime(2026, 11, 27, tzinfo=timezone.utc), None, {}, None, scores)
+    assert n == 1 and row["status"] == "won" and row["pl"] == 12.5
