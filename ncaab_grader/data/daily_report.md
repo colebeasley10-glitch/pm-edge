@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-10
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-10T10:45:27+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-10T11:00:30+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -26,7 +26,7 @@ Bankroll $517.67 · 268-250-0 · logged this run 0 · open 4
 
 ## Data gaps
 
-- no line posted yet (4): Bluefield Ramblin' Rams @ VMI Keydets, Spalding Pelicans @ Bellarmine Knights, Nelson American Indian Warriors @ Northern Arizona Lumberjacks, Justice Lions @ Utah Tech Trailblazers
+- no line posted yet (6): Bluefield Ramblin' Rams @ VMI Keydets, Spalding Pelicans @ Bellarmine Knights, Nelson American Indian Warriors @ Northern Arizona Lumberjacks, Justice Lions @ Utah Tech Trailblazers, Brescia Bearcats @ Evansville Purple Aces, Denver Pioneers @ UTSA Roadrunners
 - possession data coverage: 0.989
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
