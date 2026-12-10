@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-10
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-10T23:30:34+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-10T23:45:24+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -27,7 +27,7 @@ Bankroll $517.67 · 268-250-0 · logged this run 0 · open 4
 
 ## Data gaps
 
-- no line posted yet (11): Spalding Pelicans @ Bellarmine Knights, Nelson American Indian Warriors @ Northern Arizona Lumberjacks, Justice Lions @ Utah Tech Trailblazers, Brescia Bearcats @ Evansville Purple Aces, Cumberland Phoenix @ North Alabama Lions, Kentucky Christian Knights @ Liberty Flames, South Carolina State Bulldogs @ Northern Kentucky Norse, Army Black Knights @ Columbia Lions, North Carolina Central Eagles @ Drake Bulldogs, Lamar Cardinals @ Oregon State Beavers, Prairie View A&M Panthers @ San Diego Toreros
+- no line posted yet (9): Spalding Pelicans @ Bellarmine Knights, Nelson American Indian Warriors @ Northern Arizona Lumberjacks, Justice Lions @ Utah Tech Trailblazers, Brescia Bearcats @ Evansville Purple Aces, Cumberland Phoenix @ North Alabama Lions, Kentucky Christian Knights @ Liberty Flames, South Carolina State Bulldogs @ Northern Kentucky Norse, North Carolina Central Eagles @ Drake Bulldogs, Lamar Cardinals @ Oregon State Beavers
 - possession data coverage: 0.989
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
