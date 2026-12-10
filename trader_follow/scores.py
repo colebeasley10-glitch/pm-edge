@@ -30,6 +30,17 @@ LEAGUES = {
 }
 STOP = {"fc", "cf", "sc", "ac", "afc", "club", "de", "the", "city", "united", "real", "sporting", "and"}
 MATCH_WINDOW = timedelta(hours=3)
+# Dec 10, 2026: when both teams are known and both match one ESPN game, a feed's start time can be off
+# by much more than 3 hours (Pinnacle placeholder times) and it's still the same game.
+PAIR_WINDOW = timedelta(hours=30)
+# Feed names ESPN spells differently (canon form -> ESPN name)
+ALIASES = {
+    "umkc": "kansas city", "wisc green bay": "green bay", "wisc milwaukee": "milwaukee",
+    "texas san antonio": "utsa", "mississippi": "ole miss", "florida international": "fiu",
+    "college of charleston": "charleston", "tennessee martin": "ut martin", "cal poly slo": "cal poly",
+    "saint marys ca": "saint mary s", "los angeles clippers": "la clippers",
+    "se missouri state": "southeast missouri state", "nebraska omaha": "omaha", "nc asheville": "unc asheville",
+}
 
 
 def canon(s: str) -> str:
@@ -43,15 +54,23 @@ def _names(team: dict) -> list[str]:
             if team.get(k)]
 
 
-def team_matches(name: str, team: dict) -> bool:
+def match_strength(name: str, team: dict) -> int:
+    """3 = exact name, 2 = one name inside the other, 1 = shared word, 0 = no match."""
     n = canon(name)
+    n = ALIASES.get(n, n)
     if not n:
-        return False
+        return 0
     names = _names(team)
-    if any(n == x or (len(n) >= 4 and n in x) or (len(x) >= 4 and x in n) for x in names):
-        return True
+    if any(n == x for x in names):
+        return 3
+    if any((len(n) >= 4 and n in x) or (len(x) >= 4 and x in n) for x in names):
+        return 2
     tokens = {t for t in n.split() if len(t) >= 4 and t not in STOP}
-    return bool(tokens) and any(tokens & {t for t in x.split() if t not in STOP} for x in names)
+    return 1 if tokens and any(tokens & {t for t in x.split() if t not in STOP} for x in names) else 0
+
+
+def team_matches(name: str, team: dict) -> bool:
+    return match_strength(name, team) > 0
 
 
 def _num(x):
@@ -96,11 +115,51 @@ def key_team(row: dict) -> str | None:
     return m.group(1) if m else None
 
 
+def other_team(row: dict, team: str) -> str | None:
+    """The opponent of the key team, from explicit home/away fields or an "A vs. B" question."""
+    pair = [row.get("home"), row.get("away")]
+    if not all(pair):
+        m = re.match(r"\s*(.+?)\s+vs\.?\s+(.+?)\s*(?::|$)", str(row.get("question") or ""), re.I)
+        pair = [m.group(1), m.group(2)] if m else []
+    if len(pair) != 2:
+        return None
+    a, b = canon(pair[0]), canon(pair[1])
+    if canon(team) == a:
+        return pair[1]
+    if canon(team) == b:
+        return pair[0]
+    return None
+
+
+def find_pair(row: dict, events: list[dict], start: datetime, team: str, opp: str) -> tuple[dict, int] | None:
+    """Both teams must match the same ESPN game (strongest match wins, then nearest start)."""
+    scored = []
+    for ev in events:
+        es = _parse_dt(ev["start"])
+        if es is None or abs(es - start) > PAIR_WINDOW:
+            continue
+        for i in (0, 1):
+            k, o = match_strength(team, ev["teams"][i]["team"]), match_strength(opp, ev["teams"][1 - i]["team"])
+            if k and o:
+                scored.append((-(k + o), abs(es - start), id(ev), ev, i))
+    if not scored:
+        return None
+    scored.sort(key=lambda x: x[:3])
+    best = scored[0]
+    ties = [x for x in scored if x[0] == best[0] and x[1] == best[1] and x[2] != best[2]]
+    return None if ties else (best[3], best[4])
+
+
 def find_game(row: dict, events: list[dict]) -> tuple[dict, int] | None:
     """(event, index of the key team) for the one ESPN game matching this signal."""
     start, team = _parse_dt(row.get("game_start")), key_team(row)
     if start is None or not team:
         return None
+    opp = other_team(row, team)
+    if opp:
+        hit = find_pair(row, events, start, team, opp)
+        if hit:
+            return hit
     hits = []
     for ev in events:
         es = _parse_dt(ev["start"])
@@ -168,9 +227,13 @@ class ScoreResolver:
     def __init__(self, fetch: Callable[[str, str], dict] = fetch_scoreboard):
         self.fetch, self.cache, self.errors = fetch, {}, []
 
-    def events(self, path: str, start: datetime) -> list[dict]:
+    def events(self, path: str, start: datetime, wide: bool = False) -> list[dict]:
         out = []
-        for d in {start.strftime("%Y%m%d"), (start - timedelta(hours=8)).strftime("%Y%m%d")}:
+        days = {start.strftime("%Y%m%d"), (start - timedelta(hours=8)).strftime("%Y%m%d")}
+        if wide:   # both teams known: also look a day either side for a mis-timed game
+            days |= {(start + timedelta(days=1)).strftime("%Y%m%d"), (start - timedelta(days=1)).strftime("%Y%m%d")}
+        seen = set()
+        for d in sorted(days):
             key = (path, d)
             if key not in self.cache:
                 try:
@@ -178,7 +241,11 @@ class ScoreResolver:
                 except Exception as exc:
                     self.errors.append(f"ESPN {path} {d}: {type(exc).__name__}")
                     self.cache[key] = []
-            out += self.cache[key]
+            for ev in self.cache[key]:
+                k = (ev["start"], tuple(canon(t["team"].get("displayName")) for t in ev["teams"]))
+                if k not in seen:
+                    seen.add(k)
+                    out.append(ev)
         return out
 
     def __call__(self, row: dict) -> str | None:
@@ -187,5 +254,7 @@ class ScoreResolver:
         start = _parse_dt(row.get("game_start"))
         if not path or start is None:
             return None
-        hit = find_game(row, self.events(path, start))
+        team = key_team(row)
+        wide = bool(team and other_team(row, team))
+        hit = find_game(row, self.events(path, start, wide))
         return decide(row, *hit) if hit else None

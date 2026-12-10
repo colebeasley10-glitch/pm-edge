@@ -294,7 +294,7 @@ def grade_rows(rows: list[dict], now: datetime, scores) -> int:
 def espn_row(r: dict) -> dict:
     """Shape a play like a Polymarket signal so trader_follow.scores can grade it."""
     code = ESPN_CODE.get(r["league"], "")
-    base = {"sport": code, "event_slug": code, "game_start": r["game_start"]}
+    base = {"sport": code, "event_slug": code, "game_start": r["game_start"], "home": r["home"], "away": r["away"]}
     if r["market"] == "total":
         return {**base, "question": f"{r['home']} vs. {r['away']}: O/U {float(r['line']):g}",
                 "outcome": "Over" if r["side"] == "over" else "Under", "market_type": "totals"}
