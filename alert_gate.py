@@ -29,7 +29,7 @@ import os
 import requests
 
 PUSH_URL = "https://api.pushover.net/1/messages.json"
-ALLOWED = frozenset({"coles_plays", "ncaa_pool", "sharp_plays"})   # Dec 10, 2026: + Sharp Plays
+ALLOWED = frozenset({"sharp_plays"})   # Dec 10, 2026: Sharp Plays only (Cole's Plays + pool alerts off)
 
 
 def allowed() -> frozenset:
