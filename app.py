@@ -340,12 +340,17 @@ def lane_bets(lane: dict) -> None:
                     f"**{'+' if his_pl >= 0 else '−'}${abs(his_pl):,.0f}** · "
                     f"your $10 copies: **{lane['pl']:+,.2f}**")
     tabs = ["Calendar", f"Open ({len(open_)})", f"Live ({len(live_)})", f"Closed ({len(done)})"]
+    mine = lane["name"].startswith("Sharp Plays (line steam)")   # Dec 10, 2026: Cole's real bets on this lane
+    if mine:
+        tabs.insert(0, "My bets")
     if len(cats) > 1 and not filtered:
         tabs.append("By sport")
     which = st.segmented_control("Bets", tabs,
-                                 default="Calendar", key=f"bets_{lane['name']}",
-                                 label_visibility="collapsed", width="stretch") or "Calendar"
-    if which == "By sport":
+                                 default="My bets" if mine else "Calendar", key=f"bets_{lane['name']}",
+                                 label_visibility="collapsed", width="stretch") or ("My bets" if mine else "Calendar")
+    if which == "My bets":
+        my_sharp_bets()
+    elif which == "By sport":
         lane_breakdown(lane)
     elif which == "Calendar":
         lane_calendar(lane, done)
@@ -369,6 +374,45 @@ def lane_bets(lane: dict) -> None:
             st.caption(f"Newest {SETTLED_SHOWN} of {len(done)} shown.")
     else:
         st.caption("Nothing settled yet.")
+
+
+def my_sharp_bets() -> None:
+    """Dec 10, 2026: the bets Cole actually placed on Sharp Plays alerts (real stake and odds)."""
+    sys.modules.pop("research_lab.sharp_bets", None)
+    from research_lab import sharp_bets as sb
+    from research_lab import sharp_plays as sp
+    try:
+        bets = sb.read_remote()[0]
+    except Exception:
+        bets = sb.load_bets()
+    res, plays = sb.load_results(), {r["play_id"]: r for r in sp.load()}
+    s = sb.summary(list(plays.values()), bets, res)
+    roi = "" if s["roi"] is None else f" · ROI {s['roi'] * 100:+.1f}%"
+    fill = "" if s["fill_rate"] is None else f" · got {s['fill_rate'] * 100:.0f}% of alerts"
+    st.markdown(f"**{s['won']}-{s['lost']}**" + (f" ({s['open']} open)" if s["open"] else "")
+                + f" · {'+' if s['pl'] >= 0 else '−'}${abs(s['pl']):,.2f} · staked ${s['staked']:,.2f}{roi}{fill}")
+    took = sorted([b for b in sb.latest(bets).values() if b.get("action") == "took"],
+                  key=lambda b: b.get("logged_at") or "", reverse=True)
+    if not took:
+        st.caption("No real bets logged yet. Tap a Sharp Plays alert to log one.")
+    items = []
+    for b in took:
+        p = plays.get(b["play_id"], {})
+        r = res.get(b["bet_id"])
+        line = f" (your line {b['line_taken']})" if b.get("line_taken") else ""
+        sub = " · ".join(x for x in (esc(b["game"]), "Game " + esc(stamp(p.get("game_start"))) if p.get("game_start") else "",
+                                     f"{esc(b.get('book') or 'book?')} ${float(b['stake']):.2f} at {esc(b['odds'])}",
+                                     f"target {esc(b.get('target_odds') or '—')}",
+                                     r["status"] if r else "open") if x)
+        pl = r["pl"] if r else None
+        items.append((esc(b["pick"]) + esc(line), sub,
+                      "" if pl is None else f"{'+' if pl >= 0 else '−'}${abs(pl):,.2f}", "" if pl is None else tone(pl)))
+    if items:
+        row_list(items)
+    try:
+        st.page_link("pages/Research_Lab_Sharp_Plays.py", label="Log a bet", icon="📝")
+    except Exception:
+        pass
 
 
 def lane_label(l: dict, extra: str = "") -> str:
