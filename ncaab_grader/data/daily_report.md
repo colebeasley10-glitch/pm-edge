@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-09
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-10T01:00:31+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-10T01:15:23+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -28,6 +28,6 @@ Bankroll $530.00 · 263-243-0 · logged this run 0 · open 13
 ## Data gaps
 
 - no line posted yet (12): Western Oregon Wolves @ Oregon Ducks, Bethesda Flames @ Sacramento State Hornets, Hawaiʻi Hilo Vulcans @ Hawai'i Rainbow Warriors, Bluefield Ramblin' Rams @ VMI Keydets, Spalding Pelicans @ Bellarmine Knights, Mount St. Mary's Mountaineers @ Coppin State Eagles, Vermont Catamounts @ Merrimack Warriors, Maryland Eastern Shore Hawks @ Virginia Tech Hokies, Bryant Bulldogs @ Fordham Rams, Nelson American Indian Warriors @ Northern Arizona Lumberjacks, UNC Asheville Bulldogs @ St. Thomas Tommies, Justice Lions @ Utah Tech Trailblazers
-- possession data coverage: 0.989
+- possession data coverage: 0.988
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
