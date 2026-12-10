@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-09
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-10T02:30:26+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-10T02:45:23+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -21,11 +21,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $510.00 · 263-247-0 · logged this run 0 · open 12
+Bankroll $495.00 · 263-250-0 · logged this run 0 · open 9
 
 ## Data gaps
 
 - no line posted yet (6): Bethesda Flames @ Sacramento State Hornets, Hawaiʻi Hilo Vulcans @ Hawai'i Rainbow Warriors, Bluefield Ramblin' Rams @ VMI Keydets, Spalding Pelicans @ Bellarmine Knights, Nelson American Indian Warriors @ Northern Arizona Lumberjacks, Justice Lions @ Utah Tech Trailblazers
-- possession data coverage: 0.983
+- possession data coverage: 0.977
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
