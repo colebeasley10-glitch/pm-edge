@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-11
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-11T05:30:30+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-11T05:45:22+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,10 +11,11 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (4) — positive EV but not a qualified bet
+## Watch list (5) — positive EV but not a qualified bet
 
 - OVER 137.5 (-104) · North Carolina Central Eagles at Drake Bulldogs · Fri 7:30 PM ET · EV +2.1% · min -102
 - OVER 146.5 (-105) · Denver Pioneers at UTSA Roadrunners · Fri 12:00 PM ET · EV +1.6% · min -102
+- Northern Kentucky Norse ML -383 (-383) · South Carolina State Bulldogs at Northern Kentucky Norse · Fri 7:00 PM ET · EV +1.3% · min -355
 - Tennessee State Tigers ML -544 (-544) · Tennessee State Tigers at Western Illinois Leathernecks · Fri 7:00 PM ET · EV +0.2% · min -461
 - NC State Wolfpack ML -6400 (-6400) · UNC Greensboro Spartans at NC State Wolfpack · Fri 7:00 PM ET · EV +0.2% · min -2260
 
