@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-11
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-11T23:30:30+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-11T23:45:24+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -48,11 +48,11 @@ LOGGED: 2026-12-11T16:30:28+00:00 · model ncaab_v1
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $537.09 · 272-250-0 · logged this run 0 · open 10
+Bankroll $537.09 · 272-250-0 · logged this run 1 · open 11
 
 ## Data gaps
 
-- no line posted yet (30): Cumberland Phoenix @ North Alabama Lions, Kentucky Christian Knights @ Liberty Flames, Virginia Lynchburg Dragons @ Wofford Terriers, Boston University Terriers @ Maine Black Bears, UMBC Retrievers @ Wagner Seahawks, Dartmouth Big Green @ New Hampshire Wildcats, Princeton Tigers @ Long Island University Sharks, Campbell Fighting Camels @ Gardner-Webb Runnin' Bulldogs, Miami (OH) RedHawks @ High Point Panthers, West Georgia Wolves @ Vanderbilt Commodores, City College NY Beavers @ Manhattan Jaspers, North Florida Ospreys @ South Dakota Coyotes, Longwood Lancers @ Delaware State Hornets, Stonehill Skyhawks @ UMass Lowell River Hawks, Texas A&M-Corpus Christi Islanders @ Boise State Broncos …
+- no line posted yet (30): Cumberland Phoenix @ North Alabama Lions, Kentucky Christian Knights @ Liberty Flames, Virginia Lynchburg Dragons @ Wofford Terriers, Boston University Terriers @ Maine Black Bears, UMBC Retrievers @ Wagner Seahawks, Dartmouth Big Green @ New Hampshire Wildcats, Princeton Tigers @ Long Island University Sharks, Campbell Fighting Camels @ Gardner-Webb Runnin' Bulldogs, Miami (OH) RedHawks @ High Point Panthers, City College NY Beavers @ Manhattan Jaspers, North Florida Ospreys @ South Dakota Coyotes, Longwood Lancers @ Delaware State Hornets, Stonehill Skyhawks @ UMass Lowell River Hawks, Texas A&M-Corpus Christi Islanders @ Boise State Broncos, Texas Southern Tigers @ Georgia State Panthers …
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
