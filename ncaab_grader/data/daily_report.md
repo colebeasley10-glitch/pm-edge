@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-11
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-11T19:45:24+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-11T20:00:30+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -31,9 +31,10 @@ WHY: Model line Miami Hurricanes -4 vs market +1.5 (+5.3 pts) from opponent-adju
 LOGGED: 2026-12-11T16:30:28+00:00 · model ncaab_v1
 ```
 
-## Watch list (6) — positive EV but not a qualified bet
+## Watch list (7) — positive EV but not a qualified bet
 
 - Miami Hurricanes ML +110 (+110) · Miami Hurricanes at Texas Longhorns · Sat 5:30 PM ET · EV +5.5% · min +105
+- Colgate Raiders ML -132 (-132) · Colgate Raiders at Iona Gaels · Sat 7:00 PM ET · EV +3.4% · min -133
 - OVER 137.5 (-104) · North Carolina Central Eagles at Drake Bulldogs · Fri 7:30 PM ET · EV +2.1% · min -102
 - UConn Huskies ML -120 (-120) · Kansas Jayhawks at UConn Huskies · Sat 8:00 PM ET · EV +2.1% · min -118
 - Northern Kentucky Norse ML -383 (-383) · South Carolina State Bulldogs at Northern Kentucky Norse · Fri 7:00 PM ET · EV +1.3% · min -355
@@ -46,7 +47,7 @@ Bankroll $537.09 · 272-250-0 · logged this run 0 · open 5
 
 ## Data gaps
 
-- no line posted yet (30): Cumberland Phoenix @ North Alabama Lions, Kentucky Christian Knights @ Liberty Flames, Georgia Tech Yellow Jackets @ Florida Gators, UCF Knights @ Indiana Hoosiers, Villanova Wildcats @ Wisconsin Badgers, George Washington Revolutionaries @ Boston College Eagles, Old Dominion Monarchs @ George Mason Patriots, Missouri State Bears @ Tarleton State Texans, Virginia Lynchburg Dragons @ Wofford Terriers, Boston University Terriers @ Maine Black Bears, UMBC Retrievers @ Wagner Seahawks, Dartmouth Big Green @ New Hampshire Wildcats, Princeton Tigers @ Long Island University Sharks, Campbell Fighting Camels @ Gardner-Webb Runnin' Bulldogs, Miami (OH) RedHawks @ High Point Panthers …
+- no line posted yet (30): Cumberland Phoenix @ North Alabama Lions, Kentucky Christian Knights @ Liberty Flames, UCF Knights @ Indiana Hoosiers, Villanova Wildcats @ Wisconsin Badgers, George Washington Revolutionaries @ Boston College Eagles, Old Dominion Monarchs @ George Mason Patriots, Missouri State Bears @ Tarleton State Texans, Virginia Lynchburg Dragons @ Wofford Terriers, Boston University Terriers @ Maine Black Bears, UMBC Retrievers @ Wagner Seahawks, Dartmouth Big Green @ New Hampshire Wildcats, Princeton Tigers @ Long Island University Sharks, Campbell Fighting Camels @ Gardner-Webb Runnin' Bulldogs, Miami (OH) RedHawks @ High Point Panthers, Minnesota Golden Gophers @ SMU Mustangs …
 - possession data coverage: 0.989
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
