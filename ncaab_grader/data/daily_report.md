@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-10
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-11T04:15:30+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-11T04:30:26+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -20,11 +20,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $532.59 · 271-250-0 · logged this run 1 · open 4
+Bankroll $532.59 · 271-250-0 · logged this run 0 · open 4
 
 ## Data gaps
 
 - no line posted yet (3): Brescia Bearcats @ Evansville Purple Aces, Cumberland Phoenix @ North Alabama Lions, Kentucky Christian Knights @ Liberty Flames
-- possession data coverage: 0.986
+- possession data coverage: 0.987
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
