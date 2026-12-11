@@ -1,18 +1,39 @@
 # NCAA Basketball Model — daily report 2026-12-11
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-11T16:15:32+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-11T16:30:28+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
-**Paper bankroll:** $517.30 (start $500, at risk $0.00) · ¼-Kelly comparison $528.57
+**Paper bankroll:** $517.30 (start $500, at risk $5.00) · ¼-Kelly comparison $528.57
 **Season to date (BET tier):** 31-27-0 · flat P/L $+17.30 (+6.1% on risk) · ¼-Kelly P/L $+28.57 · beat close 36%
 
-## Qualified bets (0)
+## Qualified bets (1)
 
-None. No game cleared a tested threshold — that's a normal day, not a failure.
+```
+GAME: Miami Hurricanes at Texas Longhorns (neutral)
+TIPOFF: Sat 5:30 PM ET
 
-## Watch list (5) — positive EV but not a qualified bet
+SPORTSBOOK LINE: Miami Hurricanes +1.5 (-110)
+MODEL LINE: Miami Hurricanes -4
+PROJECTED SCORE: Miami Hurricanes 79 - Texas Longhorns 75
 
+MODEL COVER PROBABILITY: 55.4%
+BREAK-EVEN PROBABILITY: 52.38%
+EXPECTED ROI: +5.8%
+
+RECOMMENDATION: Miami Hurricanes +1.5
+MINIMUM ACCEPTABLE PRICE: -119
+SUGGESTED STAKE: $5.00 flat (1% of the $500 start) · ¼-Kelly comparison $7.97
+CONFIDENCE/UNCERTAINTY: STANDARD — ratings driven by this season's games; calibrated win prob 55.4% (backtest-shrunk toward the market)
+FLAGS: neutral site; injuries/lineups not modeled — check before betting
+
+WHY: Model line Miami Hurricanes -4 vs market +1.5 (+5.3 pts) from opponent-adjusted efficiency and venue.
+LOGGED: 2026-12-11T16:30:28+00:00 · model ncaab_v1
+```
+
+## Watch list (6) — positive EV but not a qualified bet
+
+- Miami Hurricanes ML +110 (+110) · Miami Hurricanes at Texas Longhorns · Sat 5:30 PM ET · EV +5.5% · min +105
 - OVER 137.5 (-104) · North Carolina Central Eagles at Drake Bulldogs · Fri 7:30 PM ET · EV +2.1% · min -102
 - OVER 146.5 (-105) · Denver Pioneers at UTSA Roadrunners · Fri 12:00 PM ET · EV +1.6% · min -102
 - Northern Kentucky Norse ML -383 (-383) · South Carolina State Bulldogs at Northern Kentucky Norse · Fri 7:00 PM ET · EV +1.3% · min -355
@@ -21,7 +42,7 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $532.59 · 271-250-0 · logged this run 1 · open 6
+Bankroll $532.59 · 271-250-0 · logged this run 0 · open 6
 
 ## Data gaps
 
