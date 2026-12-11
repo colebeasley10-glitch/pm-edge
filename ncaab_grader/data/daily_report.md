@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-11
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-11T18:45:25+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-11T19:00:28+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -31,10 +31,11 @@ WHY: Model line Miami Hurricanes -4 vs market +1.5 (+5.3 pts) from opponent-adju
 LOGGED: 2026-12-11T16:30:28+00:00 · model ncaab_v1
 ```
 
-## Watch list (5) — positive EV but not a qualified bet
+## Watch list (6) — positive EV but not a qualified bet
 
 - Miami Hurricanes ML +110 (+110) · Miami Hurricanes at Texas Longhorns · Sat 5:30 PM ET · EV +5.5% · min +105
 - OVER 137.5 (-104) · North Carolina Central Eagles at Drake Bulldogs · Fri 7:30 PM ET · EV +2.1% · min -102
+- UConn Huskies ML -120 (-120) · Kansas Jayhawks at UConn Huskies · Sat 8:00 PM ET · EV +2.1% · min -118
 - Northern Kentucky Norse ML -383 (-383) · South Carolina State Bulldogs at Northern Kentucky Norse · Fri 7:00 PM ET · EV +1.3% · min -355
 - Tennessee State Tigers ML -544 (-544) · Tennessee State Tigers at Western Illinois Leathernecks · Fri 7:00 PM ET · EV +0.2% · min -461
 - NC State Wolfpack ML -6400 (-6400) · UNC Greensboro Spartans at NC State Wolfpack · Fri 7:00 PM ET · EV +0.2% · min -2260
