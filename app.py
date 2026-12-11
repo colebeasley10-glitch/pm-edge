@@ -115,6 +115,8 @@ def bet_view(r: dict, pl_col: str) -> dict:
     side = str(r.get("side") or "").upper()
     if side in {"YES", "NO"} and title != side:
         title = f"{side} · {title}"
+    if r.get("rating"):                     # Dec 10, 2026: Sharp Plays A+ / A / B rating
+        title = ("⭐ A+" if r["rating"] == "A+" else r["rating"]) + f" · {title}"
     game = _first(r, "game") or (f"{r['away']} at {r['home']}" if r.get("away") and r.get("home") else "")
     if game and game in title:
         game = ""
@@ -145,7 +147,7 @@ def bet_view(r: dict, pl_col: str) -> dict:
     return {"title": title, "game": game, "extra": extra, "game_at": game_at, "placed": placed, "price": price,
             "fair": fair_value(r),
             "status": status or "open", "pl": pl, "settled": settled,
-            "hidden": status in HIDDEN, "sort": str(when(game_at or placed) or "")}
+            "hidden": status in HIDDEN, "sort": str(when(game_at or placed) or ""), "rating": r.get("rating") or ""}
 
 
 def fair_value(r: dict) -> dict | None:
@@ -318,11 +320,24 @@ def lane_bets(lane: dict) -> None:
             lane = {**lane, **{k: v for k, v in g.items() if k != "name"}, "name": f"{lane['name']} · {sel}"}
             filtered = True
     unit = "u" if lane.get("pl_col") == "units" else ""
+    rated = lane["name"].startswith("Sharp Plays (line steam)")
+    if rated:                               # Dec 10, 2026: rate every play A+ / A / B (bets unchanged)
+        sys.modules.pop("research_lab.sharp_plays", None)
+        from research_lab import sharp_plays as _sp
+        lane = {**lane, "rows": [{**r, "rating": _sp.tier(r)} for r in lane.get("rows") or []]}
+        ts = _sp.tier_summary(lane["rows"])
+        st.markdown("**Ratings:** " + " · ".join(
+            f"{'⭐ ' if t == 'A+' else ''}{t} {x['won']}-{x['lost']}"
+            + ("" if x["roi"] is None else f" ({x['roi'] * 100:+.0f}%)") for t, x in ts.items()))
+        st.caption("A+ = the best type of play (college hoops spreads/totals, NBA totals, college football spreads "
+                   "with a medium line move). Every play is still taken; the rating just says which is best.")
     views = [bet_view(r, lane.get("pl_col", "pl")) for r in lane.get("rows") or []]
     views = [v for v in views if not v["hidden"]]
     pending = sorted([v for v in views if not v["settled"]], key=lambda v: v["sort"])
     # Nov 3, 2026: unsettled bets split into Open (not started yet) and Live (game under way / awaiting the final)
     open_ = [v for v in pending if not v["game_at"] or upcoming(v["game_at"])]
+    if rated:                               # best-rated first, then soonest
+        open_.sort(key=lambda v: ({"A+": 0, "A": 1, "B": 2}.get(v["rating"], 3), v["sort"]))
     live_ = [v for v in pending if v["game_at"] and not upcoming(v["game_at"])]
     done = sorted([v for v in views if v["settled"]], key=lambda v: v["sort"], reverse=True)
 

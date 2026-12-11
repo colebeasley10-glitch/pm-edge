@@ -169,6 +169,54 @@ def make_play(ev, league: str, market: str, first: dict, now_m: dict, st: dict, 
             "close_prob": "", "clv": "", "status": "open", "settled_time": "", "pl": ""}
 
 
+# ------------------------------------------------------------------ rating (Dec 10, 2026)
+# Rates each play A+ / A / B. Never changes which plays the lane takes: it only says which is best.
+# Backtest on the first 445 closed plays (Oct 26 - Dec 10, 2026, $10 a play):
+#   A+ = college basketball spread/total, NBA total, college football spread, with a medium line move
+#        (0.75x to 1.5x the steam threshold): 132-82, +$558, +26% ROI (held ~+25% on the newer half).
+#   B  = types that lost money: NFL, moneylines, and huge jumps (1.5x the threshold or more).
+#   A  = everything else.
+TIER_POINTS = {**POINT_MOVE, "NCAAB": {"total": 2.0, "spread": 1.5}}
+A_PLUS_TYPES = {("NCAAB", "total"), ("NCAAB", "spread"), ("NBA", "total"), ("NCAA", "spread")}
+TIER_ORDER = {"A+": 0, "A": 1, "B": 2}
+
+
+def move_size(play: dict) -> float | None:
+    """How far the line moved, as a multiple of the league's steam threshold (None: no line to measure)."""
+    th = TIER_POINTS.get(play.get("league"), {}).get(play.get("market"))
+    try:
+        pts = abs(float(play["line"]) - float(play["open_line"]))
+    except (KeyError, TypeError, ValueError):
+        return None
+    return pts / th if th and th < 99 else None
+
+
+def tier(play: dict) -> str:
+    """A+ (best type of play), A (normal) or B (types that have lost money)."""
+    league, market, size = play.get("league"), play.get("market"), move_size(play)
+    if league == "NFL" or market == "ml" or size is None or size >= 1.5:
+        return "B"
+    if (league, market) in A_PLUS_TYPES and 0.75 <= size < 1.5:
+        return "A+"
+    return "A"
+
+
+def tier_summary(rows: list[dict]) -> dict[str, dict]:
+    """Record, P/L and ROI of settled plays per rating."""
+    out = {t: {"won": 0, "lost": 0, "pl": 0.0, "n": 0} for t in TIER_ORDER}
+    for r in rows:
+        if r.get("status") not in {"won", "lost"}:
+            continue
+        x = out[tier(r)]
+        x["n"] += 1
+        x[r["status"]] += 1
+        x["pl"] += float(r.get("pl") or 0)
+    for x in out.values():
+        x["pl"] = round(x["pl"], 2)
+        x["roi"] = x["pl"] / (UNIT * x["n"]) if x["n"] else None
+    return out
+
+
 def _pct(dec) -> str:
     from research_lab.sharp_bets import pct
     return pct(dec)
@@ -180,7 +228,10 @@ def alert_text(play: dict) -> tuple[str, str]:
     old = ""
     if play["market"] != "ml" and float(play["open_line"]) != float(play["line"]):
         old = f"\nStill see the old {float(play['open_line']):g} line somewhere? That's even better."
-    return (f"🎯 Sharp play: {play['pick']}",
+    t = tier(play)
+    star = "⭐ A+ " if t == "A+" else f"{t} · "
+    return (f"🎯 {star}Sharp play: {play['pick']}",
+            f"Rating: {t}" + (" (best type of play)" if t == "A+" else "") + "\n"
             f"{play['game']} · {play['league']} {play['market']} · {_eastern(start) if start else ''}\n"
             f"Why: {play['move']} (sharp money)\n"
             f"Fair {_pct(1 / float(play['fair_prob']))} · max price {_pct(play['target_decimal'])}: bet at {_pct(play['target_decimal'])} or lower on any book, pass on anything higher\n"

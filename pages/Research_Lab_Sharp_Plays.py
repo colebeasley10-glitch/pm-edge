@@ -113,7 +113,10 @@ if not rows:
     st.write("No plays yet. Pinnacle needs about 2 hours of history on a game before a move counts.")
 else:
     recent = sorted(rows, key=lambda r: r.get("alert_time") or "", reverse=True)[:80]
-    st.dataframe([{"When": (r["alert_time"] or "")[:16].replace("T", " "), "Play": r["pick"], "Game": r["game"],
+    ts = sp.tier_summary(rows)
+    st.caption("Ratings (Dec 10, 2026): " + " · ".join(
+        f"{t} {x['won']}-{x['lost']}" + ("" if x["roi"] is None else f" ({x['roi'] * 100:+.0f}%)") for t, x in ts.items()))
+    st.dataframe([{"When": (r["alert_time"] or "")[:16].replace("T", " "), "Rating": sp.tier(r), "Play": r["pick"], "Game": r["game"],
                    "Why": r["move"], "Fair": sb.pct(1 / float(r["fair_prob"])), "Max price": sb.pct(r["target_decimal"]),
                    "CLV (pts)": "—" if r.get("clv") in ("", None) else f"{float(r['clv']) * 100:+.1f}",
                    "Result": r["status"], "P/L": r.get("pl") or "—"} for r in recent],

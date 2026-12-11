@@ -62,3 +62,20 @@ def test_settles_from_scores(tmp_path):
     _, rows = rounds(tmp_path, [(START + timedelta(hours=4), [])], scores=lambda row: "won")
     assert rows[0]["status"] == "won" and float(rows[0]["pl"]) > 0
     assert sp.espn_row(rows[0])["question"].endswith("O/U 61")
+
+
+# Dec 10, 2026: A+ / A / B rating (labels only, never changes which plays are taken)
+def test_tier_rating():
+    from research_lab import sharp_plays as s
+    assert s.tier({"league": "NCAAB", "market": "total", "line": "146.5", "open_line": "144.5"}) == "A+"
+    assert s.tier({"league": "NBA", "market": "total", "line": "223.5", "open_line": "226"}) == "A+"
+    assert s.tier({"league": "NBA", "market": "spread", "line": "-2", "open_line": "-0.5"}) == "A"
+    assert s.tier({"league": "NBA", "market": "total", "line": "230", "open_line": "234"}) == "B"     # huge jump
+    assert s.tier({"league": "NFL", "market": "total", "line": "44", "open_line": "45.5"}) == "B"
+    assert s.tier({"league": "NHL", "market": "ml", "line": "0", "open_line": "0"}) == "B"
+    title, msg = s.alert_text({"league": "NCAAB", "market": "total", "line": "146.5", "open_line": "144.5",
+                               "pick": "Over 146.5", "game": "A at B", "game_start": "2026-12-11T01:00:00Z",
+                               "move": "x", "fair_prob": "0.5", "target_decimal": "2.04"})
+    assert "A+" in title and msg.startswith("Rating: A+")
+    rows = [{"league": "NCAAB", "market": "total", "line": "146.5", "open_line": "144.5", "status": "won", "pl": "10.4"}]
+    assert s.tier_summary(rows)["A+"]["won"] == 1
