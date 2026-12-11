@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-10
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-11T04:00:32+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-11T04:15:30+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,19 +11,20 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (3) — positive EV but not a qualified bet
+## Watch list (4) — positive EV but not a qualified bet
 
 - OVER 137.5 (-104) · North Carolina Central Eagles at Drake Bulldogs · Fri 7:30 PM ET · EV +2.1% · min -102
 - OVER 146.5 (-105) · Denver Pioneers at UTSA Roadrunners · Fri 12:00 PM ET · EV +1.6% · min -102
 - Tennessee State Tigers ML -544 (-544) · Tennessee State Tigers at Western Illinois Leathernecks · Fri 7:00 PM ET · EV +0.2% · min -461
+- NC State Wolfpack ML -6400 (-6400) · UNC Greensboro Spartans at NC State Wolfpack · Fri 7:00 PM ET · EV +0.2% · min -2260
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $532.59 · 271-250-0 · logged this run 0 · open 3
+Bankroll $532.59 · 271-250-0 · logged this run 1 · open 4
 
 ## Data gaps
 
 - no line posted yet (3): Brescia Bearcats @ Evansville Purple Aces, Cumberland Phoenix @ North Alabama Lions, Kentucky Christian Knights @ Liberty Flames
-- possession data coverage: 0.987
+- possession data coverage: 0.986
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
