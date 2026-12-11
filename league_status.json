@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-11T09:51:09.909428Z",
+ "ran_at": "2026-12-11T10:00:47.088254Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -25,16 +25,9 @@
     {
      "ticker": "KXEWSLGAME-26DEC13CRYMCI-MCI",
      "side": "NO",
-     "ask": 0.16,
+     "ask": 0.15,
      "fair": 0.535,
-     "edge": 0.3655
-    },
-    {
-     "ticker": "KXUKRPLGAME-26DEC12DYKLIV-DYK",
-     "side": "NO",
-     "ask": 0.65,
-     "fair": 0.99,
-     "edge": 0.324
+     "edge": 0.3761
     },
     {
      "ticker": "KXEWSLGAME-26DEC13CRYMCI-CRY",
@@ -44,11 +37,18 @@
      "edge": 0.231
     },
     {
+     "ticker": "KXUKRPLGAME-26DEC12DYKLIV-DYK",
+     "side": "NO",
+     "ask": 0.78,
+     "fair": 0.99,
+     "edge": 0.1975
+    },
+    {
      "ticker": "KXSWISSLEAGUEGAME-26DEC12FCZGCZ-FCZ",
      "side": "NO",
-     "ask": 0.51,
-     "fair": 0.73,
-     "edge": 0.2021
+     "ask": 0.52,
+     "fair": 0.725,
+     "edge": 0.1871
     },
     {
      "ticker": "KXISRPLGAME-26DEC12MTAHJR-MTA",
@@ -60,17 +60,17 @@
     {
      "ticker": "KXUKRPLGAME-26DEC12DYKLIV-LIV",
      "side": "NO",
-     "ask": 0.94,
-     "fair": 0.993,
-     "edge": 0.049
+     "ask": 0.95,
+     "fair": 0.9935,
+     "edge": 0.0395
     }
    ],
    "shadow_opened": 0,
    "diag": {
     "poly_events": 600,
-    "poly_games": 228,
-    "kalshi_events": 1619,
-    "matched": 157,
+    "poly_games": 227,
+    "kalshi_events": 1620,
+    "matched": 156,
     "priced": 290,
     "best_gaps": [
      [
@@ -79,19 +79,11 @@
      ],
      [
       0.015,
-      "KXSAUDIPLGAME-26DEC11ITJAAS-ITJ"
-     ],
-     [
-      0.015,
       "KXCS2GAME-26DEC111300DONMZP-MZP"
      ],
      [
       0.01,
       "KXCODGAME-26DEC111830LATTEX-TEX"
-     ],
-     [
-      0.005,
-      "KXVALORANTGAME-26DEC111900LOUDZETA-ZETA"
      ],
      [
       0.005,
@@ -104,6 +96,14 @@
      [
       0.005,
       "KXUFCFIGHT-26DEC12CAVMON-CAV"
+     ],
+     [
+      0.005,
+      "KXSERIEAGAME-26DEC11UDIFRO-UDI"
+     ],
+     [
+      0.005,
+      "KXROML1GAME-26DEC11UCLCFR-CFR"
      ]
     ]
    }
@@ -115,29 +115,83 @@
   },
   "sharp": {
    "picks_found": 4,
-   "opened": 2,
+   "opened": 1,
    "skipped": {
-    "already_holding": 1,
+    "already_holding": 2,
     "same_game": 1
    },
    "diag": {
-    "skipped_settles_late": 0
+    "skipped_settles_late": 2
    }
   },
   "crypto": {
-   "picks_found": 0,
+   "picks_found": 4,
    "opened": 0,
    "skipped": {},
    "benched": true,
-   "shadow": [],
+   "shadow": [
+    {
+     "ticker": "KXBTCD-26DEC1106-T47299.99",
+     "side": "YES",
+     "ask": 0.17,
+     "fair": 0.2785,
+     "edge": 0.0985
+    },
+    {
+     "ticker": "KXBTCD-26DEC1106-T47399.99",
+     "side": "YES",
+     "ask": 0.11,
+     "fair": 0.2135,
+     "edge": 0.0966
+    },
+    {
+     "ticker": "KXBTCD-26DEC1106-T46599.99",
+     "side": "NO",
+     "ask": 0.09,
+     "fair": 0.1912,
+     "edge": 0.0955
+    },
+    {
+     "ticker": "KXBTCD-26DEC1106-T46699.99",
+     "side": "NO",
+     "ask": 0.15,
+     "fair": 0.2536,
+     "edge": 0.0946
+    }
+   ],
    "shadow_opened": 0,
    "diag": {
-    "markets_priced": 0,
+    "markets_priced": 488,
     "vol": {
-     "BTC-USD": 0.008188930635688025,
-     "ETH-USD": 0.008241241388315562
+     "BTC-USD": 0.008219876644340287,
+     "ETH-USD": 0.008254705010136622
     },
-    "best": []
+    "best": [
+     [
+      -0.69,
+      "KXETHD-26DEC1106-T1629.99"
+     ],
+     [
+      -0.67,
+      "KXETHD-26DEC1106-T1614.99"
+     ],
+     [
+      -0.66,
+      "KXETHD-26DEC1106-T1619.99"
+     ],
+     [
+      -0.66,
+      "KXETHD-26DEC1106-T1624.99"
+     ],
+     [
+      -0.64,
+      "KXETHD-26DEC1106-T1594.99"
+     ],
+     [
+      -0.64,
+      "KXETHD-26DEC1106-T1599.99"
+     ]
+    ]
    }
   }
  },
@@ -148,7 +202,7 @@
   "0": "20261027"
  },
  "update": {
-  "marked": 18,
+  "marked": 20,
   "settled": 0
  },
  "shadow_update": {
@@ -179,8 +233,8 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 7710,
-   "open": 21,
+   "picks": 7711,
+   "open": 22,
    "won": 4302,
    "lost": 3387,
    "pl": -2633.7699999999254,
