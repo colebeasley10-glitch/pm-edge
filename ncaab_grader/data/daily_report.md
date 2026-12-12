@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-12
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-12T21:15:27+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-12T21:30:27+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -31,7 +31,7 @@ WHY: Model line Miami Hurricanes -4 vs market +1.5 (+5.3 pts) from opponent-adju
 LOGGED: 2026-12-11T16:30:28+00:00 · model ncaab_v1
 ```
 
-## Watch list (13) — positive EV but not a qualified bet
+## Watch list (12) — positive EV but not a qualified bet
 
 - Miami Hurricanes ML +110 (+110) · Miami Hurricanes at Texas Longhorns · Sat 5:30 PM ET · EV +5.5% · min +105
 - Dayton Flyers ML -127 (-127) · South Florida Bulls at Dayton Flyers · Sat 7:00 PM ET · EV +4.5% · min -131
@@ -42,17 +42,17 @@ LOGGED: 2026-12-11T16:30:28+00:00 · model ncaab_v1
 - UConn Huskies ML -120 (-120) · Kansas Jayhawks at UConn Huskies · Sat 8:00 PM ET · EV +2.1% · min -118
 - Samford Bulldogs ML -155 (-155) · Samford Bulldogs at Presbyterian Blue Hose · Sat 7:00 PM ET · EV +2.0% · min -151
 - OVER 136.5 (-105) · SE Louisiana Lions at Hawai'i Rainbow Warriors · Sat 11:59 PM ET · EV +1.7% · min -102
-- OVER 151.5 (-105) · Northwestern Wildcats at Michigan Wolverines · Sat 4:30 PM ET · EV +1.7% · min -102
 - OVER 153.5 (-105) · Sam Houston Bearkats at Nevada Wolf Pack · Sat 10:00 PM ET · EV +1.7% · min -102
 - Santa Clara Broncos +4.5 (-114) · Santa Clara Broncos at Murray State Racers · Sat 11:59 PM ET · EV +1.6% · min -113
+- Xavier Musketeers ML -4800 (-4800) · Florida International Panthers at Xavier Musketeers · Sat 6:00 PM ET · EV +0.3% · min -2057
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $527.19 · 275-255-0 · logged this run 0 · open 15
+Bankroll $521.74 · 276-257-0 · logged this run 0 · open 12
 
 ## Data gaps
 
-- no line posted yet (30): Mississippi U for Women Owls @ Troy Trojans, George Fox Bruins @ Portland State Vikings, Justice Lions @ Idaho State Bengals, SUNY Oneonta Red Dragons @ Marist Red Foxes, Kentucky Christian Knights @ Marshall Thundering Herd, Puget Sound Loggers @ Seattle U Redhawks, Stanton Elks @ UC San Diego Tritons, Whittier Poets @ Cal State Bakersfield Roadrunners, Western Carolina Catamounts @ Virginia Cavaliers, Alcorn State Braves @ Florida Gulf Coast Eagles, Navy Midshipmen @ West Florida Argonauts, Radford Highlanders @ Virginia Tech Hokies, East Carolina Pirates @ App State Mountaineers, USC Trojans @ Texas Tech Red Raiders, Frostburg State Bobcats @ Akron Zips …
-- possession data coverage: 0.985
+- no line posted yet (30): George Fox Bruins @ Portland State Vikings, Justice Lions @ Idaho State Bengals, SUNY Oneonta Red Dragons @ Marist Red Foxes, Kentucky Christian Knights @ Marshall Thundering Herd, Puget Sound Loggers @ Seattle U Redhawks, Stanton Elks @ UC San Diego Tritons, Whittier Poets @ Cal State Bakersfield Roadrunners, Western Carolina Catamounts @ Virginia Cavaliers, Alcorn State Braves @ Florida Gulf Coast Eagles, Navy Midshipmen @ West Florida Argonauts, Radford Highlanders @ Virginia Tech Hokies, East Carolina Pirates @ App State Mountaineers, USC Trojans @ Texas Tech Red Raiders, Frostburg State Bobcats @ Akron Zips, Monmouth Hawks @ Robert Morris Colonials …
+- possession data coverage: 0.975
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
