@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-12T11:30:35.019883Z",
+ "ran_at": "2026-12-12T11:45:37.967482Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -46,9 +46,9 @@
     {
      "ticker": "KXEWSLGAME-26DEC13CRYMCI-MCI",
      "side": "NO",
-     "ask": 0.16,
+     "ask": 0.14,
      "fair": 0.555,
-     "edge": 0.3855
+     "edge": 0.4065
     },
     {
      "ticker": "KXEWSLGAME-26DEC13CRYMCI-CRY",
@@ -58,20 +58,20 @@
      "edge": 0.241
     },
     {
-     "ticker": "KXVALORANTGAME-26DEC121800ZETAG2-ZETA",
-     "side": "YES",
-     "ask": 0.35,
-     "fair": 0.385,
-     "edge": 0.0189
+     "ticker": "KXCODGAME-26DEC121700TEXTOR-TEX",
+     "side": "NO",
+     "ask": 0.54,
+     "fair": 0.575,
+     "edge": 0.0172
     }
    ],
    "shadow_opened": 0,
    "diag": {
     "poly_events": 600,
-    "poly_games": 256,
-    "kalshi_events": 1492,
-    "matched": 175,
-    "priced": 331,
+    "poly_games": 250,
+    "kalshi_events": 1493,
+    "matched": 169,
+    "priced": 325,
     "best_gaps": [
      [
       0.655,
@@ -82,16 +82,20 @@
       "KXEWSLGAME-26DEC13CRYMCI-CRY"
      ],
      [
-      0.035,
+      0.025,
       "KXVALORANTGAME-26DEC121800ZETAG2-ZETA"
+     ],
+     [
+      0.025,
+      "KXCODGAME-26DEC121700TEXTOR-TOR"
+     ],
+     [
+      0.005,
+      "KXUFCFIGHT-26DEC12PAVPER-PAV"
      ],
      [
       0.005,
       "KXUFCFIGHT-26DEC12PADHOO-HOO"
-     ],
-     [
-      0.005,
-      "KXUFCFIGHT-26DEC12MORJOH-JOH"
      ],
      [
       0.005,
@@ -100,10 +104,6 @@
      [
       0.005,
       "KXUFCFIGHT-26DEC12GUTHAD-HAD"
-     ],
-     [
-      0.005,
-      "KXUFCFIGHT-26DEC12GREGOR-GOR"
      ]
     ]
    }
@@ -117,10 +117,11 @@
    "picks_found": 4,
    "opened": 1,
    "skipped": {
-    "already_holding": 3
+    "same_game": 2,
+    "already_holding": 1
    },
    "diag": {
-    "skipped_settles_late": 1
+    "skipped_settles_late": 0
    }
   },
   "crypto": {
@@ -133,8 +134,8 @@
    "diag": {
     "markets_priced": 0,
     "vol": {
-     "BTC-USD": 0.007649260656342104,
-     "ETH-USD": 0.007803108808347673
+     "BTC-USD": 0.007648606492529839,
+     "ETH-USD": 0.00780294482554279
     },
     "best": []
    }
@@ -147,8 +148,8 @@
   "0": "20261027"
  },
  "update": {
-  "marked": 25,
-  "settled": 1
+  "marked": 26,
+  "settled": 0
  },
  "shadow_update": {
   "marked": 9,
@@ -178,8 +179,8 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 7877,
-   "open": 27,
+   "picks": 7878,
+   "open": 28,
    "won": 4389,
    "lost": 3461,
    "pl": -2864.0499999999183,
