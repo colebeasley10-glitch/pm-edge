@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-12
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-12T23:30:27+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-12T23:45:29+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -28,11 +28,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $511.86 · 278-261-0 · logged this run 0 · open 9
+Bankroll $506.86 · 278-262-0 · logged this run 0 · open 8
 
 ## Data gaps
 
 - no line posted yet (28): SUNY Oneonta Red Dragons @ Marist Red Foxes, Kentucky Christian Knights @ Marshall Thundering Herd, Puget Sound Loggers @ Seattle U Redhawks, Stanton Elks @ UC San Diego Tritons, Whittier Poets @ Cal State Bakersfield Roadrunners, Alcorn State Braves @ Florida Gulf Coast Eagles, Navy Midshipmen @ West Florida Argonauts, Radford Highlanders @ Virginia Tech Hokies, Frostburg State Bobcats @ Akron Zips, Mansfield Mountaineers @ Niagara Purple Eagles, Penn State Altoona Nittany Lions @ Cleveland State Vikings, American University Eagles @ Maryland Eastern Shore Hawks, Alabama A&M Bulldogs @ Georgia Bulldogs, Carolina University Bruins @ Coastal Carolina Chanticleers, Johnson C. Smith Golden Bulls @ Charlotte 49ers …
-- possession data coverage: 0.983
+- possession data coverage: 0.977
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
