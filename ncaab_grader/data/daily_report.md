@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-11
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-12T04:00:28+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-12T04:15:32+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -31,7 +31,7 @@ WHY: Model line Miami Hurricanes -4 vs market +1.5 (+5.3 pts) from opponent-adju
 LOGGED: 2026-12-11T16:30:28+00:00 · model ncaab_v1
 ```
 
-## Watch list (25) — positive EV but not a qualified bet
+## Watch list (29) — positive EV but not a qualified bet
 
 - St. Bonaventure Bonnies ML -146 (-146) · St. Bonaventure Bonnies at Temple Owls · Sat 2:00 PM ET · EV +5.9% · min -156
 - Miami Hurricanes ML +110 (+110) · Miami Hurricanes at Texas Longhorns · Sat 5:30 PM ET · EV +5.5% · min +105
@@ -43,16 +43,16 @@ LOGGED: 2026-12-11T16:30:28+00:00 · model ncaab_v1
 - Colgate Raiders ML -132 (-132) · Colgate Raiders at Iona Gaels · Sat 7:00 PM ET · EV +3.4% · min -133
 - OVER 135.5 (-104) · Mercyhurst Lakers at Syracuse Orange · Sat 5:00 PM ET · EV +2.3% · min -103
 - UConn Huskies ML -120 (-120) · Kansas Jayhawks at UConn Huskies · Sat 8:00 PM ET · EV +2.1% · min -118
-- OVER 144.5 (-105) · Central Michigan Chippewas at Eastern Michigan Eagles · Sat 2:00 PM ET · EV +1.7% · min -102
-- OVER 144.5 (-105) · St. Bonaventure Bonnies at Temple Owls · Sat 2:00 PM ET · EV +1.7% · min -102
+- UMBC Retrievers ML -115 (-115) · UMBC Retrievers at Wagner Seahawks · Sat 1:00 PM ET · EV +2.1% · min -113
+- Samford Bulldogs ML -155 (-155) · Samford Bulldogs at Presbyterian Blue Hose · Sat 7:00 PM ET · EV +2.0% · min -151
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $527.09 · 272-252-0 · logged this run 0 · open 14
+Bankroll $531.99 · 273-252-0 · logged this run 1 · open 14
 
 ## Data gaps
 
-- no line posted yet (18): Virginia Lynchburg Dragons @ Wofford Terriers, Boston University Terriers @ Maine Black Bears, UMBC Retrievers @ Wagner Seahawks, City College NY Beavers @ Manhattan Jaspers, North Florida Ospreys @ South Dakota Coyotes, Longwood Lancers @ Delaware State Hornets, Stonehill Skyhawks @ UMass Lowell River Hawks, Baptist (Fl) Eagles @ Jacksonville Dolphins, Norfolk State Spartans @ Hampton Pirates, Mississippi U for Women Owls @ Troy Trojans, George Fox Bruins @ Portland State Vikings, Justice Lions @ Idaho State Bengals, SUNY Oneonta Red Dragons @ Marist Red Foxes, Kentucky Christian Knights @ Marshall Thundering Herd, Puget Sound Loggers @ Seattle U Redhawks …
-- possession data coverage: 0.988
+- no line posted yet (11): Virginia Lynchburg Dragons @ Wofford Terriers, City College NY Beavers @ Manhattan Jaspers, Baptist (Fl) Eagles @ Jacksonville Dolphins, Mississippi U for Women Owls @ Troy Trojans, George Fox Bruins @ Portland State Vikings, Justice Lions @ Idaho State Bengals, SUNY Oneonta Red Dragons @ Marist Red Foxes, Kentucky Christian Knights @ Marshall Thundering Herd, Puget Sound Loggers @ Seattle U Redhawks, Stanton Elks @ UC San Diego Tritons, Whittier Poets @ Cal State Bakersfield Roadrunners
+- possession data coverage: 0.987
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
