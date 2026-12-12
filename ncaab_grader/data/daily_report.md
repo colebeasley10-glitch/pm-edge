@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-12
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-12T21:45:23+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-12T22:00:30+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -31,14 +31,12 @@ WHY: Model line Miami Hurricanes -4 vs market +1.5 (+5.3 pts) from opponent-adju
 LOGGED: 2026-12-11T16:30:28+00:00 · model ncaab_v1
 ```
 
-## Watch list (12) — positive EV but not a qualified bet
+## Watch list (10) — positive EV but not a qualified bet
 
 - Miami Hurricanes ML +110 (+110) · Miami Hurricanes at Texas Longhorns · Sat 5:30 PM ET · EV +5.5% · min +105
 - Dayton Flyers ML -127 (-127) · South Florida Bulls at Dayton Flyers · Sat 7:00 PM ET · EV +4.5% · min -131
 - Saint Louis Billikens ML -132 (-132) · DePaul Blue Demons at Saint Louis Billikens · Sat 6:30 PM ET · EV +3.5% · min -134
-- Pacific Tigers ML -150 (-150) · Utah Valley Wolverines at Pacific Tigers · Sat 5:00 PM ET · EV +3.5% · min -152
 - Colgate Raiders ML -132 (-132) · Colgate Raiders at Iona Gaels · Sat 7:00 PM ET · EV +3.4% · min -133
-- OVER 135.5 (-104) · Mercyhurst Lakers at Syracuse Orange · Sat 5:00 PM ET · EV +2.3% · min -103
 - UConn Huskies ML -120 (-120) · Kansas Jayhawks at UConn Huskies · Sat 8:00 PM ET · EV +2.1% · min -118
 - Samford Bulldogs ML -155 (-155) · Samford Bulldogs at Presbyterian Blue Hose · Sat 7:00 PM ET · EV +2.0% · min -151
 - OVER 136.5 (-105) · SE Louisiana Lions at Hawai'i Rainbow Warriors · Sat 11:59 PM ET · EV +1.7% · min -102
@@ -52,7 +50,7 @@ Bankroll $521.74 · 276-257-0 · logged this run 0 · open 12
 
 ## Data gaps
 
-- no line posted yet (30): George Fox Bruins @ Portland State Vikings, Justice Lions @ Idaho State Bengals, SUNY Oneonta Red Dragons @ Marist Red Foxes, Kentucky Christian Knights @ Marshall Thundering Herd, Puget Sound Loggers @ Seattle U Redhawks, Stanton Elks @ UC San Diego Tritons, Whittier Poets @ Cal State Bakersfield Roadrunners, Western Carolina Catamounts @ Virginia Cavaliers, Alcorn State Braves @ Florida Gulf Coast Eagles, Navy Midshipmen @ West Florida Argonauts, Radford Highlanders @ Virginia Tech Hokies, East Carolina Pirates @ App State Mountaineers, USC Trojans @ Texas Tech Red Raiders, Frostburg State Bobcats @ Akron Zips, Monmouth Hawks @ Robert Morris Colonials …
-- possession data coverage: 0.975
+- no line posted yet (30): Justice Lions @ Idaho State Bengals, SUNY Oneonta Red Dragons @ Marist Red Foxes, Kentucky Christian Knights @ Marshall Thundering Herd, Puget Sound Loggers @ Seattle U Redhawks, Stanton Elks @ UC San Diego Tritons, Whittier Poets @ Cal State Bakersfield Roadrunners, Western Carolina Catamounts @ Virginia Cavaliers, Alcorn State Braves @ Florida Gulf Coast Eagles, Navy Midshipmen @ West Florida Argonauts, Radford Highlanders @ Virginia Tech Hokies, East Carolina Pirates @ App State Mountaineers, USC Trojans @ Texas Tech Red Raiders, Frostburg State Bobcats @ Akron Zips, Monmouth Hawks @ Robert Morris Colonials, Mansfield Mountaineers @ Niagara Purple Eagles …
+- possession data coverage: 0.979
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
