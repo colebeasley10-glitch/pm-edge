@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-12
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-12T22:45:22+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-12T23:00:29+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,26 +11,28 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (10) — positive EV but not a qualified bet
+## Watch list (13) — positive EV but not a qualified bet
 
 - Dayton Flyers ML -127 (-127) · South Florida Bulls at Dayton Flyers · Sat 7:00 PM ET · EV +4.5% · min -131
 - Saint Louis Billikens ML -132 (-132) · DePaul Blue Demons at Saint Louis Billikens · Sat 6:30 PM ET · EV +3.5% · min -134
 - Colgate Raiders ML -132 (-132) · Colgate Raiders at Iona Gaels · Sat 7:00 PM ET · EV +3.4% · min -133
+- LSU Tigers ML +498 (+498) · LSU Tigers at Houston Cougars · Sun 3:30 PM ET · EV +2.5% · min +501
+- OVER 133.5 (-104) · Texas State Bobcats at North Texas Mean Green · Sun 4:30 PM ET · EV +2.1% · min -102
 - UConn Huskies ML -120 (-120) · Kansas Jayhawks at UConn Huskies · Sat 8:00 PM ET · EV +2.1% · min -118
 - OVER 145.5 (-104) · USC Trojans at Texas Tech Red Raiders · Sun 2:00 PM ET · EV +2.0% · min -102
 - Samford Bulldogs ML -155 (-155) · Samford Bulldogs at Presbyterian Blue Hose · Sat 7:00 PM ET · EV +2.0% · min -151
 - OVER 136.5 (-105) · SE Louisiana Lions at Hawai'i Rainbow Warriors · Sat 11:59 PM ET · EV +1.7% · min -102
 - OVER 153.5 (-105) · Sam Houston Bearkats at Nevada Wolf Pack · Sat 10:00 PM ET · EV +1.7% · min -102
 - Santa Clara Broncos +4.5 (-114) · Santa Clara Broncos at Murray State Racers · Sat 11:59 PM ET · EV +1.6% · min -113
-- Xavier Musketeers ML -4800 (-4800) · Florida International Panthers at Xavier Musketeers · Sat 6:00 PM ET · EV +0.3% · min -2057
+- Texas State Bobcats -1.5 (-115) · Texas State Bobcats at North Texas Mean Green · Sun 4:30 PM ET · EV +1.6% · min -114
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $521.86 · 278-259-0 · logged this run 0 · open 8
+Bankroll $511.86 · 278-261-0 · logged this run 3 · open 9
 
 ## Data gaps
 
-- no line posted yet (30): Justice Lions @ Idaho State Bengals, SUNY Oneonta Red Dragons @ Marist Red Foxes, Kentucky Christian Knights @ Marshall Thundering Herd, Puget Sound Loggers @ Seattle U Redhawks, Stanton Elks @ UC San Diego Tritons, Whittier Poets @ Cal State Bakersfield Roadrunners, Western Carolina Catamounts @ Virginia Cavaliers, Alcorn State Braves @ Florida Gulf Coast Eagles, Navy Midshipmen @ West Florida Argonauts, Radford Highlanders @ Virginia Tech Hokies, East Carolina Pirates @ App State Mountaineers, Frostburg State Bobcats @ Akron Zips, Monmouth Hawks @ Robert Morris Colonials, Mansfield Mountaineers @ Niagara Purple Eagles, Penn State Altoona Nittany Lions @ Cleveland State Vikings …
-- possession data coverage: 0.975
+- no line posted yet (28): SUNY Oneonta Red Dragons @ Marist Red Foxes, Kentucky Christian Knights @ Marshall Thundering Herd, Puget Sound Loggers @ Seattle U Redhawks, Stanton Elks @ UC San Diego Tritons, Whittier Poets @ Cal State Bakersfield Roadrunners, Alcorn State Braves @ Florida Gulf Coast Eagles, Navy Midshipmen @ West Florida Argonauts, Radford Highlanders @ Virginia Tech Hokies, Frostburg State Bobcats @ Akron Zips, Mansfield Mountaineers @ Niagara Purple Eagles, Penn State Altoona Nittany Lions @ Cleveland State Vikings, American University Eagles @ Maryland Eastern Shore Hawks, Alabama A&M Bulldogs @ Georgia Bulldogs, Carolina University Bruins @ Coastal Carolina Chanticleers, Johnson C. Smith Golden Bulls @ Charlotte 49ers …
+- possession data coverage: 0.98
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
