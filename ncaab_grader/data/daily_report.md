@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-12
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-12T16:00:40+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-12T16:15:22+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -31,7 +31,7 @@ WHY: Model line Miami Hurricanes -4 vs market +1.5 (+5.3 pts) from opponent-adju
 LOGGED: 2026-12-11T16:30:28+00:00 · model ncaab_v1
 ```
 
-## Watch list (31) — positive EV but not a qualified bet
+## Watch list (32) — positive EV but not a qualified bet
 
 - St. Bonaventure Bonnies ML -146 (-146) · St. Bonaventure Bonnies at Temple Owls · Sat 2:00 PM ET · EV +5.9% · min -156
 - Miami Hurricanes ML +110 (+110) · Miami Hurricanes at Texas Longhorns · Sat 5:30 PM ET · EV +5.5% · min +105
@@ -48,7 +48,7 @@ LOGGED: 2026-12-11T16:30:28+00:00 · model ncaab_v1
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $526.99 · 273-253-0 · logged this run 0 · open 17
+Bankroll $526.99 · 273-253-0 · logged this run 1 · open 18
 
 ## Data gaps
 
