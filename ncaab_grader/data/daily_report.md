@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-11
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-12T03:45:31+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-12T04:00:28+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -53,6 +53,6 @@ Bankroll $527.09 · 272-252-0 · logged this run 0 · open 14
 ## Data gaps
 
 - no line posted yet (18): Virginia Lynchburg Dragons @ Wofford Terriers, Boston University Terriers @ Maine Black Bears, UMBC Retrievers @ Wagner Seahawks, City College NY Beavers @ Manhattan Jaspers, North Florida Ospreys @ South Dakota Coyotes, Longwood Lancers @ Delaware State Hornets, Stonehill Skyhawks @ UMass Lowell River Hawks, Baptist (Fl) Eagles @ Jacksonville Dolphins, Norfolk State Spartans @ Hampton Pirates, Mississippi U for Women Owls @ Troy Trojans, George Fox Bruins @ Portland State Vikings, Justice Lions @ Idaho State Bengals, SUNY Oneonta Red Dragons @ Marist Red Foxes, Kentucky Christian Knights @ Marshall Thundering Herd, Puget Sound Loggers @ Seattle U Redhawks …
-- possession data coverage: 0.986
+- possession data coverage: 0.988
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
