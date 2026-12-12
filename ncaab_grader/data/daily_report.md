@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-11
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-11T23:45:24+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-12T00:00:31+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -31,7 +31,7 @@ WHY: Model line Miami Hurricanes -4 vs market +1.5 (+5.3 pts) from opponent-adju
 LOGGED: 2026-12-11T16:30:28+00:00 · model ncaab_v1
 ```
 
-## Watch list (19) — positive EV but not a qualified bet
+## Watch list (16) — positive EV but not a qualified bet
 
 - St. Bonaventure Bonnies ML -146 (-146) · St. Bonaventure Bonnies at Temple Owls · Sat 2:00 PM ET · EV +5.9% · min -156
 - Miami Hurricanes ML +110 (+110) · Miami Hurricanes at Texas Longhorns · Sat 5:30 PM ET · EV +5.5% · min +105
@@ -48,11 +48,11 @@ LOGGED: 2026-12-11T16:30:28+00:00 · model ncaab_v1
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $537.09 · 272-250-0 · logged this run 1 · open 11
+Bankroll $537.09 · 272-250-0 · logged this run 0 · open 11
 
 ## Data gaps
 
-- no line posted yet (30): Cumberland Phoenix @ North Alabama Lions, Kentucky Christian Knights @ Liberty Flames, Virginia Lynchburg Dragons @ Wofford Terriers, Boston University Terriers @ Maine Black Bears, UMBC Retrievers @ Wagner Seahawks, Dartmouth Big Green @ New Hampshire Wildcats, Princeton Tigers @ Long Island University Sharks, Campbell Fighting Camels @ Gardner-Webb Runnin' Bulldogs, Miami (OH) RedHawks @ High Point Panthers, City College NY Beavers @ Manhattan Jaspers, North Florida Ospreys @ South Dakota Coyotes, Longwood Lancers @ Delaware State Hornets, Stonehill Skyhawks @ UMass Lowell River Hawks, Texas A&M-Corpus Christi Islanders @ Boise State Broncos, Texas Southern Tigers @ Georgia State Panthers …
+- no line posted yet (30): Virginia Lynchburg Dragons @ Wofford Terriers, Boston University Terriers @ Maine Black Bears, UMBC Retrievers @ Wagner Seahawks, Dartmouth Big Green @ New Hampshire Wildcats, Princeton Tigers @ Long Island University Sharks, Campbell Fighting Camels @ Gardner-Webb Runnin' Bulldogs, Miami (OH) RedHawks @ High Point Panthers, City College NY Beavers @ Manhattan Jaspers, North Florida Ospreys @ South Dakota Coyotes, Longwood Lancers @ Delaware State Hornets, Stonehill Skyhawks @ UMass Lowell River Hawks, Texas A&M-Corpus Christi Islanders @ Boise State Broncos, Texas Southern Tigers @ Georgia State Panthers, Arkansas-Pine Bluff Golden Lions @ Eastern Illinois Panthers, Florida A&M Rattlers @ Tulsa Golden Hurricane …
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
