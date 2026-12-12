@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-12T11:00:49.100440Z",
+ "ran_at": "2026-12-12T11:15:40.616824Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -51,47 +51,43 @@
      "edge": 0.3855
     },
     {
-     "ticker": "KXNCAAWBGAME-26DEC12OKSTOKLA-OKST",
-     "side": "YES",
-     "ask": 0.39,
-     "fair": 0.73,
-     "edge": 0.3232
-    },
-    {
      "ticker": "KXEWSLGAME-26DEC13CRYMCI-CRY",
      "side": "YES",
      "ask": 0.06,
      "fair": 0.305,
      "edge": 0.241
+    },
+    {
+     "ticker": "KXVALORANTGAME-26DEC121800ZETAG2-ZETA",
+     "side": "YES",
+     "ask": 0.35,
+     "fair": 0.385,
+     "edge": 0.0189
     }
    ],
-   "shadow_opened": 0,
+   "shadow_opened": 1,
    "diag": {
     "poly_events": 600,
-    "poly_games": 256,
-    "kalshi_events": 1487,
-    "matched": 171,
-    "priced": 323,
+    "poly_games": 257,
+    "kalshi_events": 1490,
+    "matched": 174,
+    "priced": 331,
     "best_gaps": [
      [
       0.655,
       "KXNCAAWBGAME-26DEC12SUUSJSU-SJSU"
      ],
      [
-      0.34,
-      "KXNCAAWBGAME-26DEC12OKSTOKLA-OKST"
-     ],
-     [
       0.245,
       "KXEWSLGAME-26DEC13CRYMCI-CRY"
      ],
      [
-      0.015,
+      0.035,
       "KXVALORANTGAME-26DEC121800ZETAG2-ZETA"
      ],
      [
       0.015,
-      "KXCS2GAME-26DEC121000APOGEEEXR-EXR"
+      "KXIDNSLGAME-26DEC12PEJBAU-BAU"
      ],
      [
       0.005,
@@ -104,6 +100,10 @@
      [
       0.005,
       "KXUFCFIGHT-26DEC12HILDYE-HIL"
+     ],
+     [
+      0.005,
+      "KXUFCFIGHT-26DEC12GUTHAD-HAD"
      ]
     ]
    }
@@ -115,82 +115,28 @@
   },
   "sharp": {
    "picks_found": 4,
-   "opened": 2,
+   "opened": 3,
    "skipped": {
-    "same_game": 2
+    "already_holding": 1
    },
    "diag": {
     "skipped_settles_late": 0
    }
   },
   "crypto": {
-   "picks_found": 4,
+   "picks_found": 0,
    "opened": 0,
    "skipped": {},
    "benched": true,
-   "shadow": [
-    {
-     "ticker": "KXBTCD-26DEC1207-T47399.99",
-     "side": "NO",
-     "ask": 0.04,
-     "fair": 0.2907,
-     "edge": 0.248
-    },
-    {
-     "ticker": "KXBTCD-26DEC1207-T47899.99",
-     "side": "YES",
-     "ask": 0.04,
-     "fair": 0.2899,
-     "edge": 0.2472
-    },
-    {
-     "ticker": "KXBTCD-26DEC1207-T47499.99",
-     "side": "NO",
-     "ask": 0.12,
-     "fair": 0.3709,
-     "edge": 0.2434
-    },
-    {
-     "ticker": "KXETHD-26DEC1207-T1454.99",
-     "side": "NO",
-     "ask": 0.07,
-     "fair": 0.3176,
-     "edge": 0.2431
-    }
-   ],
+   "shadow": [],
    "shadow_opened": 0,
    "diag": {
-    "markets_priced": 488,
+    "markets_priced": 0,
     "vol": {
-     "BTC-USD": 0.007648583276488878,
-     "ETH-USD": 0.007804415376258605
+     "BTC-USD": 0.007651369835937201,
+     "ETH-USD": 0.007802869675467792
     },
-    "best": [
-     [
-      -0.261,
-      "KXBTCD-26DEC1207-T47399.99"
-     ],
-     [
-      -0.261,
-      "KXBTCD-26DEC1207-T47499.99"
-     ],
-     [
-      -0.258,
-      "KXETHD-26DEC1207-T1454.99"
-     ],
-     [
-      0.25,
-      "KXBTCD-26DEC1207-T47899.99"
-     ],
-     [
-      0.24,
-      "KXETHD-26DEC1207-T1469.99"
-     ],
-     [
-      0.239,
-      "KXBTCD-26DEC1207-T47799.99"
-     ]
-    ]
+    "best": []
    }
   }
  },
@@ -201,7 +147,7 @@
   "0": "20261027"
  },
  "update": {
-  "marked": 23,
+  "marked": 24,
   "settled": 0
  },
  "shadow_update": {
@@ -232,16 +178,16 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 7873,
-   "open": 26,
-   "won": 4388,
+   "picks": 7876,
+   "open": 28,
+   "won": 4389,
    "lost": 3459,
-   "pl": -2850.0299999999183,
-   "risked": 78633.32999999986,
-   "clv_sum": -5235.55,
-   "clv_n": 7754,
-   "roi": -0.03624455431303651,
-   "clv": -0.6752063451122001
+   "pl": -2843.749999999918,
+   "risked": 78643.04999999986,
+   "clv_sum": -5195.05,
+   "clv_n": 7755,
+   "roi": -0.03616022013388244,
+   "clv": -0.6698968407479046
   },
   {
    "strategy": "weather",
@@ -299,8 +245,8 @@
   },
   {
    "strategy": "polymarket",
-   "picks": 389,
-   "open": 8,
+   "picks": 390,
+   "open": 9,
    "won": 145,
    "lost": 236,
    "pl": -428.24,
