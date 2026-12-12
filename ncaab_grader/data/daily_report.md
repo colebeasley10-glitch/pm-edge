@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-12
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-12T11:45:25+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-12T12:00:38+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -52,7 +52,7 @@ Bankroll $526.99 · 273-253-0 · logged this run 0 · open 15
 
 ## Data gaps
 
-- no line posted yet (13): Virginia Lynchburg Dragons @ Wofford Terriers, City College NY Beavers @ Manhattan Jaspers, Baptist (Fl) Eagles @ Jacksonville Dolphins, Mississippi U for Women Owls @ Troy Trojans, George Fox Bruins @ Portland State Vikings, Justice Lions @ Idaho State Bengals, SUNY Oneonta Red Dragons @ Marist Red Foxes, Kentucky Christian Knights @ Marshall Thundering Herd, Puget Sound Loggers @ Seattle U Redhawks, Stanton Elks @ UC San Diego Tritons, Whittier Poets @ Cal State Bakersfield Roadrunners, Western Carolina Catamounts @ Virginia Cavaliers, Alcorn State Braves @ Florida Gulf Coast Eagles
+- no line posted yet (16): Virginia Lynchburg Dragons @ Wofford Terriers, City College NY Beavers @ Manhattan Jaspers, Baptist (Fl) Eagles @ Jacksonville Dolphins, Mississippi U for Women Owls @ Troy Trojans, George Fox Bruins @ Portland State Vikings, Justice Lions @ Idaho State Bengals, SUNY Oneonta Red Dragons @ Marist Red Foxes, Kentucky Christian Knights @ Marshall Thundering Herd, Puget Sound Loggers @ Seattle U Redhawks, Stanton Elks @ UC San Diego Tritons, Whittier Poets @ Cal State Bakersfield Roadrunners, Western Carolina Catamounts @ Virginia Cavaliers, Alcorn State Braves @ Florida Gulf Coast Eagles, Navy Midshipmen @ West Florida Argonauts, Radford Highlanders @ Virginia Tech Hokies …
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
