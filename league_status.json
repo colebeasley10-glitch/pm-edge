@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-12T13:30:43.900428Z",
+ "ran_at": "2026-12-12T13:45:35.220228Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -17,7 +17,7 @@
    }
   },
   "polymarket": {
-   "picks_found": 7,
+   "picks_found": 6,
    "opened": 0,
    "skipped": {},
    "benched": true,
@@ -51,13 +51,6 @@
      "edge": 0.4065
     },
     {
-     "ticker": "KXNCAAMBGAME-26DEC12OKSTOKLA-OKST",
-     "side": "NO",
-     "ask": 0.28,
-     "fair": 0.595,
-     "edge": 0.3007
-    },
-    {
      "ticker": "KXEWSLGAME-26DEC13CRYMCI-CRY",
      "side": "YES",
      "ask": 0.06,
@@ -75,10 +68,10 @@
    "shadow_opened": 0,
    "diag": {
     "poly_events": 600,
-    "poly_games": 235,
-    "kalshi_events": 1487,
-    "matched": 155,
-    "priced": 295,
+    "poly_games": 226,
+    "kalshi_events": 1484,
+    "matched": 144,
+    "priced": 275,
     "best_gaps": [
      [
       0.655,
@@ -101,16 +94,16 @@
       "KXSCOTTISHPREMGAME-26DEC12KILDUN-KIL"
      ],
      [
-      0.015,
-      "KXNCAAWBGAME-26DEC12OKSTOKLA-OKST"
-     ],
-     [
       0.005,
       "KXVALORANTGAME-26DEC121800ZETAG2-ZETA"
      ],
      [
       0.005,
       "KXUFCFIGHT-26DEC12PAVPER-PAV"
+     ],
+     [
+      0.005,
+      "KXUFCFIGHT-26DEC12PADHOO-HOO"
      ]
     ]
    }
@@ -122,12 +115,13 @@
   },
   "sharp": {
    "picks_found": 4,
-   "opened": 3,
+   "opened": 0,
    "skipped": {
-    "same_game": 1
+    "already_holding": 1,
+    "same_game": 3
    },
    "diag": {
-    "skipped_settles_late": 2
+    "skipped_settles_late": 0
    }
   },
   "crypto": {
@@ -137,64 +131,64 @@
    "benched": true,
    "shadow": [
     {
-     "ticker": "KXETHD-26DEC1217-T1449.99",
-     "side": "NO",
-     "ask": 0.13,
-     "fair": 0.3092,
-     "edge": 0.1712
+     "ticker": "KXBTCD-26DEC1217-T48499.99",
+     "side": "YES",
+     "ask": 0.11,
+     "fair": 0.2947,
+     "edge": 0.1778
     },
     {
-     "ticker": "KXBTCD-26DEC1217-T47249.99",
+     "ticker": "KXBTCD-26DEC1217-T46999.99",
      "side": "NO",
-     "ask": 0.12,
-     "fair": 0.2983,
-     "edge": 0.1708
+     "ask": 0.07,
+     "fair": 0.2506,
+     "edge": 0.1761
     },
     {
      "ticker": "KXETHD-26DEC1217-T1489.99",
      "side": "YES",
-     "ask": 0.13,
-     "fair": 0.3055,
-     "edge": 0.1675
+     "ask": 0.1,
+     "fair": 0.2796,
+     "edge": 0.1732
     },
     {
-     "ticker": "KXBTCD-26DEC1217-T48499.99",
-     "side": "YES",
-     "ask": 0.15,
-     "fair": 0.3217,
-     "edge": 0.1628
+     "ticker": "KXBTCD-26DEC1217-T47249.99",
+     "side": "NO",
+     "ask": 0.14,
+     "fair": 0.32,
+     "edge": 0.1715
     }
    ],
    "shadow_opened": 0,
    "diag": {
     "markets_priced": 120,
     "vol": {
-     "BTC-USD": 0.007226220751042402,
-     "ETH-USD": 0.0074221564703629275
+     "BTC-USD": 0.0072227325541337015,
+     "ETH-USD": 0.007413171644010973
     },
     "best": [
      [
-      -0.189,
-      "KXETHD-26DEC1217-T1449.99"
-     ],
-     [
-      -0.188,
-      "KXBTCD-26DEC1217-T47249.99"
-     ],
-     [
-      0.175,
-      "KXETHD-26DEC1217-T1489.99"
-     ],
-     [
-      -0.172,
+      -0.191,
       "KXBTCD-26DEC1217-T46999.99"
      ],
      [
-      0.172,
+      -0.19,
+      "KXBTCD-26DEC1217-T47249.99"
+     ],
+     [
+      0.185,
       "KXBTCD-26DEC1217-T48499.99"
      ],
      [
-      0.165,
+      -0.18,
+      "KXETHD-26DEC1217-T1449.99"
+     ],
+     [
+      0.18,
+      "KXETHD-26DEC1217-T1489.99"
+     ],
+     [
+      0.16,
       "KXBTCD-26DEC1217-T48749.99"
      ]
     ]
@@ -240,15 +234,15 @@
   {
    "strategy": "sharp",
    "picks": 7894,
-   "open": 34,
-   "won": 4395,
-   "lost": 3465,
-   "pl": -2847.3199999999188,
-   "risked": 78762.61999999984,
-   "clv_sum": -5343.55,
-   "clv_n": 7767,
-   "roi": -0.03615065115914027,
-   "clv": -0.6879812025234968
+   "open": 31,
+   "won": 4397,
+   "lost": 3466,
+   "pl": -2838.659999999919,
+   "risked": 78792.95999999983,
+   "clv_sum": -5363.34,
+   "clv_n": 7770,
+   "roi": -0.0360268227009104,
+   "clv": -0.6902625482625483
   },
   {
    "strategy": "weather",
