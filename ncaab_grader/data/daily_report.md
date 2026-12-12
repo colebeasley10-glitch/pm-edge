@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-11
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-12T00:15:23+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-12T00:30:27+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -39,12 +39,12 @@ LOGGED: 2026-12-11T16:30:28+00:00 · model ncaab_v1
 - Missouri State Bears ML +311 (+311) · Missouri State Bears at Tarleton State Texans · Sat 1:00 PM ET · EV +3.8% · min +308
 - Saint Louis Billikens ML -132 (-132) · DePaul Blue Demons at Saint Louis Billikens · Sat 6:30 PM ET · EV +3.5% · min -134
 - Colgate Raiders ML -132 (-132) · Colgate Raiders at Iona Gaels · Sat 7:00 PM ET · EV +3.4% · min -133
-- OVER 137.5 (-104) · North Carolina Central Eagles at Drake Bulldogs · Fri 7:30 PM ET · EV +2.1% · min -102
 - UConn Huskies ML -120 (-120) · Kansas Jayhawks at UConn Huskies · Sat 8:00 PM ET · EV +2.1% · min -118
 - OVER 144.5 (-105) · Central Michigan Chippewas at Eastern Michigan Eagles · Sat 2:00 PM ET · EV +1.7% · min -102
 - OVER 144.5 (-105) · St. Bonaventure Bonnies at Temple Owls · Sat 2:00 PM ET · EV +1.7% · min -102
 - OVER 151.5 (-105) · Northwestern Wildcats at Michigan Wolverines · Sat 4:30 PM ET · EV +1.7% · min -102
 - OVER 153.5 (-105) · Sam Houston Bearkats at Nevada Wolf Pack · Sat 10:00 PM ET · EV +1.7% · min -102
+- OVER 129.5 (-105) · Old Dominion Monarchs at George Mason Patriots · Sat 12:30 PM ET · EV +1.7% · min -102
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
