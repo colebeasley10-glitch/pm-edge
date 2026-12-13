@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-12
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-13T04:00:29+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-13T04:15:24+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,26 +11,28 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (10) — positive EV but not a qualified bet
+## Watch list (18) — positive EV but not a qualified bet
 
 - Texas State Bobcats ML -146 (-146) · Texas State Bobcats at North Texas Mean Green · Sun 4:30 PM ET · EV +4.0% · min -149
 - LSU Tigers ML +498 (+498) · LSU Tigers at Houston Cougars · Sun 3:30 PM ET · EV +2.5% · min +501
+- OVER 143.5 (-104) · Alabama State Hornets at Auburn Tigers · Sun 4:00 PM ET · EV +2.1% · min -102
 - OVER 133.5 (-104) · Texas State Bobcats at North Texas Mean Green · Sun 4:30 PM ET · EV +2.1% · min -102
+- OVER 136.5 (-104) · Coppin State Eagles at West Virginia Mountaineers · Sun 3:00 PM ET · EV +2.1% · min -102
 - OVER 145.5 (-104) · USC Trojans at Texas Tech Red Raiders · Sun 2:00 PM ET · EV +2.0% · min -102
+- OVER 134.5 (-105) · Navy Midshipmen at West Florida Argonauts · Sun 1:00 PM ET · EV +1.8% · min -102
 - OVER 136.5 (-105) · SE Louisiana Lions at Hawai'i Rainbow Warriors · Sat 11:59 PM ET · EV +1.7% · min -102
+- OVER 130.5 (-105) · American University Eagles at Maryland Eastern Shore Hawks · Sun 2:00 PM ET · EV +1.7% · min -102
+- OVER 132.5 (-105) · Central Connecticut Blue Devils at Loyola Maryland Greyhounds · Sun 5:00 PM ET · EV +1.6% · min -102
+- OVER 141.5 (-105) · Le Moyne Dolphins at Fairfield Stags · Sun 5:00 PM ET · EV +1.6% · min -102
 - Santa Clara Broncos +4.5 (-114) · Santa Clara Broncos at Murray State Racers · Sat 11:59 PM ET · EV +1.6% · min -113
-- Texas State Bobcats -1.5 (-115) · Texas State Bobcats at North Texas Mean Green · Sun 4:30 PM ET · EV +1.6% · min -114
-- East Carolina Pirates ML +229 (+229) · East Carolina Pirates at App State Mountaineers · Sun 1:00 PM ET · EV +1.6% · min +234
-- Washington Huskies ML +303 (+303) · UCLA Bruins at Washington Huskies · Sun 8:00 PM ET · EV +0.9% · min +311
-- Arkansas Razorbacks ML -4900 (-4900) · UT Arlington Mavericks at Arkansas Razorbacks · Sun 5:00 PM ET · EV +0.2% · min -2054
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $501.41 · 279-264-0 · logged this run 0 · open 6
+Bankroll $501.41 · 279-264-0 · logged this run 3 · open 9
 
 ## Data gaps
 
-- no line posted yet (22): Alcorn State Braves @ Florida Gulf Coast Eagles, Navy Midshipmen @ West Florida Argonauts, Radford Highlanders @ Virginia Tech Hokies, Frostburg State Bobcats @ Akron Zips, Mansfield Mountaineers @ Niagara Purple Eagles, Penn State Altoona Nittany Lions @ Cleveland State Vikings, American University Eagles @ Maryland Eastern Shore Hawks, Alabama A&M Bulldogs @ Georgia Bulldogs, Carolina University Bruins @ Coastal Carolina Chanticleers, Johnson C. Smith Golden Bulls @ Charlotte 49ers, LSU New Orleans Privateers @ Grambling Tigers, Coppin State Eagles @ West Virginia Mountaineers, Kent State Tuscarawas Golden Eagles @ Ohio Bobcats, Cleary University Cougars @ Detroit Mercy Titans, Missouri Baptist Spartans @ SIU Edwardsville Cougars …
-- possession data coverage: 0.987
+- no line posted yet (8): Frostburg State Bobcats @ Akron Zips, Mansfield Mountaineers @ Niagara Purple Eagles, Penn State Altoona Nittany Lions @ Cleveland State Vikings, Carolina University Bruins @ Coastal Carolina Chanticleers, Johnson C. Smith Golden Bulls @ Charlotte 49ers, Kent State Tuscarawas Golden Eagles @ Ohio Bobcats, Cleary University Cougars @ Detroit Mercy Titans, Missouri Baptist Spartans @ SIU Edwardsville Cougars
+- possession data coverage: 0.986
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
