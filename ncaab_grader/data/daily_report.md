@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-13
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-13T16:45:24+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-13T17:00:33+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,7 +11,7 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (18) — positive EV but not a qualified bet
+## Watch list (16) — positive EV but not a qualified bet
 
 - Maryland Eastern Shore Hawks ML +700 (+700) · American University Eagles at Maryland Eastern Shore Hawks · Sun 2:00 PM ET · EV +5.9% · min +678
 - Texas State Bobcats ML -146 (-146) · Texas State Bobcats at North Texas Mean Green · Sun 4:30 PM ET · EV +4.0% · min -149
