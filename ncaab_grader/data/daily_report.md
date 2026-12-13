@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-13
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-13T20:45:22+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-13T21:00:29+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,10 +11,9 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (8) — positive EV but not a qualified bet
+## Watch list (7) — positive EV but not a qualified bet
 
 - Texas State Bobcats ML -146 (-146) · Texas State Bobcats at North Texas Mean Green · Sun 4:30 PM ET · EV +4.0% · min -149
-- OVER 143.5 (-104) · Alabama State Hornets at Auburn Tigers · Sun 4:00 PM ET · EV +2.1% · min -102
 - OVER 133.5 (-104) · Texas State Bobcats at North Texas Mean Green · Sun 4:30 PM ET · EV +2.1% · min -102
 - OVER 132.5 (-105) · Central Connecticut Blue Devils at Loyola Maryland Greyhounds · Sun 5:00 PM ET · EV +1.6% · min -102
 - OVER 141.5 (-105) · Le Moyne Dolphins at Fairfield Stags · Sun 5:00 PM ET · EV +1.6% · min -102
@@ -28,7 +27,7 @@ Bankroll $491.41 · 279-266-0 · logged this run 0 · open 12
 
 ## Data gaps
 
-- no line posted yet (16): Kent State Tuscarawas Golden Eagles @ Ohio Bobcats, Cleary University Cougars @ Detroit Mercy Titans, Missouri Baptist Spartans @ SIU Edwardsville Cougars, Queens University Royals @ Sacred Heart Pioneers, Justice Lions @ Northern Arizona Lumberjacks, Mount Aloysius Mounties @ Mercyhurst Lakers, Towson Tigers @ Howard Bison, Stetson Hatters @ Cincinnati Bearcats, Charleston Cougars @ Belmont Bruins, Cameron Aggies @ Wichita State Shockers, Tuskegee Golden Tigers @ Southern Miss Golden Eagles, Buena Vista Beavers @ South Dakota State Jackrabbits, Winthrop Eagles @ Wyoming Cowboys, Denver Pioneers @ Utah Tech Trailblazers, Santa Clara Broncos @ McNeese Cowboys …
-- possession data coverage: 0.987
+- no line posted yet (15): Queens University Royals @ Sacred Heart Pioneers, Justice Lions @ Northern Arizona Lumberjacks, Mount Aloysius Mounties @ Mercyhurst Lakers, Towson Tigers @ Howard Bison, Stetson Hatters @ Cincinnati Bearcats, Charleston Cougars @ Belmont Bruins, Cameron Aggies @ Wichita State Shockers, Tuskegee Golden Tigers @ Southern Miss Golden Eagles, Buena Vista Beavers @ South Dakota State Jackrabbits, Winthrop Eagles @ Wyoming Cowboys, Denver Pioneers @ Utah Tech Trailblazers, Santa Clara Broncos @ McNeese Cowboys, California Baptist Lancers @ UC Davis Aggies, Arizona State Sun Devils @ Oregon State Beavers, Northern Colorado Bears @ Stanford Cardinal
+- possession data coverage: 0.988
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
