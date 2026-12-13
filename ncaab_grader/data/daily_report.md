@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-12
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-13T01:15:29+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-13T01:30:38+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -29,6 +29,6 @@ Bankroll $496.86 · 278-264-0 · logged this run 0 · open 6
 ## Data gaps
 
 - no line posted yet (24): Stanton Elks @ UC San Diego Tritons, Whittier Poets @ Cal State Bakersfield Roadrunners, Alcorn State Braves @ Florida Gulf Coast Eagles, Navy Midshipmen @ West Florida Argonauts, Radford Highlanders @ Virginia Tech Hokies, Frostburg State Bobcats @ Akron Zips, Mansfield Mountaineers @ Niagara Purple Eagles, Penn State Altoona Nittany Lions @ Cleveland State Vikings, American University Eagles @ Maryland Eastern Shore Hawks, Alabama A&M Bulldogs @ Georgia Bulldogs, Carolina University Bruins @ Coastal Carolina Chanticleers, Johnson C. Smith Golden Bulls @ Charlotte 49ers, LSU New Orleans Privateers @ Grambling Tigers, Coppin State Eagles @ West Virginia Mountaineers, Kent State Tuscarawas Golden Eagles @ Ohio Bobcats …
-- possession data coverage: 0.982
+- possession data coverage: 0.985
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
