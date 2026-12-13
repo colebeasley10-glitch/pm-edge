@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-13
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-13T13:45:21+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-13T14:00:39+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,8 +11,9 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (17) — positive EV but not a qualified bet
+## Watch list (18) — positive EV but not a qualified bet
 
+- Maryland Eastern Shore Hawks ML +700 (+700) · American University Eagles at Maryland Eastern Shore Hawks · Sun 2:00 PM ET · EV +5.9% · min +678
 - Texas State Bobcats ML -146 (-146) · Texas State Bobcats at North Texas Mean Green · Sun 4:30 PM ET · EV +4.0% · min -149
 - LSU Tigers ML +498 (+498) · LSU Tigers at Houston Cougars · Sun 3:30 PM ET · EV +2.5% · min +501
 - OVER 143.5 (-104) · Alabama State Hornets at Auburn Tigers · Sun 4:00 PM ET · EV +2.1% · min -102
@@ -24,7 +25,6 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 - OVER 132.5 (-105) · Central Connecticut Blue Devils at Loyola Maryland Greyhounds · Sun 5:00 PM ET · EV +1.6% · min -102
 - OVER 141.5 (-105) · Le Moyne Dolphins at Fairfield Stags · Sun 5:00 PM ET · EV +1.6% · min -102
 - Texas State Bobcats -1.5 (-115) · Texas State Bobcats at North Texas Mean Green · Sun 4:30 PM ET · EV +1.6% · min -114
-- East Carolina Pirates ML +229 (+229) · East Carolina Pirates at App State Mountaineers · Sun 1:00 PM ET · EV +1.6% · min +234
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
