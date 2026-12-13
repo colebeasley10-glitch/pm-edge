@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-13
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-13T22:00:30+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-13T22:15:22+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -17,11 +17,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $481.41 · 279-268-0 · logged this run 0 · open 10
+Bankroll $476.41 · 279-269-0 · logged this run 1 · open 10
 
 ## Data gaps
 
-- no line posted yet (15): Queens University Royals @ Sacred Heart Pioneers, Justice Lions @ Northern Arizona Lumberjacks, Mount Aloysius Mounties @ Mercyhurst Lakers, Towson Tigers @ Howard Bison, Stetson Hatters @ Cincinnati Bearcats, Charleston Cougars @ Belmont Bruins, Cameron Aggies @ Wichita State Shockers, Tuskegee Golden Tigers @ Southern Miss Golden Eagles, Buena Vista Beavers @ South Dakota State Jackrabbits, Winthrop Eagles @ Wyoming Cowboys, Denver Pioneers @ Utah Tech Trailblazers, Santa Clara Broncos @ McNeese Cowboys, California Baptist Lancers @ UC Davis Aggies, Arizona State Sun Devils @ Oregon State Beavers, Northern Colorado Bears @ Stanford Cardinal
-- possession data coverage: 0.987
+- no line posted yet (10): Justice Lions @ Northern Arizona Lumberjacks, Mount Aloysius Mounties @ Mercyhurst Lakers, Towson Tigers @ Howard Bison, Charleston Cougars @ Belmont Bruins, Cameron Aggies @ Wichita State Shockers, Tuskegee Golden Tigers @ Southern Miss Golden Eagles, Buena Vista Beavers @ South Dakota State Jackrabbits, Denver Pioneers @ Utah Tech Trailblazers, Santa Clara Broncos @ McNeese Cowboys, California Baptist Lancers @ UC Davis Aggies
+- possession data coverage: 0.986
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
