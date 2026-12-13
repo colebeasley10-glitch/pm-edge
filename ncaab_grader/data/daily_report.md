@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-13
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-13T21:15:24+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-13T21:30:24+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,23 +11,20 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (7) — positive EV but not a qualified bet
+## Watch list (4) — positive EV but not a qualified bet
 
-- Texas State Bobcats ML -146 (-146) · Texas State Bobcats at North Texas Mean Green · Sun 4:30 PM ET · EV +4.0% · min -149
-- OVER 133.5 (-104) · Texas State Bobcats at North Texas Mean Green · Sun 4:30 PM ET · EV +2.1% · min -102
 - OVER 132.5 (-105) · Central Connecticut Blue Devils at Loyola Maryland Greyhounds · Sun 5:00 PM ET · EV +1.6% · min -102
 - OVER 141.5 (-105) · Le Moyne Dolphins at Fairfield Stags · Sun 5:00 PM ET · EV +1.6% · min -102
-- Texas State Bobcats -1.5 (-115) · Texas State Bobcats at North Texas Mean Green · Sun 4:30 PM ET · EV +1.6% · min -114
 - Washington Huskies ML +303 (+303) · UCLA Bruins at Washington Huskies · Sun 8:00 PM ET · EV +0.9% · min +311
 - Arkansas Razorbacks ML -4900 (-4900) · UT Arlington Mavericks at Arkansas Razorbacks · Sun 5:00 PM ET · EV +0.2% · min -2054
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $491.41 · 279-266-0 · logged this run 0 · open 12
+Bankroll $481.41 · 279-268-0 · logged this run 0 · open 10
 
 ## Data gaps
 
 - no line posted yet (15): Queens University Royals @ Sacred Heart Pioneers, Justice Lions @ Northern Arizona Lumberjacks, Mount Aloysius Mounties @ Mercyhurst Lakers, Towson Tigers @ Howard Bison, Stetson Hatters @ Cincinnati Bearcats, Charleston Cougars @ Belmont Bruins, Cameron Aggies @ Wichita State Shockers, Tuskegee Golden Tigers @ Southern Miss Golden Eagles, Buena Vista Beavers @ South Dakota State Jackrabbits, Winthrop Eagles @ Wyoming Cowboys, Denver Pioneers @ Utah Tech Trailblazers, Santa Clara Broncos @ McNeese Cowboys, California Baptist Lancers @ UC Davis Aggies, Arizona State Sun Devils @ Oregon State Beavers, Northern Colorado Bears @ Stanford Cardinal
-- possession data coverage: 0.988
+- possession data coverage: 0.986
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
