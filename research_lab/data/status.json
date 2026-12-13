@@ -8,11 +8,11 @@
  "last_report_preview": {
   "lines": [
    "PM EDGE STRATEGY RESEARCH LAB \u2014 2026-12-12 (PAPER)",
-   "Existing Sharp (paper): 4478-3539, \u2212$2812.04, ROI -3.5%",
+   "Existing Sharp (paper): 4481-3542, \u2212$2827.94, ROI -3.5%",
    "Today's Plays: 164-100, \u2212$31.69, ROI -1.2%",
    "Today's Plays (-200 to +150): 135-113, +$30.69, ROI +1.2%",
    "Structural: 0 quote-level opportunities, 0 fully executable today",
-   "New paper trades today: 10 \u00b7 fees $0.00 \u00b7 open exposure $460.00",
+   "New paper trades today: 10 \u00b7 fees $0.00 \u00b7 open exposure $490.00",
    "Top rejections: already_holding_event 210, daily_exposure_cap 88, already_holding_market 88",
    "Data: 0 failed fetches today; sportsbook snapshot stale",
    "Records reconciled: yes"
@@ -20,7 +20,7 @@
   "title": "\ud83e\uddea Research Lab (PAPER) 12/12"
  },
  "last_run": {
-  "at": "2026-12-13T09:47:27.801589Z",
+  "at": "2026-12-13T10:03:17.092546Z",
   "best_price": {
    "compared": 0,
    "new_picks": 0,
@@ -35,14 +35,14 @@
   },
   "book_errors": 0,
   "coles_plays": {
-   "app_props": 12204,
+   "app_props": 12201,
    "apps": {
     "PrizePicks": {
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.prizepicks.com/projections?per_page=2000&single_stat=true&game_mode=pickem",
      "props": null,
      "skipped": {
-      "event_type": 1471,
-      "not_standard": 27712
+      "event_type": 1431,
+      "not_standard": 27807
      },
      "tried": [
       "partner-api.prizepicks.com/projections: 200 but 0 usable",
@@ -52,13 +52,13 @@
     },
     "Sleeper": {
      "error": null,
-     "props": 3163,
+     "props": 3168,
      "tried": null,
      "url": null
     },
     "Underdog": {
      "error": null,
-     "props": 9041,
+     "props": 9033,
      "tried": [
       "api.underdogfantasy.com/beta/v7/over_under_lines: 404",
       "api.underdogfantasy.com/beta/v6/over_under_lines: 426"
@@ -94,6 +94,7 @@
   },
   "data_failures": [],
   "ev": {
+   "book_offers": 60,
    "books": {
     "credits_today": 6,
     "daily_credits": 6,
@@ -104,11 +105,13 @@
     "taken_at": "2026-12-13T09:04:34.124057Z"
    },
    "errors": [],
-   "games": 0,
-   "picks": 0
+   "games": 16,
+   "kalshi_offers": 10,
+   "picks": 86,
+   "polymarket_offers": 26
   },
   "maker_candidates": {
-   "candidates": 0,
+   "candidates": 64,
    "sharp_agrees": 0
   },
   "my_bets": {
@@ -123,43 +126,55 @@
    "settled": 0
   },
   "odds_fam_board": {
-   "arbs_possible": 0,
+   "arbs_possible": 82,
    "bets_graded": 0,
    "clv_scored": 0,
    "props": 1624,
-   "rows": 1624
+   "rows": 1710
   },
   "paper_only": true,
   "pinnacle": {
    "budget": 90,
    "errors": [],
    "fetched": [
-    "baseball"
+    "basketball"
    ],
-   "kalshi_markets": 0,
-   "matched": 0,
-   "pinnacle_games": 0,
-   "requests_today": 19,
-   "samples": [],
+   "kalshi_markets": 440,
+   "matched": 37,
+   "pinnacle_games": 19,
+   "requests_today": 20,
+   "samples": [
+    "no_pinnacle_match: New Orleans vs Sacramento: New Orleans wins",
+    "no_pinnacle_match: New Orleans vs Sacramento: Sacramento wins",
+    "no_pinnacle_match: Brooklyn vs Detroit: Brooklyn wins",
+    "no_pinnacle_match: Brooklyn vs Detroit: Detroit wins",
+    "no_pinnacle_match: Philadelphia vs Orlando: Philadelphia wins",
+    "no_pinnacle_match: Philadelphia vs Orlando: Orlando wins",
+    "no_pinnacle_match: Toronto vs Charlotte: Toronto wins",
+    "no_pinnacle_match: Toronto vs Charlotte: Charlotte wins"
+   ],
    "skipped": [
-    "football: next in 30 min",
-    "basketball: next in 0 min",
-    "hockey: next in 77 min",
-    "soccer: next in 105 min",
-    "tennis: next in 90 min"
+    "football: next in 14 min",
+    "hockey: next in 61 min",
+    "baseball: next in 104 min",
+    "soccer: next in 89 min",
+    "tennis: next in 74 min"
    ],
-   "unmatched": {}
+   "unmatched": {
+    "no_pinnacle_match": 265,
+    "pinnacle_line_not_offered": 138
+   }
   },
   "prop_board": {
    "new_plays": 0,
-   "props": 0,
+   "props": 113,
    "pushed": 0,
    "settled": 0
   },
   "reconciled": true,
   "sharp_bets": 0,
   "sharp_plays": {
-   "games": 0,
+   "games": 19,
    "new_plays": 0,
    "pushed": 0,
    "settled": 0
@@ -167,7 +182,7 @@
   "sleeper": {
    "edges": 0,
    "errors": [],
-   "lines": 2734,
+   "lines": 2736,
    "matched_props": 599,
    "unmatched_stats": [
     "anytime_touchdowns",
@@ -223,14 +238,14 @@
   },
   "strategies": {
    "EV_FINDER_v2": {
-    "filled": 0,
-    "no_fill": 0,
+    "filled": 2,
+    "no_fill": 2,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 4,
     "reconcile_problems": [],
     "rejected": 0,
-    "scanned": 0,
+    "scanned": 86,
     "settle": {
      "marked": 26,
      "pending": 27,
@@ -238,14 +253,14 @@
     }
    },
    "EV_FINDER_v3": {
-    "filled": 0,
-    "no_fill": 0,
+    "filled": 1,
+    "no_fill": 1,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 2,
     "reconcile_problems": [],
     "rejected": 0,
-    "scanned": 0,
+    "scanned": 86,
     "settle": {
      "marked": 19,
      "pending": 19,
@@ -254,6 +269,6 @@
    }
   }
  },
- "last_success": "2026-12-13T09:47:27.801589Z",
+ "last_success": "2026-12-13T10:03:17.092546Z",
  "report_sent": "20261031"
 }
