@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-13
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-13T20:15:24+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-13T20:30:26+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,10 +11,9 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (9) — positive EV but not a qualified bet
+## Watch list (8) — positive EV but not a qualified bet
 
 - Texas State Bobcats ML -146 (-146) · Texas State Bobcats at North Texas Mean Green · Sun 4:30 PM ET · EV +4.0% · min -149
-- LSU Tigers ML +498 (+498) · LSU Tigers at Houston Cougars · Sun 3:30 PM ET · EV +2.5% · min +501
 - OVER 143.5 (-104) · Alabama State Hornets at Auburn Tigers · Sun 4:00 PM ET · EV +2.1% · min -102
 - OVER 133.5 (-104) · Texas State Bobcats at North Texas Mean Green · Sun 4:30 PM ET · EV +2.1% · min -102
 - OVER 132.5 (-105) · Central Connecticut Blue Devils at Loyola Maryland Greyhounds · Sun 5:00 PM ET · EV +1.6% · min -102
