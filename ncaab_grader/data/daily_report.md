@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-13
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-13T19:15:21+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-13T19:30:31+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -30,7 +30,7 @@ Bankroll $496.41 · 279-265-0 · logged this run 0 · open 13
 
 ## Data gaps
 
-- no line posted yet (15): Carolina University Bruins @ Coastal Carolina Chanticleers, Johnson C. Smith Golden Bulls @ Charlotte 49ers, Kent State Tuscarawas Golden Eagles @ Ohio Bobcats, Cleary University Cougars @ Detroit Mercy Titans, Missouri Baptist Spartans @ SIU Edwardsville Cougars, Queens University Royals @ Sacred Heart Pioneers, Justice Lions @ Northern Arizona Lumberjacks, Mount Aloysius Mounties @ Mercyhurst Lakers, Towson Tigers @ Howard Bison, Northwestern State Demons @ UT Martin Skyhawks, Stetson Hatters @ Cincinnati Bearcats, Charleston Cougars @ Belmont Bruins, Cameron Aggies @ Wichita State Shockers, Tuskegee Golden Tigers @ Southern Miss Golden Eagles, Buena Vista Beavers @ South Dakota State Jackrabbits
+- no line posted yet (16): Carolina University Bruins @ Coastal Carolina Chanticleers, Johnson C. Smith Golden Bulls @ Charlotte 49ers, Kent State Tuscarawas Golden Eagles @ Ohio Bobcats, Cleary University Cougars @ Detroit Mercy Titans, Missouri Baptist Spartans @ SIU Edwardsville Cougars, Queens University Royals @ Sacred Heart Pioneers, Justice Lions @ Northern Arizona Lumberjacks, Mount Aloysius Mounties @ Mercyhurst Lakers, Towson Tigers @ Howard Bison, Northwestern State Demons @ UT Martin Skyhawks, Stetson Hatters @ Cincinnati Bearcats, Charleston Cougars @ Belmont Bruins, Cameron Aggies @ Wichita State Shockers, Tuskegee Golden Tigers @ Southern Miss Golden Eagles, Buena Vista Beavers @ South Dakota State Jackrabbits …
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
