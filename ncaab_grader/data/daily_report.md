@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-13
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-13T20:30:26+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-13T20:45:22+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -29,6 +29,6 @@ Bankroll $491.41 · 279-266-0 · logged this run 0 · open 12
 ## Data gaps
 
 - no line posted yet (16): Kent State Tuscarawas Golden Eagles @ Ohio Bobcats, Cleary University Cougars @ Detroit Mercy Titans, Missouri Baptist Spartans @ SIU Edwardsville Cougars, Queens University Royals @ Sacred Heart Pioneers, Justice Lions @ Northern Arizona Lumberjacks, Mount Aloysius Mounties @ Mercyhurst Lakers, Towson Tigers @ Howard Bison, Stetson Hatters @ Cincinnati Bearcats, Charleston Cougars @ Belmont Bruins, Cameron Aggies @ Wichita State Shockers, Tuskegee Golden Tigers @ Southern Miss Golden Eagles, Buena Vista Beavers @ South Dakota State Jackrabbits, Winthrop Eagles @ Wyoming Cowboys, Denver Pioneers @ Utah Tech Trailblazers, Santa Clara Broncos @ McNeese Cowboys …
-- possession data coverage: 0.988
+- possession data coverage: 0.987
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
