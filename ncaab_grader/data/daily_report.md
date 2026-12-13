@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-12
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-13T02:15:22+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-13T02:30:27+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -31,7 +31,7 @@ Bankroll $496.86 · 278-264-0 · logged this run 0 · open 6
 
 ## Data gaps
 
-- no line posted yet (23): Whittier Poets @ Cal State Bakersfield Roadrunners, Alcorn State Braves @ Florida Gulf Coast Eagles, Navy Midshipmen @ West Florida Argonauts, Radford Highlanders @ Virginia Tech Hokies, Frostburg State Bobcats @ Akron Zips, Mansfield Mountaineers @ Niagara Purple Eagles, Penn State Altoona Nittany Lions @ Cleveland State Vikings, American University Eagles @ Maryland Eastern Shore Hawks, Alabama A&M Bulldogs @ Georgia Bulldogs, Carolina University Bruins @ Coastal Carolina Chanticleers, Johnson C. Smith Golden Bulls @ Charlotte 49ers, LSU New Orleans Privateers @ Grambling Tigers, Coppin State Eagles @ West Virginia Mountaineers, Kent State Tuscarawas Golden Eagles @ Ohio Bobcats, Cleary University Cougars @ Detroit Mercy Titans …
-- possession data coverage: 0.985
+- no line posted yet (22): Alcorn State Braves @ Florida Gulf Coast Eagles, Navy Midshipmen @ West Florida Argonauts, Radford Highlanders @ Virginia Tech Hokies, Frostburg State Bobcats @ Akron Zips, Mansfield Mountaineers @ Niagara Purple Eagles, Penn State Altoona Nittany Lions @ Cleveland State Vikings, American University Eagles @ Maryland Eastern Shore Hawks, Alabama A&M Bulldogs @ Georgia Bulldogs, Carolina University Bruins @ Coastal Carolina Chanticleers, Johnson C. Smith Golden Bulls @ Charlotte 49ers, LSU New Orleans Privateers @ Grambling Tigers, Coppin State Eagles @ West Virginia Mountaineers, Kent State Tuscarawas Golden Eagles @ Ohio Bobcats, Cleary University Cougars @ Detroit Mercy Titans, Missouri Baptist Spartans @ SIU Edwardsville Cougars …
+- possession data coverage: 0.986
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
