@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-13
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-13T10:45:24+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-13T11:00:31+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -32,7 +32,7 @@ Bankroll $496.41 · 279-265-0 · logged this run 0 · open 12
 
 ## Data gaps
 
-- no line posted yet (9): Frostburg State Bobcats @ Akron Zips, Mansfield Mountaineers @ Niagara Purple Eagles, Penn State Altoona Nittany Lions @ Cleveland State Vikings, Carolina University Bruins @ Coastal Carolina Chanticleers, Johnson C. Smith Golden Bulls @ Charlotte 49ers, Kent State Tuscarawas Golden Eagles @ Ohio Bobcats, Cleary University Cougars @ Detroit Mercy Titans, Missouri Baptist Spartans @ SIU Edwardsville Cougars, Queens University Royals @ Sacred Heart Pioneers
+- no line posted yet (11): Frostburg State Bobcats @ Akron Zips, Mansfield Mountaineers @ Niagara Purple Eagles, Penn State Altoona Nittany Lions @ Cleveland State Vikings, Carolina University Bruins @ Coastal Carolina Chanticleers, Johnson C. Smith Golden Bulls @ Charlotte 49ers, Kent State Tuscarawas Golden Eagles @ Ohio Bobcats, Cleary University Cougars @ Detroit Mercy Titans, Missouri Baptist Spartans @ SIU Edwardsville Cougars, Queens University Royals @ Sacred Heart Pioneers, Justice Lions @ Northern Arizona Lumberjacks, Mount Aloysius Mounties @ Mercyhurst Lakers
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
