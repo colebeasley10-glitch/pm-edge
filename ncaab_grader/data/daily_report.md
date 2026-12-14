@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-13
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-14T00:45:24+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-14T01:00:27+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,12 +11,11 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (4) — positive EV but not a qualified bet
+## Watch list (3) — positive EV but not a qualified bet
 
 - Belmont Bruins ML -114 (-114) · Charleston Cougars at Belmont Bruins · Mon 7:30 PM ET · EV +4.7% · min -118
 - UC Davis Aggies ML -132 (-132) · California Baptist Lancers at UC Davis Aggies · Mon 9:00 PM ET · EV +4.1% · min -135
 - Belmont Bruins -1.5 (+105) · Charleston Cougars at Belmont Bruins · Mon 7:30 PM ET · EV +3.3% · min +102
-- Washington Huskies ML +303 (+303) · UCLA Bruins at Washington Huskies · Sun 8:00 PM ET · EV +0.9% · min +311
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
@@ -25,6 +24,6 @@ Bankroll $456.13 · 280-274-0 · logged this run 0 · open 6
 ## Data gaps
 
 - no line posted yet (6): Justice Lions @ Northern Arizona Lumberjacks, Mount Aloysius Mounties @ Mercyhurst Lakers, Towson Tigers @ Howard Bison, Cameron Aggies @ Wichita State Shockers, Tuskegee Golden Tigers @ Southern Miss Golden Eagles, Buena Vista Beavers @ South Dakota State Jackrabbits
-- possession data coverage: 0.984
+- possession data coverage: 0.986
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
