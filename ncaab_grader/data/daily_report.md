@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-14
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-14T09:45:24+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-14T10:00:29+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -25,7 +25,7 @@ Bankroll $455.89 · 281-275-0 · logged this run 0 · open 4
 
 ## Data gaps
 
-- no line posted yet (5): Justice Lions @ Northern Arizona Lumberjacks, Mount Aloysius Mounties @ Mercyhurst Lakers, Cameron Aggies @ Wichita State Shockers, Tuskegee Golden Tigers @ Southern Miss Golden Eagles, Buena Vista Beavers @ South Dakota State Jackrabbits
+- no line posted yet (6): Justice Lions @ Northern Arizona Lumberjacks, Mount Aloysius Mounties @ Mercyhurst Lakers, Cameron Aggies @ Wichita State Shockers, Tuskegee Golden Tigers @ Southern Miss Golden Eagles, Buena Vista Beavers @ South Dakota State Jackrabbits, Regis College Pride @ Stonehill Skyhawks
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
