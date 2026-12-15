@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-14
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-15T01:45:29+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-15T02:00:35+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,9 +11,8 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (7) — positive EV but not a qualified bet
+## Watch list (6) — positive EV but not a qualified bet
 
-- UC Davis Aggies ML -132 (-132) · California Baptist Lancers at UC Davis Aggies · Mon 9:00 PM ET · EV +4.1% · min -135
 - South Carolina Gamecocks ML -178 (-178) · Clemson Tigers at South Carolina Gamecocks · Tue 9:00 PM ET · EV +3.0% · min -178
 - Pacific Tigers ML -116 (-116) · Pacific Tigers at New Mexico State Aggies · Tue 8:30 PM ET · EV +2.5% · min -115
 - OVER 150.5 (-105) · Milwaukee Panthers at Little Rock Trojans · Tue 8:00 PM ET · EV +1.8% · min -102
@@ -23,7 +22,7 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $460.61 · 282-275-0 · logged this run 0 · open 12
+Bankroll $460.61 · 282-275-0 · logged this run 1 · open 13
 
 ## Data gaps
 
