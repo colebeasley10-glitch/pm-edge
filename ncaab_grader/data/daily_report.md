@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-15
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-15T11:30:38+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-15T11:45:22+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,7 +11,7 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (7) — positive EV but not a qualified bet
+## Watch list (10) — positive EV but not a qualified bet
 
 - South Carolina Gamecocks ML -178 (-178) · Clemson Tigers at South Carolina Gamecocks · Tue 9:00 PM ET · EV +3.0% · min -178
 - Pacific Tigers ML -116 (-116) · Pacific Tigers at New Mexico State Aggies · Tue 8:30 PM ET · EV +2.5% · min -115
@@ -19,6 +19,9 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 - OVER 136.5 (-105) · Drexel Dragons at Pittsburgh Panthers · Tue 7:00 PM ET · EV +1.7% · min -102
 - Middle Tennessee Blue Raiders +23.5 (-112) · Middle Tennessee Blue Raiders at Auburn Tigers · Tue 8:00 PM ET · EV +1.6% · min -111
 - New Mexico State Aggies -1.5 (+103) · Pacific Tigers at New Mexico State Aggies · Tue 8:30 PM ET · EV +1.2% · min +105
+- Wake Forest Demon Deacons ML -10000 (-10000) · Gardner-Webb Runnin' Bulldogs at Wake Forest Demon Deacons · Tue 9:00 PM ET · EV +0.5% · min -2819
+- VCU Rams ML -10000 (-10000) · Central Connecticut Blue Devils at VCU Rams · Tue 7:00 PM ET · EV +0.4% · min -2806
+- Ole Miss Rebels ML -10000 (-10000) · Youngstown State Penguins at Ole Miss Rebels · Tue 7:00 PM ET · EV +0.1% · min -2572
 - Indiana State Sycamores ML +564 (+564) · Indiana State Sycamores at UIC Flames · Tue 7:00 PM ET · EV +0.0% · min +584
 
 ## Home-court spread TEST (paper, own $500 — not bets)
