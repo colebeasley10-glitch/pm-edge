@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-14
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-15T04:15:23+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-15T04:30:23+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -28,6 +28,6 @@ Bankroll $465.86 · 283-275-0 · logged this run 0 · open 12
 ## Data gaps
 
 - no line posted yet (10): Regis College Pride @ Stonehill Skyhawks, LeTourneau Yellow Jackets @ UT Arlington Mavericks, Allen Yellow Jackets @ Presbyterian Blue Hose, Bryan Lions @ Samford Bulldogs, Texas College Steers @ Prairie View A&M Panthers, Westminster (MO) Blue Jays @ Lindenwood Lions, Bluefield Ramblin' Rams @ Radford Highlanders, Lesley Lynx @ Holy Cross Crusaders, Our Lady of the Lake Saints @ UTSA Roadrunners, LeMoyne-Owen Magicians @ Alabama A&M Bulldogs
-- possession data coverage: 0.987
+- possession data coverage: 0.988
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
