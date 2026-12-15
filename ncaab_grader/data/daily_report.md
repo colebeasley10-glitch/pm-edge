@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-15
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-15T22:00:45+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-15T22:15:24+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -27,11 +27,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $470.32 · 284-275-0 · logged this run 0 · open 15
+Bankroll $470.32 · 284-275-0 · logged this run 4 · open 19
 
 ## Data gaps
 
-- no line posted yet (30): Westminster (MO) Blue Jays @ Lindenwood Lions, Bluefield Ramblin' Rams @ Radford Highlanders, Lesley Lynx @ Holy Cross Crusaders, Our Lady of the Lake Saints @ UTSA Roadrunners, LeMoyne-Owen Magicians @ Alabama A&M Bulldogs, Ecclesia Royals @ Arkansas-Pine Bluff Golden Lions, Reinhardt Eagles @ Jacksonville State Gamecocks, College of Biblical Studies Ambassadors @ Rice Owls, Norfolk State Spartans @ Columbia Lions, Fisher Eagles @ UMass Lowell River Hawks, Tennessee Wesleyan Bulldogs @ Furman Paladins, Alcorn State Braves @ Miami Hurricanes, Mid Atlantic Christian Mustangs @ Hampton Pirates, Toccoa Falls Eagles @ The Citadel Bulldogs, Alabama State Hornets @ West Florida Argonauts …
+- no line posted yet (21): Westminster (MO) Blue Jays @ Lindenwood Lions, Bluefield Ramblin' Rams @ Radford Highlanders, Lesley Lynx @ Holy Cross Crusaders, Our Lady of the Lake Saints @ UTSA Roadrunners, LeMoyne-Owen Magicians @ Alabama A&M Bulldogs, Ecclesia Royals @ Arkansas-Pine Bluff Golden Lions, Reinhardt Eagles @ Jacksonville State Gamecocks, College of Biblical Studies Ambassadors @ Rice Owls, Fisher Eagles @ UMass Lowell River Hawks, Tennessee Wesleyan Bulldogs @ Furman Paladins, Alcorn State Braves @ Miami Hurricanes, Mid Atlantic Christian Mustangs @ Hampton Pirates, Toccoa Falls Eagles @ The Citadel Bulldogs, Alabama State Hornets @ West Florida Argonauts, UNC Asheville Bulldogs @ Queens University Royals …
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
