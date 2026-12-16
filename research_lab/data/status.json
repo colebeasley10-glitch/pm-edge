@@ -1,7 +1,7 @@
 {
  "day_stats": {
   "data_failures": 0,
-  "day": "20261215",
+  "day": "20261216",
   "structural_filled": 0,
   "structural_qualified": 0
  },
@@ -12,15 +12,15 @@
    "Today's Plays: 172-109, \u2212$65.19, ROI -2.3%",
    "Today's Plays (-200 to +150): 142-117, +$62.53, ROI +2.4%",
    "Structural: 0 quote-level opportunities, 0 fully executable today",
-   "New paper trades today: 10 \u00b7 fees $0.00 \u00b7 open exposure $420.00",
+   "New paper trades today: 10 \u00b7 fees $0.00 \u00b7 open exposure $500.00",
    "Top rejections: already_holding_market 91, daily_exposure_cap 75, already_holding_event 13",
-   "Data: 0 failed fetches today; sportsbook snapshot stale",
+   "Data: 0 failed fetches today; sportsbook snapshot ok",
    "Records reconciled: yes"
   ],
   "title": "\ud83e\uddea Research Lab (PAPER) 12/15"
  },
  "last_run": {
-  "at": "2026-12-16T04:47:48.911450Z",
+  "at": "2026-12-16T05:03:08.839732Z",
   "best_price": {
    "compared": 0,
    "new_picks": 0,
@@ -28,21 +28,21 @@
   },
   "bet_queue": {
    "alerted": 0,
-   "candidates": 1,
+   "candidates": 3,
    "eligible_lanes": 14,
-   "queued": 0,
+   "queued": 2,
    "settled": 0
   },
   "book_errors": 0,
   "coles_plays": {
-   "app_props": 10359,
+   "app_props": 10423,
    "apps": {
     "PrizePicks": {
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.prizepicks.com/projections?per_page=2000&single_stat=true&game_mode=pickem",
      "props": null,
      "skipped": {
       "event_type": 944,
-      "not_standard": 19372
+      "not_standard": 19733
      },
      "tried": [
       "partner-api.prizepicks.com/projections: 200 but 0 usable",
@@ -52,13 +52,13 @@
     },
     "Sleeper": {
      "error": null,
-     "props": 1797,
+     "props": 1854,
      "tried": null,
      "url": null
     },
     "Underdog": {
      "error": null,
-     "props": 8562,
+     "props": 8569,
      "tried": [
       "api.underdogfantasy.com/beta/v7/over_under_lines: 404",
       "api.underdogfantasy.com/beta/v6/over_under_lines: 426"
@@ -85,21 +85,23 @@
   },
   "data_failures": [],
   "ev": {
+   "book_offers": 521,
    "books": {
-    "credits_today": 6,
+    "credits_today": 3,
     "daily_credits": 6,
     "errors": [],
-    "fresh": false,
-    "remaining": "155",
-    "skipped": "lab odds budget used or account nearly empty",
-    "taken_at": "2026-12-15T09:18:09.196123Z"
+    "fresh": true,
+    "remaining": "142",
+    "taken_at": "2026-12-16T05:03:08.839732Z"
    },
    "errors": [],
-   "games": 0,
-   "picks": 0
+   "games": 83,
+   "kalshi_offers": 120,
+   "picks": 548,
+   "polymarket_offers": 68
   },
   "maker_candidates": {
-   "candidates": 0,
+   "candidates": 150,
    "sharp_agrees": 0
   },
   "my_bets": {
@@ -110,36 +112,49 @@
   "odds_fam": {
    "bets_settled": 0,
    "pushed": 0,
-   "sent": 0,
+   "sent": 1,
    "settled": 0
   },
   "odds_fam_board": {
-   "arbs_possible": 0,
+   "arbs_possible": 536,
    "bets_graded": 0,
    "clv_scored": 0,
    "props": 0,
-   "rows": 0
+   "rows": 548
   },
   "paper_only": true,
   "pinnacle": {
    "budget": 90,
    "errors": [],
-   "fetched": [],
-   "kalshi_markets": 0,
-   "matched": 0,
-   "note": "no Pinnacle fetch due this round",
-   "pinnacle_games": 0,
-   "requests_today": 88,
-   "samples": [],
-   "skipped": [
-    "football: saving budget for game windows",
-    "basketball: next in 0 min",
-    "hockey: saving budget for game windows",
-    "baseball: saving budget for game windows",
-    "soccer: saving budget for game windows",
-    "tennis: saving budget for game windows"
+   "fetched": [
+    "football",
+    "basketball",
+    "hockey"
    ],
-   "unmatched": {}
+   "kalshi_markets": 2726,
+   "matched": 311,
+   "ncaaf_lines_saved": 38,
+   "pinnacle_games": 92,
+   "requests_today": 3,
+   "samples": [
+    "no_pinnacle_match: North Texas vs Buffalo: Buffalo wins",
+    "no_pinnacle_match: North Texas vs Buffalo: North Texas wins",
+    "no_pinnacle_match: South Dakota vs South Dakota St.: South Dakota St. wins",
+    "no_pinnacle_match: South Dakota vs South Dakota St.: South Dakota wins",
+    "no_pinnacle_match: Stephen F. Austin vs Montana St.: Montana St. wins",
+    "no_pinnacle_match: Stephen F. Austin vs Montana St.: Stephen F. Austin wins",
+    "no_pinnacle_match: Appalachian St. vs Middle Tennessee: Middle Tennessee wins",
+    "no_pinnacle_match: Appalachian St. vs Middle Tennessee: Appalachian St. wins"
+   ],
+   "skipped": [
+    "baseball: next round",
+    "soccer: next round",
+    "tennis: next round"
+   ],
+   "unmatched": {
+    "no_pinnacle_match": 1568,
+    "pinnacle_line_not_offered": 847
+   }
   },
   "prop_board": {
    "new_plays": 0,
@@ -150,15 +165,15 @@
   "reconciled": true,
   "sharp_bets": 0,
   "sharp_plays": {
-   "games": 0,
-   "new_plays": 0,
-   "pushed": 0,
+   "games": 40,
+   "new_plays": 1,
+   "pushed": 1,
    "settled": 0
   },
   "sleeper": {
    "edges": 0,
    "errors": [],
-   "lines": 1347,
+   "lines": 1419,
    "matched_props": 0,
    "unmatched_stats": [
     "anytime_touchdowns",
@@ -196,24 +211,24 @@
    ]
   },
   "snapshot": {
-   "empty": true,
-   "fresh_rows": 0,
+   "empty": false,
+   "fresh_rows": 110,
    "missing": false,
    "path": "pm_edge_candidate_ledger.csv",
-   "rows": 2378,
-   "stale": true,
-   "tickers": 0
+   "rows": 2530,
+   "stale": false,
+   "tickers": 55
   },
   "strategies": {
    "EV_FINDER_v2": {
-    "filled": 0,
+    "filled": 5,
     "no_fill": 0,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 19,
     "reconcile_problems": [],
-    "rejected": 0,
-    "scanned": 0,
+    "rejected": 14,
+    "scanned": 548,
     "settle": {
      "marked": 21,
      "pending": 22,
@@ -221,14 +236,14 @@
     }
    },
    "EV_FINDER_v3": {
-    "filled": 0,
+    "filled": 3,
     "no_fill": 0,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 9,
     "reconcile_problems": [],
-    "rejected": 0,
-    "scanned": 0,
+    "rejected": 6,
+    "scanned": 548,
     "settle": {
      "marked": 20,
      "pending": 20,
@@ -237,6 +252,6 @@
    }
   }
  },
- "last_success": "2026-12-16T04:47:48.911450Z",
+ "last_success": "2026-12-16T05:03:08.839732Z",
  "report_sent": "20261031"
 }
