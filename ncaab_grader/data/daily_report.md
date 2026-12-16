@@ -1,6 +1,6 @@
-# NCAA Basketball Model — daily report 2026-12-15
+# NCAA Basketball Model — daily report 2026-12-16
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-16T04:45:23+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-16T05:00:30+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -26,11 +26,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $439.04 · 287-284-0 · logged this run 0 · open 13
+Bankroll $439.04 · 287-284-0 · logged this run 1 · open 14
 
 ## Data gaps
 
 - no line posted yet (9): Ecclesia Royals @ Arkansas-Pine Bluff Golden Lions, Reinhardt Eagles @ Jacksonville State Gamecocks, College of Biblical Studies Ambassadors @ Rice Owls, Fisher Eagles @ UMass Lowell River Hawks, Tennessee Wesleyan Bulldogs @ Furman Paladins, Mid Atlantic Christian Mustangs @ Hampton Pirates, Toccoa Falls Eagles @ The Citadel Bulldogs, UT Permian Basin Falcons @ UTEP Miners, Colorado Christian Cougars @ Denver Pioneers
-- possession data coverage: 0.982
+- possession data coverage: 0.986
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
