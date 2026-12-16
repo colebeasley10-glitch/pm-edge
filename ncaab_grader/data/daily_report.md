@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-15
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-16T00:15:25+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-16T00:30:26+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -28,11 +28,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $470.32 · 284-275-0 · logged this run 0 · open 21
+Bankroll $474.82 · 285-275-0 · logged this run 0 · open 20
 
 ## Data gaps
 
-- no line posted yet (12): Our Lady of the Lake Saints @ UTSA Roadrunners, LeMoyne-Owen Magicians @ Alabama A&M Bulldogs, Ecclesia Royals @ Arkansas-Pine Bluff Golden Lions, Reinhardt Eagles @ Jacksonville State Gamecocks, College of Biblical Studies Ambassadors @ Rice Owls, Fisher Eagles @ UMass Lowell River Hawks, Tennessee Wesleyan Bulldogs @ Furman Paladins, Mid Atlantic Christian Mustangs @ Hampton Pirates, Toccoa Falls Eagles @ The Citadel Bulldogs, Alabama State Hornets @ West Florida Argonauts, UT Permian Basin Falcons @ UTEP Miners, Colorado Christian Cougars @ Denver Pioneers
-- possession data coverage: 0.99
+- no line posted yet (11): LeMoyne-Owen Magicians @ Alabama A&M Bulldogs, Ecclesia Royals @ Arkansas-Pine Bluff Golden Lions, Reinhardt Eagles @ Jacksonville State Gamecocks, College of Biblical Studies Ambassadors @ Rice Owls, Fisher Eagles @ UMass Lowell River Hawks, Tennessee Wesleyan Bulldogs @ Furman Paladins, Mid Atlantic Christian Mustangs @ Hampton Pirates, Toccoa Falls Eagles @ The Citadel Bulldogs, Alabama State Hornets @ West Florida Argonauts, UT Permian Basin Falcons @ UTEP Miners, Colorado Christian Cougars @ Denver Pioneers
+- possession data coverage: 0.989
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
