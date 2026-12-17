@@ -258,13 +258,20 @@ def _hist(base: Path | None) -> dict:
 
 
 # ------------------------------------------------------------------ one round
+def _et_day(t: datetime) -> str:
+    from zoneinfo import ZoneInfo
+    return t.astimezone(ZoneInfo("America/New_York")).strftime("%Y-%m-%d")
+
+
 def update(pinnacle_events: dict, now: datetime, base: Path | None = None, *, push=None, scores=None) -> dict:
     """pinnacle_events: {sport_id: [PinEvent]} fetched this round (may be empty)."""
     hist, rows = _hist(base), load(base)
     by_id = {r["play_id"]: r for r in rows}
     info = {"games": 0, "new_plays": 0, "pushed": 0, "settled": 0, "new": []}
-    today = now.strftime("%Y-%m-%d")
-    sent_today = sum(1 for r in rows if (r.get("alert_time") or "")[:10] == today)
+    # Dec 17, 2026: the 10-a-day cap resets at midnight Eastern (it used to reset at midnight UTC =
+    # 7 PM ET, which held plays all day and then dumped 10 right before the 7 PM games).
+    today = _et_day(now)
+    sent_today = sum(1 for r in rows if (pt := parse_dt(r.get("alert_time"))) and _et_day(pt) == today)
     games_alerted = {r["play_id"].rsplit("-", 1)[0] for r in rows}
     candidates = []
     for sid, events in (pinnacle_events or {}).items():

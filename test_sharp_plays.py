@@ -80,3 +80,10 @@ def test_tier_rating():
     assert msg.startswith("A at B · ")
     rows = [{"league": "NCAAB", "market": "total", "line": "146.5", "open_line": "144.5", "status": "won", "pl": "10.4"}]
     assert s.tier_summary(rows)["A+"]["won"] == 1
+
+
+def test_daily_cap_resets_at_midnight_eastern():
+    # 7:03 PM ET Dec 16 and 1:03 AM ET Dec 16 are the same Eastern day; 12:30 AM ET Dec 17 is the next one
+    assert sp._et_day(datetime(2026, 12, 17, 0, 3, tzinfo=timezone.utc)) == "2026-12-16"
+    assert sp._et_day(datetime(2026, 12, 16, 6, 3, tzinfo=timezone.utc)) == "2026-12-16"
+    assert sp._et_day(datetime(2026, 12, 17, 5, 30, tzinfo=timezone.utc)) == "2026-12-17"
