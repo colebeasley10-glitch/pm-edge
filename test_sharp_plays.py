@@ -31,7 +31,7 @@ def test_total_steam_becomes_under_play_with_target_price(tmp_path):
     r = rows[0]
     assert r["pick"] == "Under 61" and r["market"] == "total" and r["side"] == "under"
     assert r["target_odds"].startswith("-") and float(r["target_decimal"]) > 1 / float(r["fair_prob"])
-    assert "Under 61" in pushes[0][0] and "63.5 → 61" in pushes[0][1] and "or lower" in pushes[0][1] and "%" in pushes[0][1]
+    assert "Under 61" in pushes[0][0] and "% or lower" in pushes[0][0] and " at " in pushes[0][1]
 
 
 def test_small_move_and_too_soon_do_nothing(tmp_path):
@@ -76,6 +76,7 @@ def test_tier_rating():
     title, msg = s.alert_text({"league": "NCAAB", "market": "total", "line": "146.5", "open_line": "144.5",
                                "pick": "Over 146.5", "game": "A at B", "game_start": "2026-12-11T01:00:00Z",
                                "move": "x", "fair_prob": "0.5", "target_decimal": "2.04"})
-    assert "A+" in title and msg.startswith("Rating: A+")
+    assert title == "🎯 ⭐ A+ Over 146.5 · 49% or lower"
+    assert msg.startswith("A at B · ")
     rows = [{"league": "NCAAB", "market": "total", "line": "146.5", "open_line": "144.5", "status": "won", "pl": "10.4"}]
     assert s.tier_summary(rows)["A+"]["won"] == 1

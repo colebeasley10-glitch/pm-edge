@@ -224,18 +224,12 @@ def _pct(dec) -> str:
 
 def alert_text(play: dict) -> tuple[str, str]:
     from trader_follow.core import _eastern
+    # Dec 17, 2026: Cole wanted just the bet and the price he needs (option 2 format).
     start = parse_dt(play["game_start"])
-    old = ""
-    if play["market"] != "ml" and float(play["open_line"]) != float(play["line"]):
-        old = f"\nStill see the old {float(play['open_line']):g} line somewhere? That's even better."
-    t = tier(play)
-    star = "⭐ A+ " if t == "A+" else f"{t} · "
-    return (f"🎯 {star}Sharp play: {play['pick']}",
-            f"Rating: {t}" + (" (best type of play)" if t == "A+" else "") + "\n"
-            f"{play['game']} · {play['league']} {play['market']} · {_eastern(start) if start else ''}\n"
-            f"Why: {play['move']} (sharp money)\n"
-            f"Fair {_pct(1 / float(play['fair_prob']))} · max price {_pct(play['target_decimal'])}: bet at {_pct(play['target_decimal'])} or lower on any book, pass on anything higher\n"
-            f"Size: 1u{old}\nTap to log it: got it (stake + odds) or missed.")
+    star = "⭐ A+ " if tier(play) == "A+" else ""
+    when = f" · {_eastern(start)}" if start else ""
+    return (f"🎯 {star}{play['pick']} · {_pct(play['target_decimal'])} or lower",
+            f"{play['game']}{when}")
 
 
 # ------------------------------------------------------------------ storage
