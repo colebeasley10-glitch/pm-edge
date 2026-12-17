@@ -20,7 +20,7 @@
   "title": "\ud83e\uddea Research Lab (PAPER) 12/16"
  },
  "last_run": {
-  "at": "2026-12-17T11:30:50.904769Z",
+  "at": "2026-12-17T11:33:11.153440Z",
   "best_price": {
    "compared": 0,
    "new_picks": 0,
@@ -41,8 +41,8 @@
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.prizepicks.com/projections?per_page=2000&single_stat=true&game_mode=pickem",
      "props": null,
      "skipped": {
-      "event_type": 1102,
-      "not_standard": 20481
+      "event_type": 1105,
+      "not_standard": 20486
      },
      "tried": [
       "partner-api.prizepicks.com/projections: 200 but 0 usable",
@@ -94,6 +94,7 @@
   },
   "data_failures": [],
   "ev": {
+   "book_offers": 0,
    "books": {
     "credits_today": 6,
     "daily_credits": 6,
@@ -104,11 +105,13 @@
     "taken_at": "2026-12-17T09:18:12.424024Z"
    },
    "errors": [],
-   "games": 0,
-   "picks": 0
+   "games": 8,
+   "kalshi_offers": 14,
+   "picks": 66,
+   "polymarket_offers": 14
   },
   "maker_candidates": {
-   "candidates": 0,
+   "candidates": 64,
    "sharp_agrees": 0
   },
   "my_bets": {
@@ -123,43 +126,55 @@
    "settled": 0
   },
   "odds_fam_board": {
-   "arbs_possible": 0,
+   "arbs_possible": 66,
    "bets_graded": 0,
    "clv_scored": 0,
    "props": 564,
-   "rows": 564
+   "rows": 630
   },
   "paper_only": true,
   "pinnacle": {
    "budget": 90,
    "errors": [],
-   "fetched": [],
-   "kalshi_markets": 0,
-   "matched": 0,
-   "note": "no Pinnacle fetch due this round",
-   "pinnacle_games": 0,
-   "requests_today": 24,
-   "samples": [],
-   "skipped": [
-    "football: next in 17 min",
-    "basketball: next in 32 min",
-    "hockey: next in 2 min",
-    "baseball: next in 2 min",
-    "soccer: next in 167 min",
-    "tennis: next in 347 min"
+   "fetched": [
+    "hockey",
+    "baseball"
    ],
-   "unmatched": {}
+   "kalshi_markets": 425,
+   "matched": 39,
+   "pinnacle_games": 8,
+   "requests_today": 26,
+   "samples": [
+    "no_pinnacle_match: Carolina vs Utah: Utah wins",
+    "no_pinnacle_match: Carolina vs Utah: Carolina wins",
+    "no_pinnacle_match: Chicago vs Ottawa: Ottawa wins",
+    "no_pinnacle_match: Chicago vs Ottawa: Chicago wins",
+    "no_pinnacle_match: Detroit vs Philadelphia: Philadelphia wins",
+    "no_pinnacle_match: Detroit vs Philadelphia: Detroit wins",
+    "no_pinnacle_match: Nashville vs New York R: New York R wins",
+    "no_pinnacle_match: Nashville vs New York R: Nashville wins"
+   ],
+   "skipped": [
+    "football: next in 14 min",
+    "basketball: next in 29 min",
+    "soccer: next in 164 min",
+    "tennis: next in 344 min"
+   ],
+   "unmatched": {
+    "no_pinnacle_match": 383,
+    "pinnacle_line_not_offered": 3
+   }
   },
   "prop_board": {
    "new_plays": 0,
-   "props": 0,
+   "props": 186,
    "pushed": 0,
    "settled": 0
   },
   "reconciled": true,
   "sharp_bets": 0,
   "sharp_plays": {
-   "games": 0,
+   "games": 8,
    "new_plays": 0,
    "pushed": 0,
    "settled": 0
@@ -230,7 +245,7 @@
     "qualified": 0,
     "reconcile_problems": [],
     "rejected": 0,
-    "scanned": 0,
+    "scanned": 66,
     "settle": {
      "marked": 30,
      "pending": 31,
@@ -245,7 +260,7 @@
     "qualified": 0,
     "reconcile_problems": [],
     "rejected": 0,
-    "scanned": 0,
+    "scanned": 66,
     "settle": {
      "marked": 25,
      "pending": 25,
@@ -254,6 +269,6 @@
    }
   }
  },
- "last_success": "2026-12-17T11:30:50.904769Z",
+ "last_success": "2026-12-17T11:33:11.153440Z",
  "report_sent": "20261031"
 }
