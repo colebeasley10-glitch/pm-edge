@@ -28,7 +28,7 @@ DIR = "SHARP_PLAYS"
 UNIT = 10.0
 EDGE_CUSHION = 0.02          # target price = fair price with 2% EV left over
 MAX_OVERROUND = 1.10
-MAX_PER_DAY = 10
+MAX_PER_DAY = 20          # Dec 17, 2026: Cole raised from 10
 MIN_HISTORY = timedelta(hours=2)     # need a real "open" before calling anything a move
 WINDOW = timedelta(hours=12)         # only fresh moves count: soft books lag recent steam, not old news
 MAX_AHEAD = timedelta(hours=36)
@@ -268,7 +268,7 @@ def update(pinnacle_events: dict, now: datetime, base: Path | None = None, *, pu
     hist, rows = _hist(base), load(base)
     by_id = {r["play_id"]: r for r in rows}
     info = {"games": 0, "new_plays": 0, "pushed": 0, "settled": 0, "new": []}
-    # Dec 17, 2026: the 10-a-day cap resets at midnight Eastern (it used to reset at midnight UTC =
+    # Dec 17, 2026: the daily cap resets at midnight Eastern (it used to reset at midnight UTC =
     # 7 PM ET, which held plays all day and then dumped 10 right before the 7 PM games).
     today = _et_day(now)
     sent_today = sum(1 for r in rows if (pt := parse_dt(r.get("alert_time"))) and _et_day(pt) == today)
