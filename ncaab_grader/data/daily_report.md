@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-16
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-17T00:45:27+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-17T01:00:36+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,13 +11,11 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (5) — positive EV but not a qualified bet
+## Watch list (3) — positive EV but not a qualified bet
 
 - OVER 149.5 (-105) · Middle Tennessee Blue Raiders at UAB Blazers · Thu 7:30 PM ET · EV +1.6% · min -102
-- OVER 159.5 (-105) · South Alabama Jaguars at Arkansas State Red Wolves · Wed 8:00 PM ET · EV +1.6% · min -102
 - Utah Utes ML -532 (-532) · Portland Pilots at Utah Utes · Wed 9:00 PM ET · EV +0.7% · min -466
 - Oregon Ducks ML -10000 (-10000) · Southern Jaguars at Oregon Ducks · Wed 10:30 PM ET · EV +0.1% · min -2572
-- Oklahoma State Cowboys ML -7000 (-7000) · Oral Roberts Golden Eagles at Oklahoma State Cowboys · Wed 8:00 PM ET · EV +0.0% · min -2259
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
