@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-17
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-17T23:30:31+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-17T23:45:29+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -46,7 +46,7 @@ LOGGED: 2026-12-17T21:30:35+00:00 · model ncaab_v1
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $402.67 · 291-295-0 · logged this run 0 · open 7
+Bankroll $402.67 · 291-295-0 · logged this run 1 · open 8
 
 ## Data gaps
 
