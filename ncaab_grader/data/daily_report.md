@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-16
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-17T01:00:36+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-17T01:15:30+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -19,11 +19,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $439.04 · 287-284-0 · logged this run 0 · open 17
+Bankroll $434.04 · 287-285-0 · logged this run 0 · open 16
 
 ## Data gaps
 
 - no line posted yet (6): UT Permian Basin Falcons @ UTEP Miners, Colorado Christian Cougars @ Denver Pioneers, Judson Eagles @ IU Indianapolis Jaguars, Southwest Mustangs @ New Mexico State Aggies, Champion Christian Tigers @ Central Arkansas Bears, Seattle Pacific Falcons @ Eastern Washington Eagles
-- possession data coverage: 0.99
+- possession data coverage: 0.989
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
