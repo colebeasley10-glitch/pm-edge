@@ -20,7 +20,7 @@
   "title": "\ud83e\uddea Research Lab (PAPER) 12/16"
  },
  "last_run": {
-  "at": "2026-12-17T15:33:11.907094Z",
+  "at": "2026-12-17T15:47:57.445218Z",
   "best_price": {
    "compared": 0,
    "new_picks": 0,
@@ -28,21 +28,21 @@
   },
   "bet_queue": {
    "alerted": 0,
-   "candidates": 0,
+   "candidates": 6,
    "eligible_lanes": 14,
-   "queued": 0,
+   "queued": 3,
    "settled": 0
   },
   "book_errors": 0,
   "coles_plays": {
-   "app_props": 12330,
+   "app_props": 12411,
    "apps": {
     "PrizePicks": {
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.prizepicks.com/projections?per_page=2000&single_stat=true&game_mode=pickem",
      "props": null,
      "skipped": {
-      "event_type": 1281,
-      "not_standard": 21516
+      "event_type": 1308,
+      "not_standard": 21797
      },
      "tried": [
       "partner-api.prizepicks.com/projections: 200 but 0 usable",
@@ -52,13 +52,13 @@
     },
     "Sleeper": {
      "error": null,
-     "props": 2719,
+     "props": 2738,
      "tried": null,
      "url": null
     },
     "Underdog": {
      "error": null,
-     "props": 9611,
+     "props": 9673,
      "tried": [
       "api.underdogfantasy.com/beta/v7/over_under_lines: 404",
       "api.underdogfantasy.com/beta/v6/over_under_lines: 426"
@@ -75,18 +75,18 @@
     ]
    },
    "closest": [
-    "Sleeper Victor Hedman Over 0.5 Assists +187 vs fair +183 (+1.4%)",
+    "Sleeper Victor Hedman Over 0.5 Assists +179 vs fair +183 (-1.4%)",
+    "Sleeper Alex Ovechkin Under 0.5 Goals -625 vs fair -525 (-2.6%)",
+    "Sleeper Connor McDavid Over 0.5 Assists -213 vs fair -191 (-3.6%)",
+    "Sleeper Aliaksei Protas Under 0.5 Assists -323 vs fair -278 (-3.6%)",
     "Sleeper William Nylander Under 0.5 Goals -476 vs fair -390 (-3.7%)",
+    "Sleeper Sidney Crosby Under 0.5 Goals -333 vs fair -286 (-3.7%)",
     "Sleeper Alex Laferriere Under 0.5 Goals -333 vs fair -281 (-4.1%)",
-    "Sleeper Connor McDavid Over 0.5 Assists -217 vs fair -191 (-4.2%)",
-    "Sleeper Quinton Byfield Under 0.5 Goals -385 vs fair -315 (-4.4%)",
-    "Sleeper Christian McCaffrey Over 14.5 Rush Attempts -133 vs fair -120 (-4.4%)",
-    "Sleeper Sidney Crosby Under 0.5 Goals -345 vs fair -286 (-4.4%)",
-    "Sleeper Matvei Gridin Under 0.5 Goals -588 vs fair -438 (-4.7%)"
+    "Sleeper Quinton Byfield Under 0.5 Goals -385 vs fair -315 (-4.4%)"
    ],
    "clv_tracked": 0,
    "edges": 0,
-   "matched": 531,
+   "matched": 1022,
    "new_plays": 0,
    "pushed": 0,
    "settled": 0,
@@ -94,6 +94,7 @@
   },
   "data_failures": [],
   "ev": {
+   "book_offers": 0,
    "books": {
     "credits_today": 6,
     "daily_credits": 6,
@@ -104,11 +105,13 @@
     "taken_at": "2026-12-17T09:18:12.424024Z"
    },
    "errors": [],
-   "games": 0,
-   "picks": 0
+   "games": 9,
+   "kalshi_offers": 14,
+   "picks": 68,
+   "polymarket_offers": 14
   },
   "maker_candidates": {
-   "candidates": 0,
+   "candidates": 64,
    "sharp_agrees": 0
   },
   "my_bets": {
@@ -120,55 +123,67 @@
    "bets_settled": 0,
    "digest": 0,
    "pushed": 0,
-   "sent": 0,
+   "sent": 4,
    "settled": 0
   },
   "odds_fam_board": {
-   "arbs_possible": 0,
+   "arbs_possible": 66,
    "bets_graded": 0,
    "clv_scored": 0,
-   "props": 696,
-   "rows": 696
+   "props": 1228,
+   "rows": 1296
   },
   "paper_only": true,
   "pinnacle": {
    "budget": 90,
    "errors": [],
-   "fetched": [],
-   "kalshi_markets": 0,
-   "matched": 0,
-   "note": "no Pinnacle fetch due this round",
-   "pinnacle_games": 0,
-   "requests_today": 37,
-   "samples": [],
-   "skipped": [
-    "football: next in 14 min",
-    "basketball: next in 44 min",
-    "hockey: next in 0 min",
-    "baseball: next in 0 min",
-    "soccer: next in 119 min",
-    "tennis: next in 104 min"
+   "fetched": [
+    "hockey",
+    "baseball"
    ],
-   "unmatched": {}
+   "kalshi_markets": 438,
+   "matched": 39,
+   "pinnacle_games": 9,
+   "requests_today": 39,
+   "samples": [
+    "no_pinnacle_match: Carolina vs Utah: Utah wins",
+    "no_pinnacle_match: Carolina vs Utah: Carolina wins",
+    "no_pinnacle_match: Chicago vs Ottawa: Ottawa wins",
+    "no_pinnacle_match: Chicago vs Ottawa: Chicago wins",
+    "no_pinnacle_match: Detroit vs Philadelphia: Philadelphia wins",
+    "no_pinnacle_match: Detroit vs Philadelphia: Detroit wins",
+    "no_pinnacle_match: Nashville vs New York R: New York R wins",
+    "no_pinnacle_match: Nashville vs New York R: Nashville wins"
+   ],
+   "skipped": [
+    "football: next in 0 min",
+    "basketball: next in 30 min",
+    "soccer: next in 104 min",
+    "tennis: next in 90 min"
+   ],
+   "unmatched": {
+    "no_pinnacle_match": 396,
+    "pinnacle_line_not_offered": 3
+   }
   },
   "prop_board": {
-   "new_plays": 0,
-   "props": 0,
+   "new_plays": 1,
+   "props": 452,
    "pushed": 0,
    "settled": 0
   },
   "reconciled": true,
   "sharp_bets": 0,
   "sharp_plays": {
-   "games": 0,
-   "new_plays": 0,
-   "pushed": 0,
+   "games": 9,
+   "new_plays": 3,
+   "pushed": 3,
    "settled": 0
   },
   "sleeper": {
    "edges": 0,
    "errors": [],
-   "lines": 1878,
+   "lines": 1882,
    "matched_props": 139,
    "unmatched_stats": [
     "anytime_touchdowns",
@@ -228,10 +243,10 @@
     "no_fill": 0,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 1,
     "reconcile_problems": [],
-    "rejected": 0,
-    "scanned": 0,
+    "rejected": 1,
+    "scanned": 68,
     "settle": {
      "marked": 30,
      "pending": 31,
@@ -246,7 +261,7 @@
     "qualified": 0,
     "reconcile_problems": [],
     "rejected": 0,
-    "scanned": 0,
+    "scanned": 68,
     "settle": {
      "marked": 25,
      "pending": 25,
@@ -255,6 +270,6 @@
    }
   }
  },
- "last_success": "2026-12-17T15:33:11.907094Z",
+ "last_success": "2026-12-17T15:47:57.445218Z",
  "report_sent": "20261031"
 }
