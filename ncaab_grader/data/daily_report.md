@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-16
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-17T03:45:25+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-17T04:00:29+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -23,6 +23,6 @@ Bankroll $407.95 · 290-293-0 · logged this run 0 · open 5
 ## Data gaps
 
 - no line posted yet (4): Judson Eagles @ IU Indianapolis Jaguars, Southwest Mustangs @ New Mexico State Aggies, Champion Christian Tigers @ Central Arkansas Bears, Seattle Pacific Falcons @ Eastern Washington Eagles
-- possession data coverage: 0.975
+- possession data coverage: 0.985
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
