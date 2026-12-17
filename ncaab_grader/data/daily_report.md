@@ -1,30 +1,53 @@
 # NCAA Basketball Model — daily report 2026-12-17
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-17T21:15:34+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-17T21:30:35+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
-**Paper bankroll:** $512.30 (start $500, at risk $0.00) · ¼-Kelly comparison $520.60
+**Paper bankroll:** $512.30 (start $500, at risk $5.00) · ¼-Kelly comparison $520.60
 **Season to date (BET tier):** 31-28-0 · flat P/L $+12.30 (+4.3% on risk) · ¼-Kelly P/L $+20.60 · beat close 37%
 
-## Qualified bets (0)
+## Qualified bets (1)
 
-None. No game cleared a tested threshold — that's a normal day, not a failure.
+```
+GAME: Iowa State Cyclones at Missouri State Bears (neutral)
+TIPOFF: Fri 9:30 PM ET
 
-## Watch list (4) — positive EV but not a qualified bet
+SPORTSBOOK LINE: Missouri State Bears +31.5 (-109)
+MODEL LINE: Missouri State Bears +26.5
+PROJECTED SCORE: Iowa State Cyclones 80 - Missouri State Bears 53
 
+MODEL COVER PROBABILITY: 55.2%
+BREAK-EVEN PROBABILITY: 52.15%
+EXPECTED ROI: +5.8%
+
+RECOMMENDATION: Missouri State Bears +31.5
+MINIMUM ACCEPTABLE PRICE: -118
+SUGGESTED STAKE: $5.00 flat (1% of the $500 start) · ¼-Kelly comparison $7.95
+CONFIDENCE/UNCERTAINTY: MEDIUM — ratings blend prior and this season's games; calibrated win prob 55.2% (backtest-shrunk toward the market)
+FLAGS: neutral site; injuries/lineups not modeled — check before betting
+
+WHY: Model line Missouri State Bears +26.5 vs market +31.5 (+5.1 pts) from opponent-adjusted efficiency and venue.
+LOGGED: 2026-12-17T21:30:35+00:00 · model ncaab_v1
+```
+
+## Watch list (7) — positive EV but not a qualified bet
+
+- Campbell Fighting Camels -1.5 (+105) · Campbell Fighting Camels at East Carolina Pirates · Fri 7:00 PM ET · EV +2.2% · min +105
+- OVER 153.5 (-105) · New Mexico Lobos at UC Irvine Anteaters · Fri 10:00 PM ET · EV +1.6% · min -102
 - OVER 149.5 (-105) · Middle Tennessee Blue Raiders at UAB Blazers · Thu 7:30 PM ET · EV +1.6% · min -102
+- Davidson Wildcats -4.5 (-103) · Drake Bulldogs at Davidson Wildcats · Fri 7:00 PM ET · EV +1.5% · min -102
 - Oklahoma Sooners ML -10000 (-10000) · Jackson State Tigers at Oklahoma Sooners · Thu 9:00 PM ET · EV +0.3% · min -2704
 - Iowa Hawkeyes ML -10000 (-10000) · Bethune-Cookman Wildcats at Iowa Hawkeyes · Thu 9:00 PM ET · EV +0.3% · min -2681
 - Liberty Flames ML -3500 (-3500) · Coppin State Eagles at Liberty Flames · Thu 7:00 PM ET · EV +0.0% · min -1687
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $402.67 · 291-295-0 · logged this run 0 · open 5
+Bankroll $402.67 · 291-295-0 · logged this run 1 · open 6
 
 ## Data gaps
 
-- no line posted yet (30): Southwest Mustangs @ New Mexico State Aggies, Champion Christian Tigers @ Central Arkansas Bears, Seattle Pacific Falcons @ Eastern Washington Eagles, Penn State Shenango Nittany Lions @ Youngstown State Penguins, Champion Christian Tigers @ Arkansas-Pine Bluff Golden Lions, Charlotte 49ers @ UIC Flames, Piedmont Lions @ Charleston Southern Buccaneers, Florida Atlantic Owls @ Loyola Chicago Ramblers, Colorado State Rams @ Nevada Wolf Pack, Southern Indiana Screaming Eagles @ Vanderbilt Commodores, Missouri Tigers @ Indiana Hoosiers, Grand Canyon Lopes @ Florida Gators, Toccoa Falls Eagles @ Gardner-Webb Runnin' Bulldogs, New Haven Chargers @ Stony Brook Seawolves, Binghamton Bearcats @ Niagara Purple Eagles …
+- no line posted yet (19): Southwest Mustangs @ New Mexico State Aggies, Champion Christian Tigers @ Central Arkansas Bears, Seattle Pacific Falcons @ Eastern Washington Eagles, Penn State Shenango Nittany Lions @ Youngstown State Penguins, Champion Christian Tigers @ Arkansas-Pine Bluff Golden Lions, Piedmont Lions @ Charleston Southern Buccaneers, Toccoa Falls Eagles @ Gardner-Webb Runnin' Bulldogs, New Haven Chargers @ Stony Brook Seawolves, Binghamton Bearcats @ Niagara Purple Eagles, Great Lakes Christian Crusaders @ Western Michigan Broncos, Virginia Lynchburg Dragons @ Norfolk State Spartans, Delaware Valley Aggies @ La Salle Explorers, Immaculata Mighty Macs @ Bucknell Bison, Le Moyne Dolphins @ Saint Peter's Peacocks, Fairleigh Dickinson Knights @ Loyola Maryland Greyhounds …
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
