@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-17
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-17T21:45:32+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-17T22:00:35+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -47,7 +47,7 @@ Bankroll $402.67 · 291-295-0 · logged this run 0 · open 6
 
 ## Data gaps
 
-- no line posted yet (19): Southwest Mustangs @ New Mexico State Aggies, Champion Christian Tigers @ Central Arkansas Bears, Seattle Pacific Falcons @ Eastern Washington Eagles, Penn State Shenango Nittany Lions @ Youngstown State Penguins, Champion Christian Tigers @ Arkansas-Pine Bluff Golden Lions, Piedmont Lions @ Charleston Southern Buccaneers, Toccoa Falls Eagles @ Gardner-Webb Runnin' Bulldogs, New Haven Chargers @ Stony Brook Seawolves, Binghamton Bearcats @ Niagara Purple Eagles, Great Lakes Christian Crusaders @ Western Michigan Broncos, Virginia Lynchburg Dragons @ Norfolk State Spartans, Delaware Valley Aggies @ La Salle Explorers, Immaculata Mighty Macs @ Bucknell Bison, Le Moyne Dolphins @ Saint Peter's Peacocks, Fairleigh Dickinson Knights @ Loyola Maryland Greyhounds …
+- no line posted yet (20): Southwest Mustangs @ New Mexico State Aggies, Champion Christian Tigers @ Central Arkansas Bears, Seattle Pacific Falcons @ Eastern Washington Eagles, Penn State Shenango Nittany Lions @ Youngstown State Penguins, Champion Christian Tigers @ Arkansas-Pine Bluff Golden Lions, Piedmont Lions @ Charleston Southern Buccaneers, Toccoa Falls Eagles @ Gardner-Webb Runnin' Bulldogs, New Haven Chargers @ Stony Brook Seawolves, Binghamton Bearcats @ Niagara Purple Eagles, Great Lakes Christian Crusaders @ Western Michigan Broncos, Virginia Lynchburg Dragons @ Norfolk State Spartans, Delaware Valley Aggies @ La Salle Explorers, Immaculata Mighty Macs @ Bucknell Bison, Le Moyne Dolphins @ Saint Peter's Peacocks, Fairleigh Dickinson Knights @ Loyola Maryland Greyhounds …
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
