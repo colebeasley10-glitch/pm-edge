@@ -1,6 +1,6 @@
-# NCAA Basketball Model — daily report 2026-12-16
+# NCAA Basketball Model — daily report 2026-12-17
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-17T04:45:23+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-17T05:00:35+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,18 +11,20 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (2) — positive EV but not a qualified bet
+## Watch list (4) — positive EV but not a qualified bet
 
 - OVER 149.5 (-105) · Middle Tennessee Blue Raiders at UAB Blazers · Thu 7:30 PM ET · EV +1.6% · min -102
+- Oklahoma Sooners ML -10000 (-10000) · Jackson State Tigers at Oklahoma Sooners · Thu 9:00 PM ET · EV +0.3% · min -2704
+- Iowa Hawkeyes ML -10000 (-10000) · Bethune-Cookman Wildcats at Iowa Hawkeyes · Thu 9:00 PM ET · EV +0.3% · min -2681
 - Liberty Flames ML -3500 (-3500) · Coppin State Eagles at Liberty Flames · Thu 7:00 PM ET · EV +0.0% · min -1687
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $407.67 · 291-294-0 · logged this run 0 · open 3
+Bankroll $402.67 · 291-295-0 · logged this run 0 · open 2
 
 ## Data gaps
 
 - no line posted yet (4): Judson Eagles @ IU Indianapolis Jaguars, Southwest Mustangs @ New Mexico State Aggies, Champion Christian Tigers @ Central Arkansas Bears, Seattle Pacific Falcons @ Eastern Washington Eagles
-- possession data coverage: 0.985
+- possession data coverage: 0.987
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
