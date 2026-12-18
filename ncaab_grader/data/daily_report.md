@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-18
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-18T22:00:35+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-18T22:15:31+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -31,20 +31,20 @@ WHY: Model line Missouri State Bears +26.5 vs market +31.5 (+5.1 pts) from oppon
 LOGGED: 2026-12-17T21:30:35+00:00 · model ncaab_v1
 ```
 
-## Watch list (16) — positive EV but not a qualified bet
+## Watch list (18) — positive EV but not a qualified bet
 
 - Grand Canyon Lopes ML +472 (+472) · Grand Canyon Lopes at Florida Gators · Fri 6:00 PM ET · EV +8.9% · min +441
 - East Carolina Pirates ML -112 (-112) · Campbell Fighting Camels at East Carolina Pirates · Fri 7:00 PM ET · EV +4.1% · min -115
 - South Carolina Gamecocks ML +171 (+171) · South Carolina Gamecocks at Maryland Terrapins · Sat 1:00 PM ET · EV +3.6% · min +169
 - South Dakota State Jackrabbits ML -152 (-152) · South Dakota State Jackrabbits at Eastern Kentucky Colonels · Fri 7:00 PM ET · EV +3.5% · min -154
 - Kentucky Wildcats ML -116 (-116) · North Carolina Tar Heels at Kentucky Wildcats · Sat 2:30 PM ET · EV +2.8% · min -115
+- Wright State Raiders ML -117 (-117) · Wright State Raiders at Temple Owls · Sat 2:00 PM ET · EV +2.7% · min -116
 - Gonzaga Bulldogs ML +131 (+131) · Gonzaga Bulldogs at Michigan State Spartans · Sat 5:00 PM ET · EV +2.4% · min +132
 - Campbell Fighting Camels -1.5 (+105) · Campbell Fighting Camels at East Carolina Pirates · Fri 7:00 PM ET · EV +2.2% · min +105
 - OVER 140.5 (-105) · Eastern Michigan Eagles at Louisville Cardinals · Sat 1:30 PM ET · EV +1.7% · min -102
 - OVER 145.5 (-105) · Mississippi Valley State Delta Devils at Tulane Green Wave · Fri 7:30 PM ET · EV +1.7% · min -102
 - OVER 153.5 (-105) · New Mexico Lobos at UC Irvine Anteaters · Fri 10:00 PM ET · EV +1.6% · min -102
 - OVER 152.5 (-105) · Monmouth Hawks at Pennsylvania Quakers · Sat 1:00 PM ET · EV +1.6% · min -102
-- OVER 131.5 (-105) · Le Moyne Dolphins at Saint Peter's Peacocks · Fri 7:00 PM ET · EV +1.6% · min -102
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
@@ -52,7 +52,7 @@ Bankroll $411.66 · 294-296-0 · logged this run 0 · open 8
 
 ## Data gaps
 
-- no line posted yet (30): Toccoa Falls Eagles @ Gardner-Webb Runnin' Bulldogs, Great Lakes Christian Crusaders @ Western Michigan Broncos, Virginia Lynchburg Dragons @ Norfolk State Spartans, Delaware Valley Aggies @ La Salle Explorers, Immaculata Mighty Macs @ Bucknell Bison, Northwest Indian RedHawks @ Idaho Vandals, Chicago State Cougars @ South Dakota Coyotes, Mercyhurst Lakers @ St. Bonaventure Bonnies, Franklin Pierce Ravens @ Delaware State Hornets, Rhode Island Rams @ Northeastern Huskies, Stonehill Skyhawks @ Massachusetts Minutemen, Ball State Cardinals @ Miami (OH) RedHawks, Kuyper Cougars @ Purdue Fort Wayne Mastodons, Wright State Raiders @ Temple Owls, Maryland Eastern Shore Hawks @ Hampton Pirates …
+- no line posted yet (30): Toccoa Falls Eagles @ Gardner-Webb Runnin' Bulldogs, Great Lakes Christian Crusaders @ Western Michigan Broncos, Virginia Lynchburg Dragons @ Norfolk State Spartans, Delaware Valley Aggies @ La Salle Explorers, Immaculata Mighty Macs @ Bucknell Bison, Northwest Indian RedHawks @ Idaho Vandals, Chicago State Cougars @ South Dakota Coyotes, Mercyhurst Lakers @ St. Bonaventure Bonnies, Franklin Pierce Ravens @ Delaware State Hornets, Rhode Island Rams @ Northeastern Huskies, Stonehill Skyhawks @ Massachusetts Minutemen, Kuyper Cougars @ Purdue Fort Wayne Mastodons, Maryland Eastern Shore Hawks @ Hampton Pirates, Tarleton State Texans @ Florida Gulf Coast Eagles, Radford Highlanders @ UNC Wilmington Seahawks …
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
