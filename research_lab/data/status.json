@@ -20,7 +20,7 @@
   "title": "\ud83e\uddea Research Lab (PAPER) 12/17"
  },
  "last_run": {
-  "at": "2026-12-18T15:47:50.810979Z",
+  "at": "2026-12-18T16:03:57.786775Z",
   "best_price": {
    "compared": 0,
    "new_picks": 0,
@@ -28,21 +28,21 @@
   },
   "bet_queue": {
    "alerted": 0,
-   "candidates": 8,
+   "candidates": 14,
    "eligible_lanes": 14,
    "queued": 0,
    "settled": 0
   },
   "book_errors": 0,
   "coles_plays": {
-   "app_props": 15720,
+   "app_props": 15576,
    "apps": {
     "PrizePicks": {
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.prizepicks.com/projections?per_page=2000&single_stat=true&game_mode=pickem",
      "props": null,
      "skipped": {
-      "event_type": 2350,
-      "not_standard": 33329
+      "event_type": 2390,
+      "not_standard": 33364
      },
      "tried": [
       "partner-api.prizepicks.com/projections: 200 but 0 usable",
@@ -52,13 +52,13 @@
     },
     "Sleeper": {
      "error": null,
-     "props": 4145,
+     "props": 4141,
      "tried": null,
      "url": null
     },
     "Underdog": {
      "error": null,
-     "props": 11575,
+     "props": 11435,
      "tried": [
       "api.underdogfantasy.com/beta/v7/over_under_lines: 404",
       "api.underdogfantasy.com/beta/v6/over_under_lines: 426"
@@ -76,17 +76,17 @@
    },
    "closest": [
     "Underdog Oso Ighodaro Under 5.5 Points -115 vs fair -115 (+0.2%)",
+    "Sleeper Donovan Mitchell Under 23.5 Points -141 vs fair -133 (-2.5%)",
     "Sleeper Leo Carlsson Under 0.5 Goals -476 vs fair -406 (-2.9%)",
     "Sleeper Thomas Chabot Under 0.5 Assists -213 vs fair -194 (-2.9%)",
     "Sleeper Juraj Slafkovsky Under 0.5 Goals -417 vs fair -359 (-3.0%)",
+    "Sleeper Fred VanVleet Under 5.5 Assists -182 vs fair -166 (-3.2%)",
     "Sleeper Owen Tippett Under 0.5 Goals -417 vs fair -352 (-3.4%)",
-    "Sleeper Bobby McMann Under 0.5 Goals -526 vs fair -423 (-3.8%)",
-    "Sleeper Sam Rinzel Under 1.5 Shots On Goal -128 vs fair -117 (-4.1%)",
-    "Underdog Giannis Antetokounmpo Over 26.5 Points -137 vs fair -124 (-4.1%)"
+    "Sleeper Sam Rinzel Under 1.5 Shots On Goal -127 vs fair -117 (-3.5%)"
    ],
    "clv_tracked": 0,
    "edges": 0,
-   "matched": 1014,
+   "matched": 1671,
    "new_plays": 0,
    "pushed": 0,
    "settled": 0,
@@ -94,6 +94,7 @@
   },
   "data_failures": [],
   "ev": {
+   "book_offers": 563,
    "books": {
     "credits_today": 6,
     "daily_credits": 6,
@@ -104,11 +105,13 @@
     "taken_at": "2026-12-18T09:03:21.039006Z"
    },
    "errors": [],
-   "games": 0,
-   "picks": 0
+   "games": 91,
+   "kalshi_offers": 122,
+   "picks": 608,
+   "polymarket_offers": 98
   },
   "maker_candidates": {
-   "candidates": 0,
+   "candidates": 232,
    "sharp_agrees": 0
   },
   "my_bets": {
@@ -124,52 +127,66 @@
    "settled": 0
   },
   "odds_fam_board": {
-   "arbs_possible": 0,
+   "arbs_possible": 582,
    "bets_graded": 0,
    "clv_scored": 0,
-   "props": 1192,
-   "rows": 1192
+   "props": 1872,
+   "rows": 2480
   },
   "paper_only": true,
   "pinnacle": {
    "budget": 90,
    "errors": [],
-   "fetched": [],
-   "kalshi_markets": 0,
-   "matched": 0,
-   "note": "no Pinnacle fetch due this round",
-   "pinnacle_games": 0,
-   "requests_today": 40,
-   "samples": [],
-   "skipped": [
-    "football: next in 15 min",
-    "basketball: next in 0 min",
-    "hockey: next in 106 min",
-    "baseball: next in 0 min",
-    "soccer: next in 90 min",
-    "tennis: next in 90 min"
+   "fetched": [
+    "football",
+    "basketball",
+    "baseball"
    ],
-   "unmatched": {}
+   "kalshi_markets": 2541,
+   "matched": 335,
+   "ncaaf_lines_saved": 38,
+   "pinnacle_games": 97,
+   "requests_today": 43,
+   "samples": [
+    "no_moneyline: UConn vs Florida Atlantic: Florida Atlantic wins",
+    "no_moneyline: UConn vs Florida Atlantic: UConn wins",
+    "no_pinnacle_match: Appalachian St. vs Middle Tennessee: Middle Tennessee wins",
+    "no_pinnacle_match: Appalachian St. vs Middle Tennessee: Appalachian St. wins",
+    "no_pinnacle_match: Liberty vs New Mexico: New Mexico wins",
+    "no_pinnacle_match: Liberty vs New Mexico: Liberty wins",
+    "no_pinnacle_match: Minnesota vs UCF: UCF wins",
+    "no_pinnacle_match: Minnesota vs UCF: Minnesota wins"
+   ],
+   "skipped": [
+    "hockey: next in 90 min",
+    "soccer: next in 74 min",
+    "tennis: next in 74 min"
+   ],
+   "unmatched": {
+    "no_moneyline": 2,
+    "no_pinnacle_match": 1172,
+    "pinnacle_line_not_offered": 1032
+   }
   },
   "prop_board": {
-   "new_plays": 0,
-   "props": 0,
+   "new_plays": 4,
+   "props": 539,
    "pushed": 0,
    "settled": 0
   },
   "reconciled": true,
   "sharp_bets": 0,
   "sharp_plays": {
-   "games": 0,
-   "new_plays": 0,
-   "pushed": 0,
+   "games": 52,
+   "new_plays": 6,
+   "pushed": 6,
    "settled": 0
   },
   "sleeper": {
    "edges": 0,
    "errors": [],
-   "lines": 3253,
-   "matched_props": 185,
+   "lines": 3271,
+   "matched_props": 472,
    "unmatched_stats": [
     "anytime_touchdowns",
     "assists",
@@ -225,36 +242,36 @@
   "strategies": {
    "EV_FINDER_v2": {
     "filled": 0,
-    "no_fill": 0,
+    "no_fill": 1,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 6,
     "reconcile_problems": [],
-    "rejected": 0,
-    "scanned": 0,
+    "rejected": 5,
+    "scanned": 608,
     "settle": {
-     "marked": 33,
+     "marked": 32,
      "pending": 34,
      "settled": 0
     }
    },
    "EV_FINDER_v3": {
     "filled": 0,
-    "no_fill": 0,
+    "no_fill": 1,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 2,
     "reconcile_problems": [],
-    "rejected": 0,
-    "scanned": 0,
+    "rejected": 1,
+    "scanned": 608,
     "settle": {
-     "marked": 26,
+     "marked": 25,
      "pending": 26,
      "settled": 0
     }
    }
   }
  },
- "last_success": "2026-12-18T15:47:50.810979Z",
+ "last_success": "2026-12-18T16:03:57.786775Z",
  "report_sent": "20261031"
 }
