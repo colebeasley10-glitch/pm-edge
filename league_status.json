@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-18T09:30:46.760057Z",
+ "ran_at": "2026-12-18T09:45:50.527835Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -23,11 +23,11 @@
    "benched": true,
    "shadow": [
     {
-     "ticker": "KXISRPLGAME-26DEC19HTAHAI-HTA",
-     "side": "NO",
-     "ask": 0.3,
-     "fair": 0.88,
-     "edge": 0.5652
+     "ticker": "KXMLBBGAME-26DEC180410LEOFUT-LEO",
+     "side": "YES",
+     "ask": 0.01,
+     "fair": 0.255,
+     "edge": 0.2443
     },
     {
      "ticker": "KXNCAAHGAME-26DEC19DARUVM-DAR",
@@ -40,11 +40,15 @@
    "shadow_opened": 0,
    "diag": {
     "poly_events": 600,
-    "poly_games": 210,
-    "kalshi_events": 1533,
-    "matched": 157,
-    "priced": 285,
+    "poly_games": 206,
+    "kalshi_events": 1528,
+    "matched": 155,
+    "priced": 279,
     "best_gaps": [
+     [
+      0.245,
+      "KXMLBBGAME-26DEC180410LEOFUT-LEO"
+     ],
      [
       0.015,
       "KXVALORANTGAME-26DEC181400GMBBL-BBL"
@@ -63,19 +67,15 @@
      ],
      [
       0.01,
+      "KXNCAAMBGAME-26DEC18CSUNEV-NEV"
+     ],
+     [
+      0.01,
       "KXNCAAFGAME-26DEC21APPMTU-APP"
      ],
      [
-      0.005,
-      "KXVALORANTGAME-26DEC190000RRQNS-RRQ"
-     ],
-     [
-      0.005,
-      "KXVALORANTGAME-26DEC180500AURFUT-AUR"
-     ],
-     [
-      0.005,
-      "KXSWISSLEAGUEGAME-26DEC19FCBFCZ-FCZ"
+      0.01,
+      "KXCS2GAME-26DEC180630PRETCF-PRE"
      ]
     ]
    }
@@ -87,10 +87,13 @@
   },
   "sharp": {
    "picks_found": 4,
-   "opened": 4,
-   "skipped": {},
+   "opened": 1,
+   "skipped": {
+    "same_game": 2,
+    "already_holding": 1
+   },
    "diag": {
-    "skipped_settles_late": 1
+    "skipped_settles_late": 0
    }
   },
   "crypto": {
@@ -103,8 +106,8 @@
    "diag": {
     "markets_priced": 0,
     "vol": {
-     "BTC-USD": 0.00731600277145018,
-     "ETH-USD": 0.008459137321289837
+     "BTC-USD": 0.007324922175995029,
+     "ETH-USD": 0.008470355489440536
     },
     "best": []
    }
@@ -117,7 +120,7 @@
   "0": "20261027"
  },
  "update": {
-  "marked": 27,
+  "marked": 31,
   "settled": 0
  },
  "shadow_update": {
@@ -148,8 +151,8 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 8802,
-   "open": 32,
+   "picks": 8803,
+   "open": 33,
    "won": 4907,
    "lost": 3863,
    "pl": -2873.359999999911,
