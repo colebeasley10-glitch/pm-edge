@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-17
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-17T23:45:29+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-18T00:00:39+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -31,7 +31,7 @@ WHY: Model line Missouri State Bears +26.5 vs market +31.5 (+5.1 pts) from oppon
 LOGGED: 2026-12-17T21:30:35+00:00 · model ncaab_v1
 ```
 
-## Watch list (10) — positive EV but not a qualified bet
+## Watch list (9) — positive EV but not a qualified bet
 
 - East Carolina Pirates ML -112 (-112) · Campbell Fighting Camels at East Carolina Pirates · Fri 7:00 PM ET · EV +4.1% · min -115
 - South Dakota State Jackrabbits ML -152 (-152) · South Dakota State Jackrabbits at Eastern Kentucky Colonels · Fri 7:00 PM ET · EV +3.5% · min -154
@@ -42,11 +42,10 @@ LOGGED: 2026-12-17T21:30:35+00:00 · model ncaab_v1
 - Northern Colorado Bears ML +559 (+559) · Northern Colorado Bears at Charleston Cougars · Fri 7:00 PM ET · EV +0.8% · min +573
 - Oklahoma Sooners ML -10000 (-10000) · Jackson State Tigers at Oklahoma Sooners · Thu 9:00 PM ET · EV +0.3% · min -2704
 - Iowa Hawkeyes ML -10000 (-10000) · Bethune-Cookman Wildcats at Iowa Hawkeyes · Thu 9:00 PM ET · EV +0.3% · min -2681
-- Liberty Flames ML -3500 (-3500) · Coppin State Eagles at Liberty Flames · Thu 7:00 PM ET · EV +0.0% · min -1687
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $402.67 · 291-295-0 · logged this run 1 · open 8
+Bankroll $402.67 · 291-295-0 · logged this run 0 · open 8
 
 ## Data gaps
 
