@@ -20,7 +20,7 @@
   "title": "\ud83e\uddea Research Lab (PAPER) 12/17"
  },
  "last_run": {
-  "at": "2026-12-18T13:14:02.731802Z",
+  "at": "2026-12-18T13:18:26.977301Z",
   "best_price": {
    "compared": 0,
    "new_picks": 0,
@@ -35,14 +35,14 @@
   },
   "book_errors": 0,
   "coles_plays": {
-   "app_props": 14997,
+   "app_props": 15000,
    "apps": {
     "PrizePicks": {
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.prizepicks.com/projections?per_page=2000&single_stat=true&game_mode=pickem",
      "props": null,
      "skipped": {
-      "event_type": 2097,
-      "not_standard": 32468
+      "event_type": 2100,
+      "not_standard": 32502
      },
      "tried": [
       "partner-api.prizepicks.com/projections: 200 but 0 usable",
@@ -52,7 +52,7 @@
     },
     "Sleeper": {
      "error": null,
-     "props": 4009,
+     "props": 4012,
      "tried": null,
      "url": null
     },
@@ -76,9 +76,9 @@
    },
    "closest": [
     "Sleeper Maxime Raynaud Under 9.5 Points -109 vs fair -102 (-3.2%)",
-    "Sleeper Khaman Maluach Under 8.5 Points -112 vs fair -101 (-5.1%)",
     "Sleeper Josh Giddey Over 11.5 Points -120 vs fair -105 (-6.5%)",
     "Underdog Mikel Brown Under 16.5 Points -137 vs fair -117 (-6.6%)",
+    "Sleeper Kevin Durant Under 21.5 Points -139 vs fair -118 (-6.8%)",
     "Underdog Giannis Antetokounmpo Over 26.5 Points -137 vs fair -116 (-6.8%)",
     "Sleeper Luka Doncic Under 32.5 Points -128 vs fair -110 (-6.8%)",
     "Underdog Julian Champagnie Under 10.5 Points -137 vs fair -116 (-7.0%)",
@@ -94,6 +94,7 @@
   },
   "data_failures": [],
   "ev": {
+   "book_offers": 437,
    "books": {
     "credits_today": 6,
     "daily_credits": 6,
@@ -104,11 +105,13 @@
     "taken_at": "2026-12-18T09:03:21.039006Z"
    },
    "errors": [],
-   "games": 0,
-   "picks": 0
+   "games": 53,
+   "kalshi_offers": 98,
+   "picks": 394,
+   "polymarket_offers": 42
   },
   "maker_candidates": {
-   "candidates": 0,
+   "candidates": 72,
    "sharp_agrees": 0
   },
   "my_bets": {
@@ -124,43 +127,56 @@
    "settled": 0
   },
   "odds_fam_board": {
-   "arbs_possible": 0,
+   "arbs_possible": 386,
    "bets_graded": 0,
    "clv_scored": 0,
    "props": 286,
-   "rows": 286
+   "rows": 680
   },
   "paper_only": true,
   "pinnacle": {
    "budget": 90,
    "errors": [],
-   "fetched": [],
-   "kalshi_markets": 0,
-   "matched": 0,
-   "note": "no Pinnacle fetch due this round",
-   "pinnacle_games": 0,
-   "requests_today": 31,
-   "samples": [],
-   "skipped": [
-    "football: next in 4 min",
-    "basketball: next in 19 min",
-    "hockey: next in 19 min",
-    "baseball: next in 33 min",
-    "soccer: next in 64 min",
-    "tennis: next in 244 min"
+   "fetched": [
+    "football"
    ],
-   "unmatched": {}
+   "kalshi_markets": 1723,
+   "matched": 242,
+   "ncaaf_lines_saved": 39,
+   "pinnacle_games": 53,
+   "requests_today": 32,
+   "samples": [
+    "no_pinnacle_match: Appalachian St. vs Middle Tennessee: Middle Tennessee wins",
+    "no_pinnacle_match: Appalachian St. vs Middle Tennessee: Appalachian St. wins",
+    "no_pinnacle_match: Liberty vs New Mexico: New Mexico wins",
+    "no_pinnacle_match: Liberty vs New Mexico: Liberty wins",
+    "no_pinnacle_match: Minnesota vs UCF: UCF wins",
+    "no_pinnacle_match: Minnesota vs UCF: Minnesota wins",
+    "no_pinnacle_match: Houston vs Oregon: Oregon wins",
+    "no_pinnacle_match: Houston vs Oregon: Houston wins"
+   ],
+   "skipped": [
+    "basketball: next in 14 min",
+    "hockey: next in 14 min",
+    "baseball: next in 29 min",
+    "soccer: next in 59 min",
+    "tennis: next in 239 min"
+   ],
+   "unmatched": {
+    "no_pinnacle_match": 800,
+    "pinnacle_line_not_offered": 681
+   }
   },
   "prop_board": {
    "new_plays": 0,
-   "props": 0,
+   "props": 22,
    "pushed": 0,
    "settled": 0
   },
   "reconciled": true,
   "sharp_bets": 0,
   "sharp_plays": {
-   "games": 0,
+   "games": 9,
    "new_plays": 0,
    "pushed": 0,
    "settled": 0
@@ -168,7 +184,7 @@
   "sleeper": {
    "edges": 0,
    "errors": [],
-   "lines": 3221,
+   "lines": 3225,
    "matched_props": 139,
    "unmatched_stats": [
     "anytime_touchdowns",
@@ -228,10 +244,10 @@
     "no_fill": 0,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 2,
     "reconcile_problems": [],
-    "rejected": 0,
-    "scanned": 0,
+    "rejected": 2,
+    "scanned": 394,
     "settle": {
      "marked": 33,
      "pending": 34,
@@ -246,7 +262,7 @@
     "qualified": 0,
     "reconcile_problems": [],
     "rejected": 0,
-    "scanned": 0,
+    "scanned": 394,
     "settle": {
      "marked": 26,
      "pending": 26,
@@ -255,6 +271,6 @@
    }
   }
  },
- "last_success": "2026-12-18T13:14:02.731802Z",
+ "last_success": "2026-12-18T13:18:26.977301Z",
  "report_sent": "20261031"
 }
