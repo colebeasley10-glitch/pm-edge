@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-17
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-18T01:45:23+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-18T02:00:31+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -31,7 +31,7 @@ WHY: Model line Missouri State Bears +26.5 vs market +31.5 (+5.1 pts) from oppon
 LOGGED: 2026-12-17T21:30:35+00:00 · model ncaab_v1
 ```
 
-## Watch list (8) — positive EV but not a qualified bet
+## Watch list (6) — positive EV but not a qualified bet
 
 - East Carolina Pirates ML -112 (-112) · Campbell Fighting Camels at East Carolina Pirates · Fri 7:00 PM ET · EV +4.1% · min -115
 - South Dakota State Jackrabbits ML -152 (-152) · South Dakota State Jackrabbits at Eastern Kentucky Colonels · Fri 7:00 PM ET · EV +3.5% · min -154
@@ -39,16 +39,14 @@ LOGGED: 2026-12-17T21:30:35+00:00 · model ncaab_v1
 - OVER 153.5 (-105) · New Mexico Lobos at UC Irvine Anteaters · Fri 10:00 PM ET · EV +1.6% · min -102
 - Davidson Wildcats -4.5 (-103) · Drake Bulldogs at Davidson Wildcats · Fri 7:00 PM ET · EV +1.5% · min -102
 - Northern Colorado Bears ML +559 (+559) · Northern Colorado Bears at Charleston Cougars · Fri 7:00 PM ET · EV +0.8% · min +573
-- Oklahoma Sooners ML -10000 (-10000) · Jackson State Tigers at Oklahoma Sooners · Thu 9:00 PM ET · EV +0.3% · min -2704
-- Iowa Hawkeyes ML -10000 (-10000) · Bethune-Cookman Wildcats at Iowa Hawkeyes · Thu 9:00 PM ET · EV +0.3% · min -2681
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $402.67 · 291-295-0 · logged this run 0 · open 8
+Bankroll $407.39 · 292-295-0 · logged this run 0 · open 7
 
 ## Data gaps
 
-- no line posted yet (18): Seattle Pacific Falcons @ Eastern Washington Eagles, Penn State Shenango Nittany Lions @ Youngstown State Penguins, Champion Christian Tigers @ Arkansas-Pine Bluff Golden Lions, Piedmont Lions @ Charleston Southern Buccaneers, Toccoa Falls Eagles @ Gardner-Webb Runnin' Bulldogs, New Haven Chargers @ Stony Brook Seawolves, Binghamton Bearcats @ Niagara Purple Eagles, Great Lakes Christian Crusaders @ Western Michigan Broncos, Virginia Lynchburg Dragons @ Norfolk State Spartans, Delaware Valley Aggies @ La Salle Explorers, Immaculata Mighty Macs @ Bucknell Bison, Le Moyne Dolphins @ Saint Peter's Peacocks, Fairleigh Dickinson Knights @ Loyola Maryland Greyhounds, South Carolina State Bulldogs @ Wichita State Shockers, Mississippi Valley State Delta Devils @ Tulane Green Wave …
-- possession data coverage: 0.99
+- no line posted yet (17): Penn State Shenango Nittany Lions @ Youngstown State Penguins, Champion Christian Tigers @ Arkansas-Pine Bluff Golden Lions, Piedmont Lions @ Charleston Southern Buccaneers, Toccoa Falls Eagles @ Gardner-Webb Runnin' Bulldogs, New Haven Chargers @ Stony Brook Seawolves, Binghamton Bearcats @ Niagara Purple Eagles, Great Lakes Christian Crusaders @ Western Michigan Broncos, Virginia Lynchburg Dragons @ Norfolk State Spartans, Delaware Valley Aggies @ La Salle Explorers, Immaculata Mighty Macs @ Bucknell Bison, Le Moyne Dolphins @ Saint Peter's Peacocks, Fairleigh Dickinson Knights @ Loyola Maryland Greyhounds, South Carolina State Bulldogs @ Wichita State Shockers, Mississippi Valley State Delta Devils @ Tulane Green Wave, Alabama State Hornets @ Air Force Falcons …
+- possession data coverage: 0.989
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
