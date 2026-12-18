@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-18
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-18T16:00:36+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-18T16:15:36+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -31,10 +31,11 @@ WHY: Model line Missouri State Bears +26.5 vs market +31.5 (+5.1 pts) from oppon
 LOGGED: 2026-12-17T21:30:35+00:00 · model ncaab_v1
 ```
 
-## Watch list (11) — positive EV but not a qualified bet
+## Watch list (12) — positive EV but not a qualified bet
 
 - Grand Canyon Lopes ML +472 (+472) · Grand Canyon Lopes at Florida Gators · Fri 6:00 PM ET · EV +8.9% · min +441
 - East Carolina Pirates ML -112 (-112) · Campbell Fighting Camels at East Carolina Pirates · Fri 7:00 PM ET · EV +4.1% · min -115
+- South Carolina Gamecocks ML +171 (+171) · South Carolina Gamecocks at Maryland Terrapins · Sat 1:00 PM ET · EV +3.6% · min +169
 - South Dakota State Jackrabbits ML -152 (-152) · South Dakota State Jackrabbits at Eastern Kentucky Colonels · Fri 7:00 PM ET · EV +3.5% · min -154
 - Gonzaga Bulldogs ML +131 (+131) · Gonzaga Bulldogs at Michigan State Spartans · Sat 5:00 PM ET · EV +2.4% · min +132
 - Campbell Fighting Camels -1.5 (+105) · Campbell Fighting Camels at East Carolina Pirates · Fri 7:00 PM ET · EV +2.2% · min +105
