@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-19
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-19T23:30:33+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-19T23:45:38+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -86,11 +86,11 @@ LOGGED: 2026-12-19T22:15:26+00:00 · model ncaab_v1
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $419.46 · 302-302-0 · logged this run 0 · open 8
+Bankroll $419.46 · 302-302-0 · logged this run 5 · open 13
 
 ## Data gaps
 
-- no line posted yet (29): Montreat Cavaliers @ Elon Phoenix, La Sierra Golden Eagles @ Cal State Northridge Matadors, Central Penn Knights @ Mount St. Mary's Mountaineers, Siena Saints @ Colgate Raiders, Army Black Knights @ Rutgers Scarlet Knights, New Haven Chargers @ Boston College Eagles, Boston University Terriers @ UMass Lowell River Hawks, Manhattan Jaspers @ New Hampshire Wildcats, Delaware Blue Hens @ Bryant Bulldogs, Lehigh Mountain Hawks @ Florida International Panthers, Niagara Purple Eagles @ Duquesne Dukes, Idaho State Bengals @ North Dakota State Bison, Bethany (WV) Bison @ Youngstown State Penguins, Vermont Catamounts @ Robert Morris Colonials, Sacred Heart Pioneers @ Dartmouth Big Green …
-- possession data coverage: 0.981
+- no line posted yet (17): Montreat Cavaliers @ Elon Phoenix, La Sierra Golden Eagles @ Cal State Northridge Matadors, Central Penn Knights @ Mount St. Mary's Mountaineers, Lehigh Mountain Hawks @ Florida International Panthers, Niagara Purple Eagles @ Duquesne Dukes, Idaho State Bengals @ North Dakota State Bison, Bethany (WV) Bison @ Youngstown State Penguins, Sacred Heart Pioneers @ Dartmouth Big Green, Central Connecticut Blue Devils @ Fordham Rams, UT Southern Firehawks @ Middle Tennessee Blue Raiders, Southern Jaguars @ California Golden Bears, Jackson State Tigers @ Saint Louis Billikens, Marist Red Foxes @ Tennessee Volunteers, Regis University REGIS UNIVERSITY @ Northern Colorado Bears, Bethune-Cookman Wildcats @ North Texas Mean Green …
+- possession data coverage: 0.982
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
