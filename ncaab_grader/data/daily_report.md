@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-19
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-19T10:15:29+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-19T10:30:32+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -75,7 +75,7 @@ WHY: Model line Towson Tigers +2.5 vs market +5.5 (+3.0 pts) from opponent-adjus
 LOGGED: 2026-12-18T23:05:51+00:00 · model ncaab_v1
 ```
 
-## Watch list (32) — positive EV but not a qualified bet
+## Watch list (33) — positive EV but not a qualified bet
 
 - Eastern Illinois Panthers ML +850 (+850) · Eastern Illinois Panthers at Northern Illinois Huskies · Sat 3:00 PM ET · EV +6.6% · min +818
 - Dayton Flyers ML -108 (-108) · Dayton Flyers at Liberty Flames · Sat 6:00 PM ET · EV +6.4% · min -116
@@ -87,8 +87,8 @@ LOGGED: 2026-12-18T23:05:51+00:00 · model ncaab_v1
 - Wright State Raiders ML -117 (-117) · Wright State Raiders at Temple Owls · Sat 2:00 PM ET · EV +2.7% · min -116
 - BYU Cougars ML -200 (-200) · BYU Cougars at San Diego State Aztecs · Sat 10:00 PM ET · EV +2.4% · min -197
 - Gonzaga Bulldogs ML +131 (+131) · Gonzaga Bulldogs at Michigan State Spartans · Sat 5:00 PM ET · EV +2.4% · min +132
+- Lafayette Leopards ML +820 (+820) · Lafayette Leopards at Penn State Nittany Lions · Sat 2:30 PM ET · EV +2.3% · min +827
 - OVER 139.5 (-105) · Dayton Flyers at Liberty Flames · Sat 6:00 PM ET · EV +1.8% · min -102
-- OVER 156.5 (-105) · Wofford Terriers at Samford Bulldogs · Sat 5:00 PM ET · EV +1.8% · min -102
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
