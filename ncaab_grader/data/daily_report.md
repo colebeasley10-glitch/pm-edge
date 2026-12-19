@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-19
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-19T05:45:29+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-19T06:00:33+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -75,7 +75,7 @@ WHY: Model line Towson Tigers +2.5 vs market +5.5 (+3.0 pts) from opponent-adjus
 LOGGED: 2026-12-18T23:05:51+00:00 · model ncaab_v1
 ```
 
-## Watch list (30) — positive EV but not a qualified bet
+## Watch list (32) — positive EV but not a qualified bet
 
 - Eastern Illinois Panthers ML +850 (+850) · Eastern Illinois Panthers at Northern Illinois Huskies · Sat 3:00 PM ET · EV +6.6% · min +818
 - Dayton Flyers ML -108 (-108) · Dayton Flyers at Liberty Flames · Sat 6:00 PM ET · EV +6.4% · min -116
