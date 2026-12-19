@@ -1,35 +1,13 @@
 # NCAA Basketball Model — daily report 2026-12-19
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-19T21:15:25+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-19T21:30:31+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
 **Paper bankroll:** $516.89 (start $500, at risk $15.00) · ¼-Kelly comparison $527.89
 **Season to date (BET tier):** 32-28-0 · flat P/L $+16.89 (+5.8% on risk) · ¼-Kelly P/L $+27.89 · beat close 38%
 
-## Qualified bets (2)
-
-```
-GAME: Virginia Tech Hokies at UCF Knights (neutral)
-TIPOFF: Sat 4:30 PM ET
-
-SPORTSBOOK LINE: Virginia Tech Hokies -1.5 (-108)
-MODEL LINE: Virginia Tech Hokies -6
-PROJECTED SCORE: Virginia Tech Hokies 83 - UCF Knights 77
-
-MODEL COVER PROBABILITY: 54.4%
-BREAK-EVEN PROBABILITY: 51.92%
-EXPECTED ROI: +4.9%
-
-RECOMMENDATION: Virginia Tech Hokies -1.5
-MINIMUM ACCEPTABLE PRICE: -115
-SUGGESTED STAKE: $5.00 flat (1% of the $500 start) · ¼-Kelly comparison $6.57
-CONFIDENCE/UNCERTAINTY: STANDARD — ratings driven by this season's games; calibrated win prob 54.4% (backtest-shrunk toward the market)
-FLAGS: neutral site; injuries/lineups not modeled — check before betting
-
-WHY: Model line Virginia Tech Hokies -6 vs market -1.5 (+4.4 pts) from opponent-adjusted efficiency and venue.
-LOGGED: 2026-12-18T23:05:51+00:00 · model ncaab_v1
-```
+## Qualified bets (1)
 
 ```
 GAME: Clemson Tigers at Cincinnati Bearcats (neutral)
@@ -53,7 +31,7 @@ WHY: Model line Cincinnati Bearcats -10.5 vs market -7.5 (+2.9 pts) from opponen
 LOGGED: 2026-12-18T23:05:51+00:00 · model ncaab_v1
 ```
 
-## Watch list (14) — positive EV but not a qualified bet
+## Watch list (12) — positive EV but not a qualified bet
 
 - Dayton Flyers ML -108 (-108) · Dayton Flyers at Liberty Flames · Sat 6:00 PM ET · EV +6.4% · min -116
 - Dayton Flyers -1.5 (+109) · Dayton Flyers at Liberty Flames · Sat 6:00 PM ET · EV +4.2% · min +104
@@ -65,8 +43,8 @@ LOGGED: 2026-12-18T23:05:51+00:00 · model ncaab_v1
 - OVER 147.5 (-105) · NC State Wolfpack at Ole Miss Rebels · Sat 7:00 PM ET · EV +1.7% · min -102
 - Utah State Aggies -12.5 (-103) · Utah State Aggies at Tulsa Golden Hurricane · Sat 8:30 PM ET · EV +1.7% · min -102
 - BYU Cougars -4.5 (-111) · BYU Cougars at San Diego State Aztecs · Sat 10:00 PM ET · EV +1.4% · min -110
-- Fresno State Bulldogs ML -286 (-286) · Sacramento State Hornets at Fresno State Bulldogs · Sat 4:30 PM ET · EV +1.2% · min -268
 - DePaul Blue Demons ML +561 (+561) · DePaul Blue Demons at St. John's Red Storm · Sat 8:30 PM ET · EV +0.6% · min +577
+- Loyola Marymount Lions ML -296 (-296) · Cal State Bakersfield Roadrunners at Loyola Marymount Lions · Sat 9:00 PM ET · EV +0.3% · min -267
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
