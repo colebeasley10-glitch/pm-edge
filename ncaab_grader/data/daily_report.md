@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-18
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-19T03:15:27+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-19T03:30:33+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -97,6 +97,6 @@ Bankroll $411.47 · 295-297-0 · logged this run 0 · open 12
 ## Data gaps
 
 - no line posted yet (6): Franklin Pierce Ravens @ Delaware State Hornets, Kuyper Cougars @ Purdue Fort Wayne Mastodons, Champion Christian Tigers @ UT Martin Skyhawks, St. Joseph's Brooklyn Bears @ Yale Bulldogs, Montreat Cavaliers @ Elon Phoenix, La Sierra Golden Eagles @ Cal State Northridge Matadors
-- possession data coverage: 0.984
+- possession data coverage: 0.985
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
