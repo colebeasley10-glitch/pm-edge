@@ -1,11 +1,11 @@
 # NCAA Basketball Model — daily report 2026-12-19
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-19T23:00:36+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-19T23:15:30+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
-**Paper bankroll:** $516.89 (start $500, at risk $25.00) · ¼-Kelly comparison $527.89
-**Season to date (BET tier):** 32-28-0 · flat P/L $+16.89 (+5.8% on risk) · ¼-Kelly P/L $+27.89 · beat close 38%
+**Paper bankroll:** $521.56 (start $500, at risk $20.00) · ¼-Kelly comparison $531.27
+**Season to date (BET tier):** 33-28-0 · flat P/L $+21.56 (+7.2% on risk) · ¼-Kelly P/L $+31.27 · beat close 38%
 
 ## Qualified bets (3)
 
@@ -86,11 +86,11 @@ LOGGED: 2026-12-19T22:15:26+00:00 · model ncaab_v1
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $414.96 · 301-302-0 · logged this run 0 · open 9
+Bankroll $419.46 · 302-302-0 · logged this run 0 · open 8
 
 ## Data gaps
 
 - no line posted yet (29): Montreat Cavaliers @ Elon Phoenix, La Sierra Golden Eagles @ Cal State Northridge Matadors, Central Penn Knights @ Mount St. Mary's Mountaineers, Siena Saints @ Colgate Raiders, Army Black Knights @ Rutgers Scarlet Knights, New Haven Chargers @ Boston College Eagles, Boston University Terriers @ UMass Lowell River Hawks, Manhattan Jaspers @ New Hampshire Wildcats, Delaware Blue Hens @ Bryant Bulldogs, Lehigh Mountain Hawks @ Florida International Panthers, Niagara Purple Eagles @ Duquesne Dukes, Idaho State Bengals @ North Dakota State Bison, Bethany (WV) Bison @ Youngstown State Penguins, Vermont Catamounts @ Robert Morris Colonials, Sacred Heart Pioneers @ Dartmouth Big Green …
-- possession data coverage: 0.984
+- possession data coverage: 0.98
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
