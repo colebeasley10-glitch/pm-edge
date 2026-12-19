@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-19T14:30:52.934151Z",
+ "ran_at": "2026-12-19T14:45:41.328600Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -79,27 +79,27 @@
      "edge": 0.1888
     },
     {
-     "ticker": "KXNCAAWBGAME-26DEC19UWGAWFLA-UWGA",
-     "side": "NO",
+     "ticker": "KXNCAAWBGAME-26DEC19UWGAWFLA-WFLA",
+     "side": "YES",
      "ask": 0.2,
      "fair": 0.345,
      "edge": 0.1338
     },
     {
-     "ticker": "KXNCAAWBGAME-26DEC19UNOHCU-HCU",
+     "ticker": "KXNCAAWBGAME-26DEC19UWGAWFLA-UWGA",
      "side": "NO",
-     "ask": 0.12,
-     "fair": 0.26,
-     "edge": 0.1325
+     "ask": 0.2,
+     "fair": 0.345,
+     "edge": 0.1338
     }
    ],
-   "shadow_opened": 1,
+   "shadow_opened": 0,
    "diag": {
     "poly_events": 600,
-    "poly_games": 212,
-    "kalshi_events": 1325,
-    "matched": 146,
-    "priced": 285,
+    "poly_games": 185,
+    "kalshi_events": 1321,
+    "matched": 121,
+    "priced": 233,
     "best_gaps": [
      [
       0.465,
@@ -118,20 +118,20 @@
       "KXNCAAWBGAME-26DEC19LTAPP-APP"
      ],
      [
-      0.135,
+      0.145,
       "KXNCAAWBGAME-26DEC19UWGAWFLA-WFLA"
      ],
      [
-      0.13,
+      0.14,
       "KXNCAAWBGAME-26DEC19UNOHCU-UNO"
      ],
      [
-      0.025,
+      0.03,
       "KXNCAAWBGAME-26DEC19NICHIW-IW"
      ],
      [
-      0.015,
-      "KXLALIGA2GAME-26DEC19RSOCOR-COR"
+      0.02,
+      "KXVALORANTGAME-26DEC191730FNCSEN-FNC"
      ]
     ]
    }
@@ -142,11 +142,11 @@
    "skipped": {}
   },
   "sharp": {
-   "picks_found": 1,
-   "opened": 1,
+   "picks_found": 2,
+   "opened": 2,
    "skipped": {},
    "diag": {
-    "skipped_settles_late": 6
+    "skipped_settles_late": 1
    }
   },
   "crypto": {
@@ -158,63 +158,63 @@
     {
      "ticker": "KXBTCD-26DEC1917-T46499.99",
      "side": "NO",
-     "ask": 0.13,
-     "fair": 0.2661,
-     "edge": 0.128
+     "ask": 0.1,
+     "fair": 0.2318,
+     "edge": 0.1254
+    },
+    {
+     "ticker": "KXBTCD-26DEC1917-T46749.99",
+     "side": "NO",
+     "ask": 0.18,
+     "fair": 0.3067,
+     "edge": 0.1164
     },
     {
      "ticker": "KXBTCD-26DEC1917-T47999.99",
      "side": "YES",
-     "ask": 0.12,
-     "fair": 0.2415,
-     "edge": 0.114
+     "ask": 0.15,
+     "fair": 0.2688,
+     "edge": 0.1098
     },
     {
-     "ticker": "KXBTCD-26DEC1917-T47749.99",
+     "ticker": "KXBTCD-26DEC1917-T48249.99",
      "side": "YES",
-     "ask": 0.19,
-     "fair": 0.3144,
-     "edge": 0.1135
-    },
-    {
-     "ticker": "KXBTCD-26DEC1917-T46249.99",
-     "side": "NO",
-     "ask": 0.08,
-     "fair": 0.1977,
-     "edge": 0.1125
+     "ask": 0.09,
+     "fair": 0.2012,
+     "edge": 0.1054
     }
    ],
    "shadow_opened": 0,
    "diag": {
     "markets_priced": 120,
     "vol": {
-     "BTC-USD": 0.00700005510345403,
-     "ETH-USD": 0.00877391612746164
+     "BTC-USD": 0.006995127268498139,
+     "ETH-USD": 0.008773124326165156
     },
     "best": [
      [
-      -0.146,
+      -0.142,
       "KXBTCD-26DEC1917-T46499.99"
      ],
      [
-      -0.134,
+      -0.137,
       "KXBTCD-26DEC1917-T46749.99"
      ],
      [
-      -0.128,
+      0.119,
+      "KXBTCD-26DEC1917-T47999.99"
+     ],
+     [
+      -0.118,
       "KXBTCD-26DEC1917-T46249.99"
      ],
      [
-      0.124,
-      "KXBTCD-26DEC1917-T47749.99"
-     ],
-     [
-      -0.123,
+      -0.118,
       "KXETHD-26DEC1917-T1519.99"
      ],
      [
-      0.122,
-      "KXBTCD-26DEC1917-T47999.99"
+      0.111,
+      "KXBTCD-26DEC1917-T48249.99"
      ]
     ]
    }
@@ -228,10 +228,10 @@
  },
  "update": {
   "marked": 25,
-  "settled": 1
+  "settled": 0
  },
  "shadow_update": {
-  "marked": 5,
+  "marked": 6,
   "settled": 1
  },
  "live_sharp": {
@@ -258,16 +258,16 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 8999,
-   "open": 29,
+   "picks": 9001,
+   "open": 27,
    "won": 5029,
-   "lost": 3941,
-   "pl": -2839.569999999902,
-   "risked": 89889.15999999936,
-   "clv_sum": -4607.240000000001,
-   "clv_n": 8867,
-   "roi": -0.0315896822264211,
-   "clv": -0.5195940002255555
+   "lost": 3945,
+   "pl": -2879.4899999999016,
+   "risked": 89929.07999999936,
+   "clv_sum": -4815.740000000001,
+   "clv_n": 8871,
+   "roi": -0.03201956475035575,
+   "clv": -0.5428632623154098
   },
   {
    "strategy": "weather",
@@ -326,15 +326,15 @@
   {
    "strategy": "polymarket",
    "picks": 459,
-   "open": 7,
-   "won": 184,
+   "open": 6,
+   "won": 185,
    "lost": 268,
-   "pl": -313.21000000000015,
-   "risked": 4585.260000000002,
-   "clv_sum": 114.5,
-   "clv_n": 392,
-   "roi": -0.06830801306796125,
-   "clv": 0.29209183673469385
+   "pl": -304.2400000000001,
+   "risked": 4595.290000000002,
+   "clv_sum": 146.0,
+   "clv_n": 393,
+   "roi": -0.06620692056431694,
+   "clv": 0.37150127226463103
   },
   {
    "strategy": "weather",
