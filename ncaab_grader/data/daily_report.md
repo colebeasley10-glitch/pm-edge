@@ -1,35 +1,13 @@
 # NCAA Basketball Model — daily report 2026-12-18
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-19T02:15:38+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-19T02:30:31+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
 **Paper bankroll:** $512.30 (start $500, at risk $20.00) · ¼-Kelly comparison $520.60
 **Season to date (BET tier):** 31-28-0 · flat P/L $+12.30 (+4.3% on risk) · ¼-Kelly P/L $+20.60 · beat close 37%
 
-## Qualified bets (4)
-
-```
-GAME: Iowa State Cyclones at Missouri State Bears (neutral)
-TIPOFF: Fri 9:30 PM ET
-
-SPORTSBOOK LINE: Missouri State Bears +31.5 (-109)
-MODEL LINE: Missouri State Bears +26.5
-PROJECTED SCORE: Iowa State Cyclones 80 - Missouri State Bears 53
-
-MODEL COVER PROBABILITY: 55.2%
-BREAK-EVEN PROBABILITY: 52.15%
-EXPECTED ROI: +5.8%
-
-RECOMMENDATION: Missouri State Bears +31.5
-MINIMUM ACCEPTABLE PRICE: -118
-SUGGESTED STAKE: $5.00 flat (1% of the $500 start) · ¼-Kelly comparison $7.95
-CONFIDENCE/UNCERTAINTY: MEDIUM — ratings blend prior and this season's games; calibrated win prob 55.2% (backtest-shrunk toward the market)
-FLAGS: neutral site; injuries/lineups not modeled — check before betting
-
-WHY: Model line Missouri State Bears +26.5 vs market +31.5 (+5.1 pts) from opponent-adjusted efficiency and venue.
-LOGGED: 2026-12-17T21:30:35+00:00 · model ncaab_v1
-```
+## Qualified bets (3)
 
 ```
 GAME: Virginia Tech Hokies at UCF Knights (neutral)
@@ -114,11 +92,11 @@ LOGGED: 2026-12-18T23:05:51+00:00 · model ncaab_v1
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $411.47 · 295-297-0 · logged this run 1 · open 11
+Bankroll $411.47 · 295-297-0 · logged this run 0 · open 11
 
 ## Data gaps
 
 - no line posted yet (6): Franklin Pierce Ravens @ Delaware State Hornets, Kuyper Cougars @ Purdue Fort Wayne Mastodons, Champion Christian Tigers @ UT Martin Skyhawks, St. Joseph's Brooklyn Bears @ Yale Bulldogs, Montreat Cavaliers @ Elon Phoenix, La Sierra Golden Eagles @ Cal State Northridge Matadors
-- possession data coverage: 0.985
+- possession data coverage: 0.986
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
