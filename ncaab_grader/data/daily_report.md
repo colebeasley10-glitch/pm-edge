@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-18
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-19T02:45:28+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-19T03:00:38+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -75,28 +75,28 @@ WHY: Model line Towson Tigers +2.5 vs market +5.5 (+3.0 pts) from opponent-adjus
 LOGGED: 2026-12-18T23:05:51+00:00 · model ncaab_v1
 ```
 
-## Watch list (25) — positive EV but not a qualified bet
+## Watch list (28) — positive EV but not a qualified bet
 
+- Eastern Illinois Panthers ML +850 (+850) · Eastern Illinois Panthers at Northern Illinois Huskies · Sat 3:00 PM ET · EV +6.6% · min +818
 - Dayton Flyers ML -108 (-108) · Dayton Flyers at Liberty Flames · Sat 6:00 PM ET · EV +6.4% · min -116
 - Dayton Flyers -1.5 (+109) · Dayton Flyers at Liberty Flames · Sat 6:00 PM ET · EV +4.2% · min +104
 - South Carolina Gamecocks ML +171 (+171) · South Carolina Gamecocks at Maryland Terrapins · Sat 1:00 PM ET · EV +3.6% · min +169
 - George Washington Revolutionaries ML -265 (-265) · San Francisco Dons at George Washington Revolutionaries · Sat 6:00 PM ET · EV +3.0% · min -265
 - Kentucky Wildcats ML -116 (-116) · North Carolina Tar Heels at Kentucky Wildcats · Sat 2:30 PM ET · EV +2.8% · min -115
 - Wright State Raiders ML -117 (-117) · Wright State Raiders at Temple Owls · Sat 2:00 PM ET · EV +2.7% · min -116
+- BYU Cougars ML -200 (-200) · BYU Cougars at San Diego State Aztecs · Sat 10:00 PM ET · EV +2.4% · min -197
 - Gonzaga Bulldogs ML +131 (+131) · Gonzaga Bulldogs at Michigan State Spartans · Sat 5:00 PM ET · EV +2.4% · min +132
 - OVER 139.5 (-105) · Dayton Flyers at Liberty Flames · Sat 6:00 PM ET · EV +1.8% · min -102
 - OVER 156.5 (-105) · Wofford Terriers at Samford Bulldogs · Sat 5:00 PM ET · EV +1.8% · min -102
 - OVER 147.5 (-105) · NC State Wolfpack at Ole Miss Rebels · Sat 7:00 PM ET · EV +1.7% · min -102
-- OVER 140.5 (-105) · Eastern Michigan Eagles at Louisville Cardinals · Sat 1:30 PM ET · EV +1.7% · min -102
-- OVER 134.5 (-105) · Presbyterian Blue Hose at Navy Midshipmen · Sat 2:00 PM ET · EV +1.7% · min -102
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $411.47 · 295-297-0 · logged this run 0 · open 11
+Bankroll $411.47 · 295-297-0 · logged this run 1 · open 12
 
 ## Data gaps
 
 - no line posted yet (6): Franklin Pierce Ravens @ Delaware State Hornets, Kuyper Cougars @ Purdue Fort Wayne Mastodons, Champion Christian Tigers @ UT Martin Skyhawks, St. Joseph's Brooklyn Bears @ Yale Bulldogs, Montreat Cavaliers @ Elon Phoenix, La Sierra Golden Eagles @ Cal State Northridge Matadors
-- possession data coverage: 0.986
+- possession data coverage: 0.984
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
