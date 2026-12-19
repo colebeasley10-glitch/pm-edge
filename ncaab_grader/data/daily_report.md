@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-19
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-19T19:45:26+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-19T20:00:35+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -75,9 +75,8 @@ WHY: Model line Towson Tigers +2.5 vs market +5.5 (+3.0 pts) from opponent-adjus
 LOGGED: 2026-12-18T23:05:51+00:00 · model ncaab_v1
 ```
 
-## Watch list (18) — positive EV but not a qualified bet
+## Watch list (15) — positive EV but not a qualified bet
 
-- Eastern Illinois Panthers ML +850 (+850) · Eastern Illinois Panthers at Northern Illinois Huskies · Sat 3:00 PM ET · EV +6.6% · min +818
 - Dayton Flyers ML -108 (-108) · Dayton Flyers at Liberty Flames · Sat 6:00 PM ET · EV +6.4% · min -116
 - Dayton Flyers -1.5 (+109) · Dayton Flyers at Liberty Flames · Sat 6:00 PM ET · EV +4.2% · min +104
 - George Washington Revolutionaries ML -265 (-265) · San Francisco Dons at George Washington Revolutionaries · Sat 6:00 PM ET · EV +3.0% · min -265
@@ -87,8 +86,9 @@ LOGGED: 2026-12-18T23:05:51+00:00 · model ncaab_v1
 - OVER 156.5 (-105) · Wofford Terriers at Samford Bulldogs · Sat 5:00 PM ET · EV +1.8% · min -102
 - OVER 147.5 (-105) · NC State Wolfpack at Ole Miss Rebels · Sat 7:00 PM ET · EV +1.7% · min -102
 - Utah State Aggies -12.5 (-103) · Utah State Aggies at Tulsa Golden Hurricane · Sat 8:30 PM ET · EV +1.7% · min -102
-- OVER 145.5 (-105) · Bellarmine Knights at Austin Peay Governors · Sat 3:00 PM ET · EV +1.6% · min -102
 - BYU Cougars -4.5 (-111) · BYU Cougars at San Diego State Aztecs · Sat 10:00 PM ET · EV +1.4% · min -110
+- Fresno State Bulldogs ML -286 (-286) · Sacramento State Hornets at Fresno State Bulldogs · Sat 4:30 PM ET · EV +1.2% · min -268
+- DePaul Blue Demons ML +561 (+561) · DePaul Blue Demons at St. John's Red Storm · Sat 8:30 PM ET · EV +0.6% · min +577
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
@@ -96,7 +96,7 @@ Bankroll $420.93 · 298-298-0 · logged this run 0 · open 16
 
 ## Data gaps
 
-- no line posted yet (30): Champion Christian Tigers @ UT Martin Skyhawks, St. Joseph's Brooklyn Bears @ Yale Bulldogs, Montreat Cavaliers @ Elon Phoenix, La Sierra Golden Eagles @ Cal State Northridge Matadors, Central Penn Knights @ Mount St. Mary's Mountaineers, Siena Saints @ Colgate Raiders, Army Black Knights @ Rutgers Scarlet Knights, New Haven Chargers @ Boston College Eagles, Houston Cougars @ Florida State Seminoles, Boston University Terriers @ UMass Lowell River Hawks, Manhattan Jaspers @ New Hampshire Wildcats, Delaware Blue Hens @ Bryant Bulldogs, Northwestern Wildcats @ Oklahoma State Cowboys, Lehigh Mountain Hawks @ Florida International Panthers, Niagara Purple Eagles @ Duquesne Dukes …
+- no line posted yet (30): St. Joseph's Brooklyn Bears @ Yale Bulldogs, Montreat Cavaliers @ Elon Phoenix, La Sierra Golden Eagles @ Cal State Northridge Matadors, Central Penn Knights @ Mount St. Mary's Mountaineers, Siena Saints @ Colgate Raiders, Army Black Knights @ Rutgers Scarlet Knights, New Haven Chargers @ Boston College Eagles, Houston Cougars @ Florida State Seminoles, Boston University Terriers @ UMass Lowell River Hawks, Manhattan Jaspers @ New Hampshire Wildcats, Delaware Blue Hens @ Bryant Bulldogs, Northwestern Wildcats @ Oklahoma State Cowboys, Lehigh Mountain Hawks @ Florida International Panthers, Niagara Purple Eagles @ Duquesne Dukes, Idaho State Bengals @ North Dakota State Bison …
 - possession data coverage: 0.988
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
