@@ -1,26 +1,26 @@
 {
  "day_stats": {
   "data_failures": 0,
-  "day": "20261218",
+  "day": "20261219",
   "structural_filled": 0,
   "structural_qualified": 0
  },
  "last_report_preview": {
   "lines": [
    "PM EDGE STRATEGY RESEARCH LAB \u2014 2026-12-18 (PAPER)",
-   "Existing Sharp (paper): 4994-3916, \u2212$2818.18, ROI -3.2%",
+   "Existing Sharp (paper): 4994-3917, \u2212$2827.85, ROI -3.2%",
    "Today's Plays: 178-111, \u2212$40.49, ROI -1.4%",
    "Today's Plays (-200 to +150): 151-119, +$122.83, ROI +4.5%",
    "Structural: 0 quote-level opportunities, 0 fully executable today",
-   "New paper trades today: 9 \u00b7 fees $0.00 \u00b7 open exposure $510.00",
+   "New paper trades today: 9 \u00b7 fees $0.00 \u00b7 open exposure $530.00",
    "Top rejections: already_holding_market 144, already_holding_event 54, daily_exposure_cap 32",
-   "Data: 0 failed fetches today; sportsbook snapshot stale",
+   "Data: 0 failed fetches today; sportsbook snapshot ok",
    "Records reconciled: yes"
   ],
   "title": "\ud83e\uddea Research Lab (PAPER) 12/18"
  },
  "last_run": {
-  "at": "2026-12-19T04:48:34.571533Z",
+  "at": "2026-12-19T05:03:38.420001Z",
   "best_price": {
    "compared": 0,
    "new_picks": 0,
@@ -28,21 +28,21 @@
   },
   "bet_queue": {
    "alerted": 0,
-   "candidates": 0,
+   "candidates": 4,
    "eligible_lanes": 14,
-   "queued": 0,
+   "queued": 3,
    "settled": 0
   },
   "book_errors": 0,
   "coles_plays": {
-   "app_props": 12129,
+   "app_props": 12440,
    "apps": {
     "PrizePicks": {
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.prizepicks.com/projections?per_page=2000&single_stat=true&game_mode=pickem",
      "props": null,
      "skipped": {
-      "event_type": 1314,
-      "not_standard": 33785
+      "event_type": 1290,
+      "not_standard": 34590
      },
      "tried": [
       "partner-api.prizepicks.com/projections: 200 but 0 usable",
@@ -52,13 +52,13 @@
     },
     "Sleeper": {
      "error": null,
-     "props": 2209,
+     "props": 2289,
      "tried": null,
      "url": null
     },
     "Underdog": {
      "error": null,
-     "props": 9920,
+     "props": 10151,
      "tried": [
       "api.underdogfantasy.com/beta/v7/over_under_lines: 404",
       "api.underdogfantasy.com/beta/v6/over_under_lines: 426"
@@ -79,8 +79,8 @@
     "Sleeper Josh Allen Under 30.5 Pass Attempts -128 vs fair -117 (-4.0%)",
     "Sleeper Caleb Williams Under 21.5 Pass Completions -130 vs fair -116 (-5.1%)",
     "Underdog Zach Ertz Under 9.5 Receiving Yards -137 vs fair -120 (-5.4%)",
-    "Sleeper Rome Odunze Under 4.5 Receptions -145 vs fair -125 (-6.0%)",
     "Sleeper Caleb Williams Over 3.5 Rush Attempts -130 vs fair -113 (-6.0%)",
+    "Sleeper Rome Odunze Under 4.5 Receptions -145 vs fair -124 (-6.3%)",
     "Underdog Josh Allen Under 30.5 Pass Attempts -137 vs fair -117 (-6.5%)",
     "Sleeper James Cook Under 18.5 Rush Attempts -132 vs fair -113 (-6.6%)"
    ],
@@ -94,21 +94,23 @@
   },
   "data_failures": [],
   "ev": {
+   "book_offers": 478,
    "books": {
-    "credits_today": 6,
+    "credits_today": 3,
     "daily_credits": 6,
     "errors": [],
-    "fresh": false,
-    "remaining": "89",
-    "skipped": "lab odds budget used or account nearly empty",
-    "taken_at": "2026-12-18T09:03:21.039006Z"
+    "fresh": true,
+    "remaining": "76",
+    "taken_at": "2026-12-19T05:03:38.420001Z"
    },
    "errors": [],
-   "games": 0,
-   "picks": 0
+   "games": 110,
+   "kalshi_offers": 116,
+   "picks": 594,
+   "polymarket_offers": 112
   },
   "maker_candidates": {
-   "candidates": 0,
+   "candidates": 176,
    "sharp_agrees": 0
   },
   "my_bets": {
@@ -119,55 +121,68 @@
   "odds_fam": {
    "bets_settled": 0,
    "pushed": 0,
-   "sent": 0,
+   "sent": 2,
    "settled": 0
   },
   "odds_fam_board": {
-   "arbs_possible": 0,
+   "arbs_possible": 544,
    "bets_graded": 0,
    "clv_scored": 0,
    "props": 216,
-   "rows": 216
+   "rows": 810
   },
   "paper_only": true,
   "pinnacle": {
    "budget": 90,
    "errors": [],
-   "fetched": [],
-   "kalshi_markets": 0,
-   "matched": 0,
-   "note": "no Pinnacle fetch due this round",
-   "pinnacle_games": 0,
-   "requests_today": 90,
-   "samples": [],
-   "skipped": [
-    "football: daily budget used",
-    "basketball: daily budget used",
-    "hockey: daily budget used",
-    "baseball: daily budget used",
-    "soccer: daily budget used",
-    "tennis: daily budget used"
+   "fetched": [
+    "football",
+    "basketball",
+    "hockey"
    ],
-   "unmatched": {}
+   "kalshi_markets": 2408,
+   "matched": 303,
+   "ncaaf_lines_saved": 36,
+   "pinnacle_games": 113,
+   "requests_today": 3,
+   "samples": [
+    "no_pinnacle_match: Appalachian St. vs Middle Tennessee: Middle Tennessee wins",
+    "no_pinnacle_match: Appalachian St. vs Middle Tennessee: Appalachian St. wins",
+    "no_pinnacle_match: Liberty vs New Mexico: New Mexico wins",
+    "no_pinnacle_match: Liberty vs New Mexico: Liberty wins",
+    "no_pinnacle_match: Minnesota vs UCF: UCF wins",
+    "no_pinnacle_match: Minnesota vs UCF: Minnesota wins",
+    "no_pinnacle_match: Houston vs Oregon: Oregon wins",
+    "no_pinnacle_match: Houston vs Oregon: Houston wins"
+   ],
+   "skipped": [
+    "baseball: next round",
+    "soccer: next round",
+    "tennis: next round"
+   ],
+   "unmatched": {
+    "no_pinnacle_match": 1398,
+    "pinnacle_line_not_offered": 707
+   }
   },
   "prop_board": {
    "new_plays": 0,
-   "props": 0,
+   "props": 108,
    "pushed": 0,
    "settled": 0
   },
   "reconciled": true,
   "sharp_bets": 0,
   "sharp_plays": {
-   "games": 0,
-   "new_plays": 0,
-   "pushed": 0,
+   "games": 68,
+   "new_plays": 2,
+   "pushed": 2,
    "settled": 0
   },
   "sleeper": {
    "edges": 0,
    "errors": [],
-   "lines": 1603,
+   "lines": 1620,
    "matched_props": 83,
    "unmatched_stats": [
     "anytime_touchdowns",
@@ -176,6 +191,7 @@
     "extra_point_made",
     "fantasy_points",
     "field_goal_made",
+    "first_qtr_points",
     "first_qtr_rebounds",
     "first_touchdown",
     "interceptions",
@@ -204,24 +220,24 @@
    ]
   },
   "snapshot": {
-   "empty": true,
-   "fresh_rows": 0,
+   "empty": false,
+   "fresh_rows": 70,
    "missing": false,
    "path": "pm_edge_candidate_ledger.csv",
-   "rows": 2974,
-   "stale": true,
-   "tickers": 0
+   "rows": 3077,
+   "stale": false,
+   "tickers": 35
   },
   "strategies": {
    "EV_FINDER_v2": {
-    "filled": 0,
-    "no_fill": 0,
+    "filled": 2,
+    "no_fill": 1,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 14,
     "reconcile_problems": [],
-    "rejected": 0,
-    "scanned": 0,
+    "rejected": 11,
+    "scanned": 594,
     "settle": {
      "marked": 28,
      "pending": 29,
@@ -233,10 +249,10 @@
     "no_fill": 0,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 4,
     "reconcile_problems": [],
-    "rejected": 0,
-    "scanned": 0,
+    "rejected": 4,
+    "scanned": 594,
     "settle": {
      "marked": 22,
      "pending": 22,
@@ -245,6 +261,6 @@
    }
   }
  },
- "last_success": "2026-12-19T04:48:34.571533Z",
+ "last_success": "2026-12-19T05:03:38.420001Z",
  "report_sent": "20261031"
 }
