@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-18
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-18T23:45:31+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-19T00:00:48+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -97,28 +97,28 @@ WHY: Model line Towson Tigers +2.5 vs market +5.5 (+3.0 pts) from opponent-adjus
 LOGGED: 2026-12-18T23:05:51+00:00 · model ncaab_v1
 ```
 
-## Watch list (27) — positive EV but not a qualified bet
+## Watch list (21) — positive EV but not a qualified bet
 
 - Dayton Flyers ML -108 (-108) · Dayton Flyers at Liberty Flames · Sat 6:00 PM ET · EV +6.4% · min -116
 - Dayton Flyers -1.5 (+109) · Dayton Flyers at Liberty Flames · Sat 6:00 PM ET · EV +4.2% · min +104
-- East Carolina Pirates ML -112 (-112) · Campbell Fighting Camels at East Carolina Pirates · Fri 7:00 PM ET · EV +4.1% · min -115
 - South Carolina Gamecocks ML +171 (+171) · South Carolina Gamecocks at Maryland Terrapins · Sat 1:00 PM ET · EV +3.6% · min +169
-- South Dakota State Jackrabbits ML -152 (-152) · South Dakota State Jackrabbits at Eastern Kentucky Colonels · Fri 7:00 PM ET · EV +3.5% · min -154
 - George Washington Revolutionaries ML -265 (-265) · San Francisco Dons at George Washington Revolutionaries · Sat 6:00 PM ET · EV +3.0% · min -265
 - Kentucky Wildcats ML -116 (-116) · North Carolina Tar Heels at Kentucky Wildcats · Sat 2:30 PM ET · EV +2.8% · min -115
 - Wright State Raiders ML -117 (-117) · Wright State Raiders at Temple Owls · Sat 2:00 PM ET · EV +2.7% · min -116
 - Gonzaga Bulldogs ML +131 (+131) · Gonzaga Bulldogs at Michigan State Spartans · Sat 5:00 PM ET · EV +2.4% · min +132
-- Campbell Fighting Camels -1.5 (+105) · Campbell Fighting Camels at East Carolina Pirates · Fri 7:00 PM ET · EV +2.2% · min +105
 - OVER 139.5 (-105) · Dayton Flyers at Liberty Flames · Sat 6:00 PM ET · EV +1.8% · min -102
 - OVER 156.5 (-105) · Wofford Terriers at Samford Bulldogs · Sat 5:00 PM ET · EV +1.8% · min -102
+- OVER 147.5 (-105) · NC State Wolfpack at Ole Miss Rebels · Sat 7:00 PM ET · EV +1.7% · min -102
+- OVER 140.5 (-105) · Eastern Michigan Eagles at Louisville Cardinals · Sat 1:30 PM ET · EV +1.7% · min -102
+- OVER 145.5 (-105) · Mississippi Valley State Delta Devils at Tulane Green Wave · Fri 7:30 PM ET · EV +1.7% · min -102
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $411.66 · 294-296-0 · logged this run 0 · open 10
+Bankroll $411.66 · 294-296-0 · logged this run 1 · open 11
 
 ## Data gaps
 
-- no line posted yet (30): Great Lakes Christian Crusaders @ Western Michigan Broncos, Virginia Lynchburg Dragons @ Norfolk State Spartans, Delaware Valley Aggies @ La Salle Explorers, Immaculata Mighty Macs @ Bucknell Bison, Northwest Indian RedHawks @ Idaho Vandals, Chicago State Cougars @ South Dakota Coyotes, Franklin Pierce Ravens @ Delaware State Hornets, Stonehill Skyhawks @ Massachusetts Minutemen, Kuyper Cougars @ Purdue Fort Wayne Mastodons, Maryland Eastern Shore Hawks @ Hampton Pirates, Tarleton State Texans @ Florida Gulf Coast Eagles, Radford Highlanders @ UNC Wilmington Seahawks, Presbyterian Blue Hose @ Navy Midshipmen, Coppin State Eagles @ Saint Joseph's Hawks, Abilene Christian Wildcats @ Stetson Hatters …
-- possession data coverage: 0.99
+- no line posted yet (30): Northwest Indian RedHawks @ Idaho Vandals, Chicago State Cougars @ South Dakota Coyotes, Franklin Pierce Ravens @ Delaware State Hornets, Stonehill Skyhawks @ Massachusetts Minutemen, Kuyper Cougars @ Purdue Fort Wayne Mastodons, Maryland Eastern Shore Hawks @ Hampton Pirates, Tarleton State Texans @ Florida Gulf Coast Eagles, Radford Highlanders @ UNC Wilmington Seahawks, Presbyterian Blue Hose @ Navy Midshipmen, Coppin State Eagles @ Saint Joseph's Hawks, Abilene Christian Wildcats @ Stetson Hatters, West Florida Argonauts @ West Georgia Wolves, Texas Southern Tigers @ Texas State Bobcats, Lafayette Leopards @ Penn State Nittany Lions, Champion Christian Tigers @ UT Martin Skyhawks …
+- possession data coverage: 0.989
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
