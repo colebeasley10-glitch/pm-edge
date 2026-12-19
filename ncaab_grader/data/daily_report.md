@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-18
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-19T01:45:29+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-19T02:00:35+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -118,7 +118,7 @@ Bankroll $406.66 · 294-297-0 · logged this run 0 · open 11
 
 ## Data gaps
 
-- no line posted yet (29): Northwest Indian RedHawks @ Idaho Vandals, Franklin Pierce Ravens @ Delaware State Hornets, Kuyper Cougars @ Purdue Fort Wayne Mastodons, Maryland Eastern Shore Hawks @ Hampton Pirates, Tarleton State Texans @ Florida Gulf Coast Eagles, Coppin State Eagles @ Saint Joseph's Hawks, West Florida Argonauts @ West Georgia Wolves, Texas Southern Tigers @ Texas State Bobcats, Lafayette Leopards @ Penn State Nittany Lions, Champion Christian Tigers @ UT Martin Skyhawks, Morgan State Bears @ Longwood Lancers, Bellarmine Knights @ Austin Peay Governors, Alabama A&M Bulldogs @ Tennessee State Tigers, St. Joseph's Brooklyn Bears @ Yale Bulldogs, UAlbany Great Danes @ Drexel Dragons …
-- possession data coverage: 0.988
+- no line posted yet (28): Franklin Pierce Ravens @ Delaware State Hornets, Kuyper Cougars @ Purdue Fort Wayne Mastodons, Maryland Eastern Shore Hawks @ Hampton Pirates, Tarleton State Texans @ Florida Gulf Coast Eagles, Coppin State Eagles @ Saint Joseph's Hawks, West Florida Argonauts @ West Georgia Wolves, Texas Southern Tigers @ Texas State Bobcats, Lafayette Leopards @ Penn State Nittany Lions, Champion Christian Tigers @ UT Martin Skyhawks, Morgan State Bears @ Longwood Lancers, Bellarmine Knights @ Austin Peay Governors, Alabama A&M Bulldogs @ Tennessee State Tigers, St. Joseph's Brooklyn Bears @ Yale Bulldogs, UAlbany Great Danes @ Drexel Dragons, Queens University Royals @ North Alabama Lions …
+- possession data coverage: 0.989
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
