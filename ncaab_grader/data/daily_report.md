@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-19
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-19T14:45:31+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-19T15:00:32+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -92,11 +92,11 @@ LOGGED: 2026-12-18T23:05:51+00:00 · model ncaab_v1
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $420.93 · 298-298-0 · logged this run 0 · open 12
+Bankroll $420.93 · 298-298-0 · logged this run 1 · open 13
 
 ## Data gaps
 
-- no line posted yet (28): Franklin Pierce Ravens @ Delaware State Hornets, Kuyper Cougars @ Purdue Fort Wayne Mastodons, Champion Christian Tigers @ UT Martin Skyhawks, St. Joseph's Brooklyn Bears @ Yale Bulldogs, Montreat Cavaliers @ Elon Phoenix, La Sierra Golden Eagles @ Cal State Northridge Matadors, Central Penn Knights @ Mount St. Mary's Mountaineers, Siena Saints @ Colgate Raiders, Army Black Knights @ Rutgers Scarlet Knights, New Haven Chargers @ Boston College Eagles, Houston Cougars @ Florida State Seminoles, Boston University Terriers @ UMass Lowell River Hawks, Manhattan Jaspers @ New Hampshire Wildcats, Delaware Blue Hens @ Bryant Bulldogs, Northwestern Wildcats @ Oklahoma State Cowboys …
+- no line posted yet (30): Franklin Pierce Ravens @ Delaware State Hornets, Kuyper Cougars @ Purdue Fort Wayne Mastodons, Champion Christian Tigers @ UT Martin Skyhawks, St. Joseph's Brooklyn Bears @ Yale Bulldogs, Montreat Cavaliers @ Elon Phoenix, La Sierra Golden Eagles @ Cal State Northridge Matadors, Central Penn Knights @ Mount St. Mary's Mountaineers, Siena Saints @ Colgate Raiders, Army Black Knights @ Rutgers Scarlet Knights, New Haven Chargers @ Boston College Eagles, Houston Cougars @ Florida State Seminoles, Boston University Terriers @ UMass Lowell River Hawks, Manhattan Jaspers @ New Hampshire Wildcats, Delaware Blue Hens @ Bryant Bulldogs, Northwestern Wildcats @ Oklahoma State Cowboys …
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
