@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-19
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-19T21:45:34+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-19T22:00:34+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -31,15 +31,13 @@ WHY: Model line Cincinnati Bearcats -10.5 vs market -7.5 (+2.9 pts) from opponen
 LOGGED: 2026-12-18T23:05:51+00:00 · model ncaab_v1
 ```
 
-## Watch list (12) — positive EV but not a qualified bet
+## Watch list (10) — positive EV but not a qualified bet
 
 - Dayton Flyers ML -108 (-108) · Dayton Flyers at Liberty Flames · Sat 6:00 PM ET · EV +6.4% · min -116
 - Dayton Flyers -1.5 (+109) · Dayton Flyers at Liberty Flames · Sat 6:00 PM ET · EV +4.2% · min +104
 - George Washington Revolutionaries ML -265 (-265) · San Francisco Dons at George Washington Revolutionaries · Sat 6:00 PM ET · EV +3.0% · min -265
 - BYU Cougars ML -200 (-200) · BYU Cougars at San Diego State Aztecs · Sat 10:00 PM ET · EV +2.4% · min -197
-- Gonzaga Bulldogs ML +131 (+131) · Gonzaga Bulldogs at Michigan State Spartans · Sat 5:00 PM ET · EV +2.4% · min +132
 - OVER 139.5 (-105) · Dayton Flyers at Liberty Flames · Sat 6:00 PM ET · EV +1.8% · min -102
-- OVER 156.5 (-105) · Wofford Terriers at Samford Bulldogs · Sat 5:00 PM ET · EV +1.8% · min -102
 - OVER 147.5 (-105) · NC State Wolfpack at Ole Miss Rebels · Sat 7:00 PM ET · EV +1.7% · min -102
 - Utah State Aggies -12.5 (-103) · Utah State Aggies at Tulsa Golden Hurricane · Sat 8:30 PM ET · EV +1.7% · min -102
 - BYU Cougars -4.5 (-111) · BYU Cougars at San Diego State Aztecs · Sat 10:00 PM ET · EV +1.4% · min -110
@@ -53,6 +51,6 @@ Bankroll $410.24 · 300-302-0 · logged this run 0 · open 10
 ## Data gaps
 
 - no line posted yet (30): Montreat Cavaliers @ Elon Phoenix, La Sierra Golden Eagles @ Cal State Northridge Matadors, Central Penn Knights @ Mount St. Mary's Mountaineers, Siena Saints @ Colgate Raiders, Army Black Knights @ Rutgers Scarlet Knights, New Haven Chargers @ Boston College Eagles, Houston Cougars @ Florida State Seminoles, Boston University Terriers @ UMass Lowell River Hawks, Manhattan Jaspers @ New Hampshire Wildcats, Delaware Blue Hens @ Bryant Bulldogs, Northwestern Wildcats @ Oklahoma State Cowboys, Lehigh Mountain Hawks @ Florida International Panthers, Niagara Purple Eagles @ Duquesne Dukes, Idaho State Bengals @ North Dakota State Bison, Bethany (WV) Bison @ Youngstown State Penguins …
-- possession data coverage: 0.98
+- possession data coverage: 0.983
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
