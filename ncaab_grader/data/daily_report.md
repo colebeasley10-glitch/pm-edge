@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-19
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-19T23:15:30+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-19T23:30:33+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -91,6 +91,6 @@ Bankroll $419.46 · 302-302-0 · logged this run 0 · open 8
 ## Data gaps
 
 - no line posted yet (29): Montreat Cavaliers @ Elon Phoenix, La Sierra Golden Eagles @ Cal State Northridge Matadors, Central Penn Knights @ Mount St. Mary's Mountaineers, Siena Saints @ Colgate Raiders, Army Black Knights @ Rutgers Scarlet Knights, New Haven Chargers @ Boston College Eagles, Boston University Terriers @ UMass Lowell River Hawks, Manhattan Jaspers @ New Hampshire Wildcats, Delaware Blue Hens @ Bryant Bulldogs, Lehigh Mountain Hawks @ Florida International Panthers, Niagara Purple Eagles @ Duquesne Dukes, Idaho State Bengals @ North Dakota State Bison, Bethany (WV) Bison @ Youngstown State Penguins, Vermont Catamounts @ Robert Morris Colonials, Sacred Heart Pioneers @ Dartmouth Big Green …
-- possession data coverage: 0.98
+- possession data coverage: 0.981
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
