@@ -1,11 +1,11 @@
 # NCAA Basketball Model — daily report 2026-12-19
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-20T04:15:30+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-20T04:30:31+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
-**Paper bankroll:** $516.56 (start $500, at risk $15.00) · ¼-Kelly comparison $524.70
-**Season to date (BET tier):** 33-29-0 · flat P/L $+16.56 (+5.5% on risk) · ¼-Kelly P/L $+24.70 · beat close 39%
+**Paper bankroll:** $521.28 (start $500, at risk $10.00) · ¼-Kelly comparison $528.25
+**Season to date (BET tier):** 34-29-0 · flat P/L $+21.28 (+6.9% on risk) · ¼-Kelly P/L $+28.25 · beat close 38%
 
 ## Qualified bets (2)
 
@@ -63,11 +63,11 @@ LOGGED: 2026-12-19T22:15:26+00:00 · model ncaab_v1
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $419.39 · 305-305-0 · logged this run 0 · open 10
+Bankroll $419.39 · 305-305-0 · logged this run 1 · open 11
 
 ## Data gaps
 
 - no line posted yet (4): Central Penn Knights @ Mount St. Mary's Mountaineers, Bethany (WV) Bison @ Youngstown State Penguins, UT Southern Firehawks @ Middle Tennessee Blue Raiders, Regis University REGIS UNIVERSITY @ Northern Colorado Bears
-- possession data coverage: 0.987
+- possession data coverage: 0.986
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
