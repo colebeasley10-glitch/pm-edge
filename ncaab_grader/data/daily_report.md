@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-20
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-20T20:30:33+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-20T20:45:36+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -75,20 +75,22 @@ WHY: Model line Iowa Hawkeyes -1 vs market +2.5 (+3.7 pts) from opponent-adjuste
 LOGGED: 2026-12-20T20:00:36+00:00 · model ncaab_v1
 ```
 
-## Watch list (4) — positive EV but not a qualified bet
+## Watch list (6) — positive EV but not a qualified bet
 
 - Iowa Hawkeyes ML +132 (+132) · Alabama Crimson Tide at Iowa Hawkeyes · Mon 7:00 PM ET · EV +4.5% · min +129
 - Omaha Mavericks ML +348 (+348) · Omaha Mavericks at Kent State Golden Flashes · Sun 7:00 PM ET · EV +2.9% · min +348
 - UC Irvine Anteaters ML -116 (-116) · UC Irvine Anteaters at Hawai'i Rainbow Warriors · Sun 10:00 PM ET · EV +2.8% · min -115
+- OVER 144.5 (-105) · Jacksonville State Gamecocks at Wichita State Shockers · Mon 7:00 PM ET · EV +1.7% · min -102
 - OVER 136.5 (-105) · Tulsa Golden Hurricane at San Francisco Dons · Mon 4:00 PM ET · EV +1.6% · min -102
+- OVER 136.5 (-105) · Bradley Braves at Northern Iowa Panthers · Mon 7:00 PM ET · EV +1.6% · min -102
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $409.20 · 306-308-0 · logged this run 0 · open 13
+Bankroll $404.20 · 306-309-0 · logged this run 2 · open 14
 
 ## Data gaps
 
 - no line posted yet (30): Regis University REGIS UNIVERSITY @ Northern Colorado Bears, UMass Boston Beacons @ Massachusetts Minutemen, Carolina University Bruins @ UNC Greensboro Spartans, Toccoa Falls Eagles @ Winthrop Eagles, LSU New Orleans Privateers @ Incarnate Word Cardinals, South Carolina Upstate Spartans @ Miami Hurricanes, William Carey Crusaders @ Troy Trojans, Arlington Baptist Patriots @ UT Arlington Mavericks, Kentucky Christian Knights @ Morehead State Eagles, North Florida Ospreys @ Texas A&M Aggies, Trinity College of Jacksonville Eagles @ Florida International Panthers, App State Mountaineers @ Grambling Tigers, Merrimack Warriors @ Maine Black Bears, IU Columbus Crimson Pride @ Bellarmine Knights, Le Moyne Dolphins @ Notre Dame Fighting Irish …
-- possession data coverage: 0.987
+- possession data coverage: 0.986
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
