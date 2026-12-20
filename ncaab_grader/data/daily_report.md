@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-20
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-20T18:45:30+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-20T19:00:37+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -53,14 +53,12 @@ WHY: Model line Missouri Tigers +17 vs market +19.5 (+2.6 pts) from opponent-adj
 LOGGED: 2026-12-19T22:15:26+00:00 · model ncaab_v1
 ```
 
-## Watch list (6) — positive EV but not a qualified bet
+## Watch list (4) — positive EV but not a qualified bet
 
 - Omaha Mavericks ML +348 (+348) · Omaha Mavericks at Kent State Golden Flashes · Sun 7:00 PM ET · EV +2.9% · min +348
 - UC Irvine Anteaters ML -116 (-116) · UC Irvine Anteaters at Hawai'i Rainbow Warriors · Sun 10:00 PM ET · EV +2.8% · min -115
-- OVER 141.5 (-105) · Niagara Purple Eagles at Duquesne Dukes · Sun 2:00 PM ET · EV +1.8% · min -102
 - OVER 160.5 (-105) · Jackson State Tigers at Saint Louis Billikens · Sun 3:00 PM ET · EV +1.6% · min -102
 - Saint Louis Billikens ML -10000 (-10000) · Jackson State Tigers at Saint Louis Billikens · Sun 3:00 PM ET · EV +0.7% · min -3015
-- Georgia Bulldogs ML -10000 (-10000) · Gardner-Webb Runnin' Bulldogs at Georgia Bulldogs · Sun 2:00 PM ET · EV +0.6% · min -2927
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
@@ -68,7 +66,7 @@ Bankroll $414.39 · 305-306-0 · logged this run 0 · open 13
 
 ## Data gaps
 
-- no line posted yet (30): Bethany (WV) Bison @ Youngstown State Penguins, UT Southern Firehawks @ Middle Tennessee Blue Raiders, Regis University REGIS UNIVERSITY @ Northern Colorado Bears, UMass Boston Beacons @ Massachusetts Minutemen, Carolina University Bruins @ UNC Greensboro Spartans, Toccoa Falls Eagles @ Winthrop Eagles, LSU New Orleans Privateers @ Incarnate Word Cardinals, South Carolina Upstate Spartans @ Miami Hurricanes, William Carey Crusaders @ Troy Trojans, Arlington Baptist Patriots @ UT Arlington Mavericks, Kentucky Christian Knights @ Morehead State Eagles, North Florida Ospreys @ Texas A&M Aggies, Trinity College of Jacksonville Eagles @ Florida International Panthers, App State Mountaineers @ Grambling Tigers, Merrimack Warriors @ Maine Black Bears …
+- no line posted yet (30): UT Southern Firehawks @ Middle Tennessee Blue Raiders, Regis University REGIS UNIVERSITY @ Northern Colorado Bears, UMass Boston Beacons @ Massachusetts Minutemen, Carolina University Bruins @ UNC Greensboro Spartans, Toccoa Falls Eagles @ Winthrop Eagles, LSU New Orleans Privateers @ Incarnate Word Cardinals, South Carolina Upstate Spartans @ Miami Hurricanes, William Carey Crusaders @ Troy Trojans, Arlington Baptist Patriots @ UT Arlington Mavericks, Kentucky Christian Knights @ Morehead State Eagles, North Florida Ospreys @ Texas A&M Aggies, Trinity College of Jacksonville Eagles @ Florida International Panthers, App State Mountaineers @ Grambling Tigers, Merrimack Warriors @ Maine Black Bears, IU Columbus Crimson Pride @ Bellarmine Knights …
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
