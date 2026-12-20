@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-20
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-20T20:45:36+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-20T21:00:36+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -86,11 +86,11 @@ LOGGED: 2026-12-20T20:00:36+00:00 · model ncaab_v1
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $404.20 · 306-309-0 · logged this run 2 · open 14
+Bankroll $404.20 · 306-309-0 · logged this run 0 · open 14
 
 ## Data gaps
 
-- no line posted yet (30): Regis University REGIS UNIVERSITY @ Northern Colorado Bears, UMass Boston Beacons @ Massachusetts Minutemen, Carolina University Bruins @ UNC Greensboro Spartans, Toccoa Falls Eagles @ Winthrop Eagles, LSU New Orleans Privateers @ Incarnate Word Cardinals, South Carolina Upstate Spartans @ Miami Hurricanes, William Carey Crusaders @ Troy Trojans, Arlington Baptist Patriots @ UT Arlington Mavericks, Kentucky Christian Knights @ Morehead State Eagles, North Florida Ospreys @ Texas A&M Aggies, Trinity College of Jacksonville Eagles @ Florida International Panthers, App State Mountaineers @ Grambling Tigers, Merrimack Warriors @ Maine Black Bears, IU Columbus Crimson Pride @ Bellarmine Knights, Le Moyne Dolphins @ Notre Dame Fighting Irish …
-- possession data coverage: 0.986
+- no line posted yet (30): UMass Boston Beacons @ Massachusetts Minutemen, Carolina University Bruins @ UNC Greensboro Spartans, Toccoa Falls Eagles @ Winthrop Eagles, LSU New Orleans Privateers @ Incarnate Word Cardinals, South Carolina Upstate Spartans @ Miami Hurricanes, William Carey Crusaders @ Troy Trojans, Arlington Baptist Patriots @ UT Arlington Mavericks, Kentucky Christian Knights @ Morehead State Eagles, North Florida Ospreys @ Texas A&M Aggies, Trinity College of Jacksonville Eagles @ Florida International Panthers, App State Mountaineers @ Grambling Tigers, Merrimack Warriors @ Maine Black Bears, IU Columbus Crimson Pride @ Bellarmine Knights, Le Moyne Dolphins @ Notre Dame Fighting Irish, UNC Asheville Bulldogs @ UAB Blazers …
+- possession data coverage: 0.987
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
