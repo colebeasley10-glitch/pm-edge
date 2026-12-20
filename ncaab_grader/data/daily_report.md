@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-19
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-20T00:30:33+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-20T00:45:41+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -89,11 +89,11 @@ LOGGED: 2026-12-19T22:15:26+00:00 · model ncaab_v1
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $414.91 · 303-304-0 · logged this run 2 · open 12
+Bankroll $414.63 · 304-305-0 · logged this run 0 · open 10
 
 ## Data gaps
 
 - no line posted yet (5): La Sierra Golden Eagles @ Cal State Northridge Matadors, Central Penn Knights @ Mount St. Mary's Mountaineers, Bethany (WV) Bison @ Youngstown State Penguins, UT Southern Firehawks @ Middle Tennessee Blue Raiders, Regis University REGIS UNIVERSITY @ Northern Colorado Bears
-- possession data coverage: 0.981
+- possession data coverage: 0.979
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
