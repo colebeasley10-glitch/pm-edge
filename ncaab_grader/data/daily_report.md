@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-20
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-20T21:57:52+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-20T22:00:35+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -113,6 +113,6 @@ Bankroll $398.68 · 308-312-0 · logged this run 0 · open 11
 ## Data gaps
 
 - no line posted yet (30): UMass Boston Beacons @ Massachusetts Minutemen, Carolina University Bruins @ UNC Greensboro Spartans, Toccoa Falls Eagles @ Winthrop Eagles, LSU New Orleans Privateers @ Incarnate Word Cardinals, South Carolina Upstate Spartans @ Miami Hurricanes, William Carey Crusaders @ Troy Trojans, Arlington Baptist Patriots @ UT Arlington Mavericks, Kentucky Christian Knights @ Morehead State Eagles, North Florida Ospreys @ Texas A&M Aggies, Trinity College of Jacksonville Eagles @ Florida International Panthers, App State Mountaineers @ Grambling Tigers, Merrimack Warriors @ Maine Black Bears, IU Columbus Crimson Pride @ Bellarmine Knights, Le Moyne Dolphins @ Notre Dame Fighting Irish, UNC Asheville Bulldogs @ UAB Blazers …
-- possession data coverage: 0.984
+- possession data coverage: 0.986
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
