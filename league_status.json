@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-20T07:30:46.849506Z",
+ "ran_at": "2026-12-20T07:45:47.285132Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -15,7 +15,7 @@
    }
   },
   "polymarket": {
-   "picks_found": 2,
+   "picks_found": 3,
    "opened": 0,
    "skipped": {},
    "benched": true,
@@ -23,9 +23,9 @@
     {
      "ticker": "KXNCAAWBGAME-26DEC20TOWSCOOK-TOWS",
      "side": "NO",
-     "ask": 0.23,
-     "fair": 0.515,
-     "edge": 0.2724
+     "ask": 0.24,
+     "fair": 0.505,
+     "edge": 0.2521
     },
     {
      "ticker": "KXNCAAWBGAME-26DEC20TOWSCOOK-COOK",
@@ -33,47 +33,54 @@
      "ask": 0.23,
      "fair": 0.285,
      "edge": 0.0424
+    },
+    {
+     "ticker": "KXVALORANTGAME-26DEC200300QTDNS-QTD",
+     "side": "YES",
+     "ask": 0.29,
+     "fair": 0.32,
+     "edge": 0.0153
     }
    ],
-   "shadow_opened": 0,
+   "shadow_opened": 1,
    "diag": {
     "poly_events": 600,
-    "poly_games": 210,
-    "kalshi_events": 1065,
-    "matched": 155,
-    "priced": 278,
+    "poly_games": 209,
+    "kalshi_events": 1062,
+    "matched": 150,
+    "priced": 272,
     "best_gaps": [
      [
       0.055,
       "KXNCAAWBGAME-26DEC20TOWSCOOK-COOK"
      ],
      [
-      0.025,
-      "KXCS2GAME-26DEC200400GLTPHA-GLT"
+      0.03,
+      "KXVALORANTGAME-26DEC200300QTDNS-QTD"
      ],
      [
-      0.015,
-      "KXVALORANTGAME-26DEC200300QTDNS-QTD"
+      0.025,
+      "KXCS2GAME-26DEC200400GLTPHA-GLT"
      ],
      [
       0.01,
       "KXNCAAFGAME-26DEC23UTSAAFA-AFA"
      ],
      [
-      0.01,
+      0.009,
       "KXCOUPEDEFRANCEGAME-26DEC20RIVBC1FASM-RIVBC1F"
      ],
      [
       0.005,
-      "KXVALORANTGAME-26DEC200300SPEMEA-SPE"
+      "KXSWISSLEAGUEGAME-26DEC20VADLUG-LUG"
      ],
      [
       0.005,
-      "KXVALORANTGAME-26DEC200300SPEMEA-MEA"
+      "KXSUPERLIGGAME-26DEC20GENCOR-GEN"
      ],
      [
       0.005,
-      "KXTFF1LIGGAME-26DEC20IASSIV-SIV"
+      "KXNCAAMBGAME-26DEC20NKUHARV-NKU"
      ]
     ]
    }
@@ -84,10 +91,11 @@
    "skipped": {}
   },
   "sharp": {
-   "picks_found": 0,
-   "opened": 0,
-   "skipped": {},
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='external-api.kalshi.com', port=443): Max retries exceeded with url: /trade-api/v2/markets/trades?limit=1000&min_ts=1797749146 (Caused by ConnectTimeoutError(<HTTPSConnection(",
+   "picks_found": 4,
+   "opened": 3,
+   "skipped": {
+    "same_game": 1
+   },
    "diag": {
     "skipped_settles_late": 0
    }
@@ -102,8 +110,8 @@
    "diag": {
     "markets_priced": 0,
     "vol": {
-     "BTC-USD": 0.006250947098005736,
-     "ETH-USD": 0.008203582305760751
+     "BTC-USD": 0.006246222359202797,
+     "ETH-USD": 0.008195402792504103
     },
     "best": []
    }
@@ -123,19 +131,40 @@
   "marked": 0,
   "settled": 0
  },
+ "live_sharp": {
+  "enabled": false,
+  "settled": 0,
+  "summary": {
+   "won": 290,
+   "expected_wins": 288.1,
+   "lost": 223,
+   "open": 0,
+   "pl": -68.96,
+   "staked": 940.46,
+   "roi": -0.07332581927992683,
+   "spent_today": 0.0,
+   "orders_today": 0,
+   "budget": 150.0,
+   "per_bet": 2.0,
+   "fees": 29.11,
+   "no_fill": 132,
+   "units": -22.75,
+   "units_today": 0
+  }
+ },
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 9084,
-   "open": 23,
-   "won": 5088,
-   "lost": 3973,
-   "pl": -2787.919999999898,
-   "risked": 90798.50999999935,
-   "clv_sum": -4150.9400000000005,
-   "clv_n": 8957,
-   "roi": -0.030704468608569877,
-   "clv": -0.46342971977224523
+   "picks": 9087,
+   "open": 24,
+   "won": 5089,
+   "lost": 3974,
+   "pl": -2784.229999999898,
+   "risked": 90818.81999999935,
+   "clv_sum": -4135.9400000000005,
+   "clv_n": 8959,
+   "roi": -0.030656971759817162,
+   "clv": -0.46165197008594716
   },
   {
    "strategy": "weather",
@@ -193,8 +222,8 @@
   },
   {
    "strategy": "polymarket",
-   "picks": 468,
-   "open": 3,
+   "picks": 469,
+   "open": 4,
    "won": 189,
    "lost": 276,
    "pl": -361.9300000000001,
