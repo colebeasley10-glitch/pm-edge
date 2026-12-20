@@ -1,216 +1,17 @@
 {
- "ran_at": "2026-12-20T07:15:44.451117Z",
+ "ran_at": "2026-12-20T07:30:46.849506Z",
  "strategies": {
   "weather": {
-   "picks_found": 2,
+   "picks_found": 0,
    "opened": 0,
    "skipped": {},
-   "benched": true,
-   "shadow": [
-    {
-     "ticker": "KXLOWTSFO-26DEC20-B48.5",
-     "side": "NO",
-     "ask": 0.66,
-     "fair": 0.8182,
-     "edge": 0.1422
-    },
-    {
-     "ticker": "KXLOWTSEA-26DEC20-T30",
-     "side": "YES",
-     "ask": 0.01,
-     "fair": 0.0854,
-     "edge": 0.0747
-    }
-   ],
-   "shadow_opened": 0,
+   "error": "KalshiError: Kalshi request failed: HTTPSConnectionPool(host='external-api.kalshi.com', port=443): Max retries exceeded with url: /trade-api/v2/series?category=Climate+and+Weather (Caused by ConnectTimeoutError(<H",
    "diag": {
-    "events": 80,
-    "priced": 5,
-    "skipped_far_from_market": 8,
-    "skipped_same_day": 44,
-    "samples": [
-     {
-      "event": "KXHIGHTSEA-26DEC20",
-      "note": "KSEA high forecast 38.5\u00b0F \u00b12.6",
-      "model_vs_ask": [
-       [
-        "36\u00b0 or below",
-        0.23,
-        0.01
-       ],
-       [
-        "37\u00b0 to 38\u00b0",
-        0.28,
-        0.11
-       ],
-       [
-        "39\u00b0 to 40\u00b0",
-        0.28,
-        0.71
-       ],
-       [
-        "41\u00b0 to 42\u00b0",
-        0.16,
-        0.22
-       ],
-       [
-        "43\u00b0 to 44\u00b0",
-        0.05,
-        0.03
-       ],
-       [
-        "45\u00b0 or above",
-        0.03,
-        0.01
-       ]
-      ]
-     },
-     {
-      "event": "KXHIGHLAX-26DEC20",
-      "note": "KLAX high forecast 69.3\u00b0F \u00b13.2",
-      "model_vs_ask": [
-       [
-        "69\u00b0 or below",
-        0.52,
-        0.19
-       ],
-       [
-        "70\u00b0 to 71\u00b0",
-        0.23,
-        0.63
-       ],
-       [
-        "72\u00b0 to 73\u00b0",
-        0.15,
-        0.18
-       ],
-       [
-        "74\u00b0 to 75\u00b0",
-        0.07,
-        0.03
-       ],
-       [
-        "76\u00b0 to 77\u00b0",
-        0.03,
-        0.01
-       ],
-       [
-        "78\u00b0 or above",
-        0.03,
-        0.01
-       ]
-      ]
-     },
-     {
-      "event": "KXLOWTSEA-26DEC20",
-      "note": "KSEA low forecast 32.7\u00b0F \u00b12.4",
-      "model_vs_ask": [
-       [
-        "29\u00b0 or below",
-        0.09,
-        0.01
-       ],
-       [
-        "30\u00b0 to 31\u00b0",
-        0.22,
-        0.1
-       ],
-       [
-        "32\u00b0 to 33\u00b0",
-        0.33,
-        0.46
-       ],
-       [
-        "34\u00b0 to 35\u00b0",
-        0.25,
-        0.52
-       ],
-       [
-        "36\u00b0 to 37\u00b0",
-        0.1,
-        0.07
-       ],
-       [
-        "38\u00b0 or above",
-        0.03,
-        0.01
-       ]
-      ]
-     },
-     {
-      "event": "KXHIGHTSFO-26DEC20",
-      "note": "KSFO high forecast 59.5\u00b0F \u00b12.5",
-      "model_vs_ask": [
-       [
-        "57\u00b0 or below",
-        0.21,
-        0.03
-       ],
-       [
-        "58\u00b0 to 59\u00b0",
-        0.29,
-        0.23
-       ],
-       [
-        "60\u00b0 to 61\u00b0",
-        0.29,
-        0.56
-       ],
-       [
-        "62\u00b0 to 63\u00b0",
-        0.16,
-        0.23
-       ],
-       [
-        "64\u00b0 to 65\u00b0",
-        0.05,
-        0.02
-       ],
-       [
-        "66\u00b0 or above",
-        0.03,
-        0.01
-       ]
-      ]
-     },
-     {
-      "event": "KXLOWTSFO-26DEC20",
-      "note": "KSFO low forecast 45.9\u00b0F \u00b13.1",
-      "model_vs_ask": [
-       [
-        "43\u00b0 or below",
-        0.22,
-        0.02
-       ],
-       [
-        "44\u00b0 to 45\u00b0",
-        0.23,
-        0.06
-       ],
-       [
-        "46\u00b0 to 47\u00b0",
-        0.25,
-        0.47
-       ],
-       [
-        "48\u00b0 to 49\u00b0",
-        0.18,
-        0.42
-       ],
-       [
-        "50\u00b0 to 51\u00b0",
-        0.09,
-        0.06
-       ],
-       [
-        "52\u00b0 or above",
-        0.04,
-        0.02
-       ]
-      ]
-     }
-    ],
-    "skipped_yes_bracket": 20
+    "events": 0,
+    "priced": 0,
+    "skipped_far_from_market": 0,
+    "skipped_same_day": 0,
+    "samples": []
    }
   },
   "polymarket": {
@@ -230,20 +31,20 @@
      "ticker": "KXNCAAWBGAME-26DEC20TOWSCOOK-COOK",
      "side": "YES",
      "ask": 0.23,
-     "fair": 0.295,
-     "edge": 0.0524
+     "fair": 0.285,
+     "edge": 0.0424
     }
    ],
    "shadow_opened": 0,
    "diag": {
     "poly_events": 600,
-    "poly_games": 211,
-    "kalshi_events": 1070,
-    "matched": 156,
-    "priced": 284,
+    "poly_games": 210,
+    "kalshi_events": 1065,
+    "matched": 155,
+    "priced": 278,
     "best_gaps": [
      [
-      0.065,
+      0.055,
       "KXNCAAWBGAME-26DEC20TOWSCOOK-COOK"
      ],
      [
@@ -259,6 +60,10 @@
       "KXNCAAFGAME-26DEC23UTSAAFA-AFA"
      ],
      [
+      0.01,
+      "KXCOUPEDEFRANCEGAME-26DEC20RIVBC1FASM-RIVBC1F"
+     ],
+     [
       0.005,
       "KXVALORANTGAME-26DEC200300SPEMEA-SPE"
      ],
@@ -269,10 +74,6 @@
      [
       0.005,
       "KXTFF1LIGGAME-26DEC20IASSIV-SIV"
-     ],
-     [
-      0.005,
-      "KXSWISSLEAGUEGAME-26DEC20VADLUG-LUG"
      ]
     ]
    }
@@ -283,11 +84,12 @@
    "skipped": {}
   },
   "sharp": {
-   "picks_found": 4,
-   "opened": 4,
+   "picks_found": 0,
+   "opened": 0,
    "skipped": {},
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='external-api.kalshi.com', port=443): Max retries exceeded with url: /trade-api/v2/markets/trades?limit=1000&min_ts=1797749146 (Caused by ConnectTimeoutError(<HTTPSConnection(",
    "diag": {
-    "skipped_settles_late": 1
+    "skipped_settles_late": 0
    }
   },
   "crypto": {
@@ -300,8 +102,8 @@
    "diag": {
     "markets_priced": 0,
     "vol": {
-     "BTC-USD": 0.006252588459846689,
-     "ETH-USD": 0.008203162098698456
+     "BTC-USD": 0.006250947098005736,
+     "ETH-USD": 0.008203582305760751
     },
     "best": []
    }
@@ -314,33 +116,12 @@
   "0": "20261027"
  },
  "update": {
-  "marked": 19,
-  "settled": 1
+  "marked": 0,
+  "settled": 0
  },
  "shadow_update": {
-  "marked": 7,
-  "settled": 4
- },
- "live_sharp": {
-  "enabled": false,
-  "settled": 0,
-  "summary": {
-   "won": 290,
-   "expected_wins": 288.1,
-   "lost": 223,
-   "open": 0,
-   "pl": -68.96,
-   "staked": 940.46,
-   "roi": -0.07332581927992683,
-   "spent_today": 0.0,
-   "orders_today": 0,
-   "budget": 150.0,
-   "per_bet": 2.0,
-   "fees": 29.11,
-   "no_fill": 132,
-   "units": -22.75,
-   "units_today": 0
-  }
+  "marked": 0,
+  "settled": 0
  },
  "standings": [
   {
