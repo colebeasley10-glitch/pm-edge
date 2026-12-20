@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-19
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-20T01:00:36+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-20T01:15:40+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -75,10 +75,11 @@ WHY: Model line Missouri Tigers +17 vs market +19.5 (+2.6 pts) from opponent-adj
 LOGGED: 2026-12-19T22:15:26+00:00 · model ncaab_v1
 ```
 
-## Watch list (9) — positive EV but not a qualified bet
+## Watch list (10) — positive EV but not a qualified bet
 
 - Northwestern Wildcats ML +920 (+920) · Northwestern Wildcats at Oklahoma State Cowboys · Sun 1:00 PM ET · EV +15.0% · min +814
 - Florida State Seminoles ML +660 (+660) · Houston Cougars at Florida State Seminoles · Sun 1:00 PM ET · EV +9.3% · min +616
+- Omaha Mavericks ML +348 (+348) · Omaha Mavericks at Kent State Golden Flashes · Sun 7:00 PM ET · EV +2.9% · min +348
 - BYU Cougars ML -200 (-200) · BYU Cougars at San Diego State Aztecs · Sat 10:00 PM ET · EV +2.4% · min -197
 - OVER 141.5 (-105) · Niagara Purple Eagles at Duquesne Dukes · Sun 2:00 PM ET · EV +1.8% · min -102
 - Utah State Aggies -12.5 (-103) · Utah State Aggies at Tulsa Golden Hurricane · Sat 8:30 PM ET · EV +1.7% · min -102
