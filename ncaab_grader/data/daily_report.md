@@ -1,13 +1,13 @@
 # NCAA Basketball Model — daily report 2026-12-20
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-20T21:15:32+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-20T21:30:43+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
-**Paper bankroll:** $521.28 (start $500, at risk $15.00) · ¼-Kelly comparison $528.25
+**Paper bankroll:** $521.28 (start $500, at risk $20.00) · ¼-Kelly comparison $528.25
 **Season to date (BET tier):** 34-29-0 · flat P/L $+21.28 (+6.9% on risk) · ¼-Kelly P/L $+28.25 · beat close 38%
 
-## Qualified bets (3)
+## Qualified bets (4)
 
 ```
 GAME: Omaha Mavericks at Kent State Golden Flashes (neutral)
@@ -54,6 +54,28 @@ LOGGED: 2026-12-19T22:15:26+00:00 · model ncaab_v1
 ```
 
 ```
+GAME: Utah State Aggies at George Washington Revolutionaries (neutral)
+TIPOFF: Mon 6:30 PM ET
+
+SPORTSBOOK LINE: Utah State Aggies -8.5 (-105)
+MODEL LINE: Utah State Aggies -11
+PROJECTED SCORE: Utah State Aggies 86 - George Washington Revolutionaries 75
+
+MODEL COVER PROBABILITY: 52.3%
+BREAK-EVEN PROBABILITY: 51.22%
+EXPECTED ROI: +2.2%
+
+RECOMMENDATION: Utah State Aggies -8.5
+MINIMUM ACCEPTABLE PRICE: -105
+SUGGESTED STAKE: $5.00 flat (1% of the $500 start) · ¼-Kelly comparison $2.88
+CONFIDENCE/UNCERTAINTY: STANDARD — ratings driven by this season's games; calibrated win prob 52.3% (backtest-shrunk toward the market)
+FLAGS: neutral site; injuries/lineups not modeled — check before betting
+
+WHY: Model line Utah State Aggies -11 vs market -8.5 (+2.3 pts) from opponent-adjusted efficiency and venue.
+LOGGED: 2026-12-20T21:30:43+00:00 · model ncaab_v1
+```
+
+```
 GAME: Alabama Crimson Tide at Iowa Hawkeyes (neutral)
 TIPOFF: Mon 7:00 PM ET
 
@@ -86,11 +108,11 @@ LOGGED: 2026-12-20T20:00:36+00:00 · model ncaab_v1
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $404.20 · 306-309-0 · logged this run 0 · open 14
+Bankroll $398.68 · 308-312-0 · logged this run 2 · open 11
 
 ## Data gaps
 
 - no line posted yet (30): UMass Boston Beacons @ Massachusetts Minutemen, Carolina University Bruins @ UNC Greensboro Spartans, Toccoa Falls Eagles @ Winthrop Eagles, LSU New Orleans Privateers @ Incarnate Word Cardinals, South Carolina Upstate Spartans @ Miami Hurricanes, William Carey Crusaders @ Troy Trojans, Arlington Baptist Patriots @ UT Arlington Mavericks, Kentucky Christian Knights @ Morehead State Eagles, North Florida Ospreys @ Texas A&M Aggies, Trinity College of Jacksonville Eagles @ Florida International Panthers, App State Mountaineers @ Grambling Tigers, Merrimack Warriors @ Maine Black Bears, IU Columbus Crimson Pride @ Bellarmine Knights, Le Moyne Dolphins @ Notre Dame Fighting Irish, UNC Asheville Bulldogs @ UAB Blazers …
-- possession data coverage: 0.987
+- possession data coverage: 0.984
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
