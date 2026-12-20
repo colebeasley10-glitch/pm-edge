@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-20
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-20T09:45:28+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-20T10:00:34+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -69,7 +69,7 @@ Bankroll $414.39 · 305-306-0 · logged this run 0 · open 11
 
 ## Data gaps
 
-- no line posted yet (4): Central Penn Knights @ Mount St. Mary's Mountaineers, Bethany (WV) Bison @ Youngstown State Penguins, UT Southern Firehawks @ Middle Tennessee Blue Raiders, Regis University REGIS UNIVERSITY @ Northern Colorado Bears
+- no line posted yet (5): Central Penn Knights @ Mount St. Mary's Mountaineers, Bethany (WV) Bison @ Youngstown State Penguins, UT Southern Firehawks @ Middle Tennessee Blue Raiders, Regis University REGIS UNIVERSITY @ Northern Colorado Bears, UMass Boston Beacons @ Massachusetts Minutemen
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
