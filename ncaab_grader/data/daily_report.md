@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-20
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-20T23:30:33+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-20T23:45:30+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -97,22 +97,25 @@ WHY: Model line Iowa Hawkeyes -1 vs market +2.5 (+3.7 pts) from opponent-adjuste
 LOGGED: 2026-12-20T20:00:36+00:00 · model ncaab_v1
 ```
 
-## Watch list (6) — positive EV but not a qualified bet
+## Watch list (9) — positive EV but not a qualified bet
 
 - Iowa Hawkeyes ML +132 (+132) · Alabama Crimson Tide at Iowa Hawkeyes · Mon 7:00 PM ET · EV +4.5% · min +129
 - Omaha Mavericks ML +348 (+348) · Omaha Mavericks at Kent State Golden Flashes · Sun 7:00 PM ET · EV +2.9% · min +348
 - UC Irvine Anteaters ML -116 (-116) · UC Irvine Anteaters at Hawai'i Rainbow Warriors · Sun 10:00 PM ET · EV +2.8% · min -115
+- OVER 145.5 (-105) · McNeese Cowboys at East Texas A&M Lions · Mon 7:30 PM ET · EV +1.8% · min -102
 - OVER 144.5 (-105) · Jacksonville State Gamecocks at Wichita State Shockers · Mon 7:00 PM ET · EV +1.7% · min -102
+- OVER 146.5 (-105) · Le Moyne Dolphins at Notre Dame Fighting Irish · Mon 2:00 PM ET · EV +1.7% · min -102
 - OVER 136.5 (-105) · Tulsa Golden Hurricane at San Francisco Dons · Mon 4:00 PM ET · EV +1.6% · min -102
 - OVER 136.5 (-105) · Bradley Braves at Northern Iowa Panthers · Mon 7:00 PM ET · EV +1.6% · min -102
+- OVER 144.5 (-105) · Loyola Maryland Greyhounds at High Point Panthers · Mon 7:00 PM ET · EV +1.6% · min -102
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $398.68 · 308-312-0 · logged this run 0 · open 12
+Bankroll $398.53 · 309-313-0 · logged this run 4 · open 14
 
 ## Data gaps
 
-- no line posted yet (30): UMass Boston Beacons @ Massachusetts Minutemen, Carolina University Bruins @ UNC Greensboro Spartans, Toccoa Falls Eagles @ Winthrop Eagles, LSU New Orleans Privateers @ Incarnate Word Cardinals, South Carolina Upstate Spartans @ Miami Hurricanes, William Carey Crusaders @ Troy Trojans, Arlington Baptist Patriots @ UT Arlington Mavericks, Kentucky Christian Knights @ Morehead State Eagles, North Florida Ospreys @ Texas A&M Aggies, Trinity College of Jacksonville Eagles @ Florida International Panthers, App State Mountaineers @ Grambling Tigers, Merrimack Warriors @ Maine Black Bears, IU Columbus Crimson Pride @ Bellarmine Knights, Le Moyne Dolphins @ Notre Dame Fighting Irish, UNC Asheville Bulldogs @ UAB Blazers …
-- possession data coverage: 0.989
+- no line posted yet (25): UMass Boston Beacons @ Massachusetts Minutemen, Carolina University Bruins @ UNC Greensboro Spartans, Toccoa Falls Eagles @ Winthrop Eagles, William Carey Crusaders @ Troy Trojans, Arlington Baptist Patriots @ UT Arlington Mavericks, Kentucky Christian Knights @ Morehead State Eagles, Trinity College of Jacksonville Eagles @ Florida International Panthers, Merrimack Warriors @ Maine Black Bears, IU Columbus Crimson Pride @ Bellarmine Knights, Ozarks (MO) Bobcats @ Baylor Bears, East West Phantoms @ Western Illinois Leathernecks, Grace Christian Tigers @ Eastern Michigan Eagles, TBD @ TBD, Reinhardt Eagles @ Kennesaw State Owls, West Florida Argonauts @ North Alabama Lions …
+- possession data coverage: 0.987
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
