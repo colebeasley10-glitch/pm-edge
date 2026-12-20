@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-20
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-20T16:15:30+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-20T16:30:31+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -70,7 +70,7 @@ Bankroll $414.39 · 305-306-0 · logged this run 0 · open 12
 
 ## Data gaps
 
-- no line posted yet (27): Central Penn Knights @ Mount St. Mary's Mountaineers, Bethany (WV) Bison @ Youngstown State Penguins, UT Southern Firehawks @ Middle Tennessee Blue Raiders, Regis University REGIS UNIVERSITY @ Northern Colorado Bears, UMass Boston Beacons @ Massachusetts Minutemen, Carolina University Bruins @ UNC Greensboro Spartans, Toccoa Falls Eagles @ Winthrop Eagles, LSU New Orleans Privateers @ Incarnate Word Cardinals, South Carolina Upstate Spartans @ Miami Hurricanes, William Carey Crusaders @ Troy Trojans, Arlington Baptist Patriots @ UT Arlington Mavericks, Kentucky Christian Knights @ Morehead State Eagles, North Florida Ospreys @ Texas A&M Aggies, Trinity College of Jacksonville Eagles @ Florida International Panthers, App State Mountaineers @ Grambling Tigers …
+- no line posted yet (28): Central Penn Knights @ Mount St. Mary's Mountaineers, Bethany (WV) Bison @ Youngstown State Penguins, UT Southern Firehawks @ Middle Tennessee Blue Raiders, Regis University REGIS UNIVERSITY @ Northern Colorado Bears, UMass Boston Beacons @ Massachusetts Minutemen, Carolina University Bruins @ UNC Greensboro Spartans, Toccoa Falls Eagles @ Winthrop Eagles, LSU New Orleans Privateers @ Incarnate Word Cardinals, South Carolina Upstate Spartans @ Miami Hurricanes, William Carey Crusaders @ Troy Trojans, Arlington Baptist Patriots @ UT Arlington Mavericks, Kentucky Christian Knights @ Morehead State Eagles, North Florida Ospreys @ Texas A&M Aggies, Trinity College of Jacksonville Eagles @ Florida International Panthers, App State Mountaineers @ Grambling Tigers …
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
