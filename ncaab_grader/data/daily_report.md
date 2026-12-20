@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-19
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-20T02:45:29+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-20T03:00:50+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -53,23 +53,21 @@ WHY: Model line Missouri Tigers +17 vs market +19.5 (+2.6 pts) from opponent-adj
 LOGGED: 2026-12-19T22:15:26+00:00 · model ncaab_v1
 ```
 
-## Watch list (7) — positive EV but not a qualified bet
+## Watch list (5) — positive EV but not a qualified bet
 
 - Northwestern Wildcats ML +920 (+920) · Northwestern Wildcats at Oklahoma State Cowboys · Sun 1:00 PM ET · EV +15.0% · min +814
 - Florida State Seminoles ML +660 (+660) · Houston Cougars at Florida State Seminoles · Sun 1:00 PM ET · EV +9.3% · min +616
 - Omaha Mavericks ML +348 (+348) · Omaha Mavericks at Kent State Golden Flashes · Sun 7:00 PM ET · EV +2.9% · min +348
-- BYU Cougars ML -200 (-200) · BYU Cougars at San Diego State Aztecs · Sat 10:00 PM ET · EV +2.4% · min -197
 - OVER 141.5 (-105) · Niagara Purple Eagles at Duquesne Dukes · Sun 2:00 PM ET · EV +1.8% · min -102
 - OVER 160.5 (-105) · Jackson State Tigers at Saint Louis Billikens · Sun 3:00 PM ET · EV +1.6% · min -102
-- BYU Cougars -4.5 (-111) · BYU Cougars at San Diego State Aztecs · Sat 10:00 PM ET · EV +1.4% · min -110
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $419.39 · 305-305-0 · logged this run 1 · open 10
+Bankroll $419.39 · 305-305-0 · logged this run 0 · open 10
 
 ## Data gaps
 
-- no line posted yet (5): La Sierra Golden Eagles @ Cal State Northridge Matadors, Central Penn Knights @ Mount St. Mary's Mountaineers, Bethany (WV) Bison @ Youngstown State Penguins, UT Southern Firehawks @ Middle Tennessee Blue Raiders, Regis University REGIS UNIVERSITY @ Northern Colorado Bears
-- possession data coverage: 0.986
+- no line posted yet (4): Central Penn Knights @ Mount St. Mary's Mountaineers, Bethany (WV) Bison @ Youngstown State Penguins, UT Southern Firehawks @ Middle Tennessee Blue Raiders, Regis University REGIS UNIVERSITY @ Northern Colorado Bears
+- possession data coverage: 0.987
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
