@@ -17,10 +17,14 @@ def kalshi_committed_today(client, now: datetime) -> float:
     return round(client.committed_cost_for_prefix(f"{core.PREFIX}{core.et_day(now).replace('-', '')}-"), 2)
 
 
-def push(title: str, message: str) -> bool:
+def push(title: str, message: str, play_id: str | None = None) -> bool:
     try:
+        import os
+        from urllib.parse import quote
         import alert_gate
-        return alert_gate.send("sharp_plays", title, message)
+        app = (os.getenv("STREAMLIT_APP_URL") or "").rstrip("/")
+        url = f"{app}/Research_Lab_Sharp_Plays?play={quote(play_id)}" if app and play_id else None
+        return alert_gate.send("sharp_plays", title, message, url, url_title="Log this bet")
     except Exception as exc:
         print("push failed:", exc)
         return False
@@ -126,7 +130,13 @@ def main() -> dict:
         rejected_before = any(r.get("status") == core.REJECTED and r.get("day") == core.et_day(now) for r in rows)
         retried = {r["play_id"] for r in new}   # one row per play: a fresh try replaces a "not on Kalshi" skip
         rows[:] = [x for x in rows if not (core.retry_skip(x) and x.get("play_id") in retried)]
+        plays_by_id = {p["play_id"]: p for p in plays}
         for r in new:
+            # Dec 21, 2026: Kalshi can't take it -> one buzz to bet it on Novig by hand (logged = tracked)
+            if live and r["status"] == core.SKIPPED and core.hand_note(r) \
+                    and not any(x.get("play_id") == r["play_id"] and x.get("novig_pushed") for x in rows):
+                title, msg = core.novig_alert(r, plays_by_id.get(r["play_id"], {}))
+                r["novig_pushed"] = "1" if push(title, msg, r["play_id"]) else "0"
             if live and r["status"] == core.RESTING:
                 core.place(client, r)
                 if (core.f(r.get("filled"), 0) or 0) > 0:

@@ -68,7 +68,7 @@ RESTING, FILLED, EXPIRED, REJECTED, SKIPPED = "resting", "filled", "expired", "r
 FIELDS = ["client_order_id", "order_id", "placed_at", "day", "mode", "play_id", "ticker", "side", "pick",
           "kalshi_pick", "line_taken", "game", "league", "market", "starts", "expires_at", "target_prob",
           "price", "contracts", "status", "filled", "cost", "fee", "result", "pl", "settled_at", "note",
-          "fill_pushed"]
+          "fill_pushed", "novig_pushed"]
 
 
 # ---------------------------------------------------------------- small helpers
@@ -501,6 +501,22 @@ def summarize(rows: list[dict], mode: str = "live") -> dict:
             "pl": round(pl, 2), "roi": round(pl / staked, 4) if staked else None,
             "skipped": sum(r.get("status") == SKIPPED for r in mine),
             "rejected": sum(r.get("status") == REJECTED for r in mine)}
+
+
+HAND_NOTES = ("game not on Kalshi", "no Kalshi line at or better", "moneyline stays manual", "league not on Kalshi")
+
+
+def hand_note(r: dict) -> bool:
+    """Skipped because Kalshi can't take it (not because of a daily limit)."""
+    return str(r.get("note") or "").startswith(HAND_NOTES)
+
+
+def novig_alert(r: dict, play: dict) -> tuple[str, str]:
+    from research_lab.sharp_bets import pct as dec_pct
+    price = dec_pct(play.get("target_decimal")) if play.get("target_decimal") else ""
+    start = parse_dt(r.get("starts"))
+    when = f" · {start.astimezone(EASTERN).strftime('%-I:%M %p')}" if start else ""
+    return (f"✋ Novig: {r.get('pick')} · {price} or lower", f"Not on Kalshi. {r.get('game')}{when}")
 
 
 def pct(price) -> str:

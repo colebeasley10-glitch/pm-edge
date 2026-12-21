@@ -215,3 +215,12 @@ def test_kalshi_short_names_match(aliases):
     ev = event([mkt("T-141", "SIUE vs Kansas City: Total: Over 140.5 points scored")],
                ticker="KXNCAAMBTOTAL-26DEC21SIUEUMKC", title="SIUE vs Kansas City")
     assert core.find_market(p, [ev], aliases)[0]["ticker"] == "T-141"
+
+
+def test_novig_alert_only_for_kalshi_misses():
+    assert core.hand_note({"note": "game not on Kalshi"})
+    assert core.hand_note({"note": "no Kalshi line at or better than the alert"})
+    assert not core.hand_note({"note": "daily limit of 20 plays reached"})
+    title, msg = core.novig_alert({"pick": "Over 140.5", "game": "SIUE at UMKC", "starts": core.iso(START)},
+                                  {"target_decimal": "2.0688"})
+    assert title == "✋ Novig: Over 140.5 · 48.3% or lower" and "Not on Kalshi" in msg
