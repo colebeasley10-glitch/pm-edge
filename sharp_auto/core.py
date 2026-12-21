@@ -168,6 +168,22 @@ def limit_price(target_prob: float) -> float | None:
     return p if PRICE_LOW <= p <= PRICE_HIGH else None
 
 
+def size_for(price: float, room: float | None = None) -> int:
+    """Dec 21, 2026 (Cole): plus-money (price under 50%) risks $5; minus-money bets enough to WIN $5
+    (profit after fee). Never more than the day's room left."""
+    if not (0 < price < 1):
+        return 0
+    if price <= 0.5:
+        n = contracts_for(price, stake())
+    else:
+        n = int(math.ceil(stake() / (1 - price) - 1e-9))
+        while n * (1 - price) - taker_fee(price, n) < stake() - 1e-9:
+            n += 1
+    if room is not None:
+        n = min(n, contracts_for(price, room))
+    return n
+
+
 def contracts_for(price: float, budget: float) -> int:
     """Contracts whose price + fee fits in the budget."""
     if not (0 < price < 1) or budget <= 0:
@@ -380,7 +396,7 @@ def plan(plays: list[dict], rows: list[dict], events_by_series: dict[str, list[d
         mk, why = (None, "league not on Kalshi") if not series else \
             find_market(p, events_by_series.get(series, []), aliases)
         price = limit_price(row["target_prob"])
-        n = contracts_for(price, min(stake(), room)) if price else 0
+        n = size_for(price, room) if price else 0
         if mk is None:
             row.update(status=SKIPPED, note=why)
         elif price is None:

@@ -224,3 +224,14 @@ def test_novig_alert_only_for_kalshi_misses():
     title, msg = core.novig_alert({"pick": "Over 140.5", "game": "SIUE at UMKC", "starts": core.iso(START)},
                                   {"target_decimal": "2.0688"})
     assert title == "✋ Novig: Over 140.5 · 48.3% or lower" and "Not on Kalshi" in msg and "Acknowledge" in msg
+
+
+def test_size_risk_5_on_plus_win_5_on_minus():
+    for p in (0.40, 0.48):
+        n = core.size_for(p)
+        assert n * p + core.taker_fee(p, n) <= 5.0
+    for p in (0.55, 0.62, 0.70):
+        n = core.size_for(p)
+        assert n * (1 - p) - core.taker_fee(p, n) >= 5.0
+        assert (n - 1) * (1 - p) - core.taker_fee(p, n - 1) < 5.0
+    assert core.size_for(0.70, room=6.0) * 0.70 <= 6.0
