@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-21
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-21T20:45:30+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-21T21:00:39+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -53,7 +53,7 @@ WHY: Model line Iowa Hawkeyes -1 vs market +2.5 (+3.7 pts) from opponent-adjuste
 LOGGED: 2026-12-20T20:00:36+00:00 · model ncaab_v1
 ```
 
-## Watch list (12) — positive EV but not a qualified bet
+## Watch list (11) — positive EV but not a qualified bet
 
 - Cornell Big Red ML -111 (-111) · Cornell Big Red at Monmouth Hawks · Mon 7:00 PM ET · EV +5.0% · min -116
 - Iowa Hawkeyes ML +132 (+132) · Alabama Crimson Tide at Iowa Hawkeyes · Mon 7:00 PM ET · EV +4.5% · min +129
@@ -61,7 +61,6 @@ LOGGED: 2026-12-20T20:00:36+00:00 · model ncaab_v1
 - Northwestern State Demons ML -138 (-138) · SE Louisiana Lions at Northwestern State Demons · Mon 7:30 PM ET · EV +2.0% · min -135
 - OVER 145.5 (-105) · McNeese Cowboys at East Texas A&M Lions · Mon 7:30 PM ET · EV +1.8% · min -102
 - OVER 144.5 (-105) · Jacksonville State Gamecocks at Wichita State Shockers · Mon 7:00 PM ET · EV +1.7% · min -102
-- OVER 136.5 (-105) · Tulsa Golden Hurricane at San Francisco Dons · Mon 4:00 PM ET · EV +1.6% · min -102
 - OVER 136.5 (-105) · Bradley Braves at Northern Iowa Panthers · Mon 7:00 PM ET · EV +1.6% · min -102
 - OVER 144.5 (-105) · Loyola Maryland Greyhounds at High Point Panthers · Mon 7:00 PM ET · EV +1.6% · min -102
 - Arizona Wildcats ML -10000 (-10000) · Northern Illinois Huskies at Arizona Wildcats · Mon 9:00 PM ET · EV +0.3% · min -2686
@@ -75,6 +74,6 @@ Bankroll $393.53 · 309-314-0 · logged this run 0 · open 15
 ## Data gaps
 
 - no line posted yet (30): East West Phantoms @ Western Illinois Leathernecks, Grace Christian Tigers @ Eastern Michigan Eagles, Omaha Mavericks @ Howard Bison, Reinhardt Eagles @ Kennesaw State Owls, Wright State-Lake Lakers @ Southern Indiana Screaming Eagles, Justice Lions @ Utah Valley Wolverines, Nelson American Indian Warriors @ New Mexico State Aggies, Kent State Golden Flashes @ UTEP Miners, Providence (MT) Argonauts @ Montana Grizzlies, Saint Mary of the Woods Pomeroys @ Southeast Missouri State Redhawks, Western Kentucky Hilltoppers @ Tulane Green Wave, Coastal Carolina Chanticleers @ William & Mary Tribe, Charleston Southern Buccaneers @ IU Indianapolis Jaguars, Sacred Heart Pioneers @ Kentucky Wildcats, Huston Tillotson Rams @ UTSA Roadrunners …
-- possession data coverage: 0.989
+- possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
