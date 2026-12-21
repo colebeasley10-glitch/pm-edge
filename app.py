@@ -746,6 +746,7 @@ st.markdown(f"<div class='pe-sub'>{datetime.now(ET).strftime('%A, %B %-d')} · u
 
 lanes = scorecard.lanes()
 paper_active, paper_idle, slices = scorecard.ranked(lanes, "paper")
+retired_lanes = scorecard.retired(lanes)
 real = [l for l in lanes if l["money"] == "real"]
 plays = open_plays()
 bal = rows("kalshi_balance_log.csv")
@@ -815,6 +816,12 @@ if _ms and (_ms["took"]):
         _items.append((esc(b["pick"]) + esc(line_), sub_,
                        "" if pl_ is None else f"{'+' if pl_ >= 0 else '−'}${abs(pl_):,.2f}", "" if pl_ is None else tone(pl_)))
     row_list(_items)
+    if _ms.get("skipped_n"):   # Dec 21, 2026: is the gap to paper the plays taken, or the price?
+        _at = "" if _ms.get("at_or_better") is None else f" You got the target price or better on {_ms['at_or_better'] * 100:.0f}% of bets."
+        st.markdown(f"<div class='fine'>Since your first bet, Sharp Plays on paper: plays you took "
+                    f"{_ms['took_paper_pl']:+.1f}u ({_ms['took_paper_n']}), plays you didn't take "
+                    f"{_ms['skipped_paper_pl']:+.1f}u ({_ms['skipped_n']}).{_at}</div>",
+                    unsafe_allow_html=True)
     st.page_link("pages/Research_Lab_Sharp_Plays.py", label="Log a bet / see all", icon="📝")
 
 view = st.segmented_control("View", ["Leaderboard", "Today", "Real money"], default="Leaderboard",
@@ -841,6 +848,11 @@ if view == "Leaderboard":
         st.markdown("<div class='section'><span>Waiting on first results</span>"
                     f"<span class='n'>{len(paper_idle)}</span></div>", unsafe_allow_html=True)
         st.markdown("<div class='idle'>" + "".join(f"<a href='?lane={quote(l['name'])}' target='_self'>{esc(l['name'])}</a>" for l in paper_idle) + "</div>",
+                    unsafe_allow_html=True)
+    if retired_lanes:   # Dec 21, 2026 review: still logging, just off the board
+        st.markdown("<details class='lb-sub'><summary><span>"
+                    f"{len(retired_lanes)} retired lanes (still tracked)</span></summary>"
+                    + "".join(lane_row(l, sub=True) for l in retired_lanes) + "</details>",
                     unsafe_allow_html=True)
 
 elif view == "Today":
@@ -876,11 +888,13 @@ elif view == "Today":
 
 else:
     st.markdown("<div class='section'><span>Real money</span></div>", unsafe_allow_html=True)
-    st.markdown("<div class='lb'>" + "".join(lane_row(l) for l in real) + "</div>", unsafe_allow_html=True)
+    st.markdown("<div class='lb'>" + "".join(lane_row(l) for l in real if not l.get("retired")) + "</div>",
+                unsafe_allow_html=True)
     st.markdown(f"<div class='fine'>Nothing new bets real money until a lane clears the bar: {scorecard.MIN_BETS}+ "
                 "bets, ROI above zero, CLV at or above zero.</div>", unsafe_allow_html=True)
 
-lane_details([x for l in paper_active + paper_idle for x in [l] + slices.get(l["name"], [])] + real, "lane_pick")
+lane_details([x for l in paper_active + paper_idle for x in [l] + slices.get(l["name"], [])] + real
+             + [l for l in retired_lanes if l["money"] == "paper"], "lane_pick")
 
 st.markdown("<div class='gap'></div>", unsafe_allow_html=True)
 c1, c2 = st.columns(2)

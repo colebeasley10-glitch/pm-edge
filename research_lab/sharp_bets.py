@@ -175,7 +175,22 @@ def summary(plays: list[dict], bets: list[dict], results: dict) -> dict:
     staked = round(sum(float(b["stake"]) for b in took), 2)
     beat = [b for b in took if b.get("target_odds") and american_to_decimal(b["target_odds"])]
     ev = [float(b["fair_prob"]) * float(b["decimal"]) - 1 for b in took if b.get("fair_prob")]
-    return {"took": len(took), "missed": len(missed), "open": len(took) - len(done),
+    # Dec 21, 2026: paper result (units) of the plays he took vs the settled plays he skipped since his
+    # first bet -- tells whether a gap to paper comes from which plays he takes or from his price
+    took_ids = {b.get("play_id") for b in took}
+    first = min((b.get("logged_at") or "" for b in took), default="")
+
+    def _u(p):
+        try:
+            return float(p.get("pl") or 0) / 10.0
+        except ValueError:
+            return 0.0
+    since = [p for p in plays if first and (p.get("alert_time") or "") >= first[:10]
+             and p.get("status") in ("won", "lost", "push")]
+    tk = [p for p in since if p["play_id"] in took_ids]
+    sk = [p for p in since if p["play_id"] not in took_ids]
+    return {"took_paper_n": len(tk), "took_paper_pl": round(sum(map(_u, tk)), 2),
+            "skipped_n": len(sk), "skipped_paper_pl": round(sum(map(_u, sk)), 2),"took": len(took), "missed": len(missed), "open": len(took) - len(done),
             "fill_rate": len(took) / (len(took) + len(missed)) if took or missed else None,
             "won": won, "lost": lost, "pl": pl, "staked": staked, "roi": pl / risk if risk else None,
             "at_or_better": (sum(float(b["decimal"]) >= american_to_decimal(b["target_odds"]) - 1e-9 for b in beat)

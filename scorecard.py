@@ -26,6 +26,29 @@ from pathlib import Path
 
 MIN_BETS = 200
 DEMOTE_WINDOW = 100
+
+# Dec 21, 2026 review: lanes retired from the leaderboard. Their runners keep logging, so every lane is
+# still tracked (and one can come back by deleting its line), but they no longer crowd the home page,
+# and the Bet Queue / Cole's Plays never pull from them.
+RETIRED = {
+    "Paper Sharp (benchmark)": "Proven loser over 9,000+ bets; live copying is off",
+    "Paper Sharp v2": "Proven loser over 4,000+ bets",
+    "Heavy Flow Sharp (60+ trades)": "Proven loser; heavy whale flow doesn't help",
+    "Light Flow Sharp (the rest)": "Proven loser",
+    "Live Sharp": "Real money off since Oct 27; was losing to the close",
+    "Live Today's Plays": "Real money off since Oct 27",
+    "Maker Bot": "Real money off since Oct 27",
+    "Weather": "Losing to the close, -34% ROI",
+    "Crypto": "Losing to the close, -31% ROI",
+    "Polymarket league": "Losing to the close, -65% ROI",
+    "Today's Plays (EV v2)": "Losing to the close",
+    "Today's Plays v4 (EV v2 near game)": "Losing to the close",
+    "NCAA Grader — all": "Proven loser; NCAA Grader v2 replaces it",
+    "NCAA Grader — STRONG": "Proven loser; NCAA Grader v2 replaces it",
+    "NCAA Grader — ML": "Reference slice of a retired lane",
+    "NBA Props — all": "Proven loser over 12,000+ props",
+    "NCAAB Model — every game (1u)": "Proven loser over 6,000+ games (reference only)",
+}
 ROOT = Path(__file__).resolve().parent
 
 
@@ -89,8 +112,12 @@ def grade(name: str, rows: list[dict], *, pl: str = "pl", risk=None, clv: str | 
         verdict = "Proven loser — keep off"
     elif reference and n >= MIN_BETS:
         verdict = "Reference only — includes no-edge picks"
-    elif checks["bets"] and checks["roi"] and checks["clv"]:
+    elif checks["bets"] and checks["roi"] and checks["clv"] and roi is not None and roi > 0:
+        # Dec 21, 2026: clearing needs ROI actually above zero, as the app says -- a lane beating the
+        # close in points while losing money (e.g. NBA Model -2.8%) was showing "Clears the bar"
         verdict = "Clears the bar"
+    elif checks["bets"] and checks["roi"] and checks["clv"]:
+        verdict = "Beating the close but not profitable yet"
     elif checks["bets"] and checks["roi"] and checks["clv"] is None:
         verdict = "Needs CLV data — bets + ROI are there"
     elif checks["clv"] is False and n >= 50:
@@ -247,7 +274,7 @@ def parent_name(lane: dict, names: set[str]) -> str | None:
 def ranked(lanes_: list[dict], money: str = "paper") -> tuple[list[dict], list[dict], dict[str, list[dict]]]:
     """(top-level lanes with settled bets, best first), (top-level lanes with none yet),
     {parent name: its slices, best first}. Slices are ranked inside their lane, not against it."""
-    sel = [l for l in lanes_ if l["money"] == money]
+    sel = [l for l in lanes_ if l["money"] == money and not l.get("retired")]
     names = {l["name"] for l in sel}
     tops, kids = [], {}
     for l in sel:
@@ -260,7 +287,23 @@ def ranked(lanes_: list[dict], money: str = "paper") -> tuple[list[dict], list[d
     return active, [l for l in tops if not l["n"]], kids
 
 
+def retired(lanes_: list[dict]) -> list[dict]:
+    """Retired lanes (see RETIRED), biggest first -- still tracked, just off the leaderboard."""
+    return sorted([l for l in lanes_ if l.get("retired")], key=lambda l: -l["n"])
+
+
 def lanes() -> list[dict]:
+    out = _lanes()
+    for l in out:
+        why = RETIRED.get(l["name"])
+        if why:
+            l["retired"] = True
+            l["verdict"] = f"Retired — {why}"
+            l["note"] = "; ".join(x for x in (l.get("note"), "Retired Dec 21, 2026 (still logging)") if x)
+    return out
+
+
+def _lanes() -> list[dict]:
     out: list[dict] = []
     out.append(grade("Live Sharp", _rows("live_sharp_trades.csv"), clv="clv_cents", money="real",
                      note="Turned off Oct 27, 2026"))

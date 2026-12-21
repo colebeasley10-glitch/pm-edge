@@ -67,6 +67,20 @@ def test_scorecard_nov1_tightening():
     no_clv = [{"pl": "9", "cost": "10"}, {"pl": "-8", "cost": "10"}] * 100
     assert sc.grade("x", no_clv)["verdict"].startswith("Needs CLV data")
     slight_loss = [{"pl": "9", "cost": "10", "clv": "0.01"}, {"pl": "-9.2", "cost": "10", "clv": "0.01"}] * 100
-    assert sc.grade("x", slight_loss, clv="clv")["verdict"] == "Clears the bar"     # within 1 SE of zero
+    # Dec 21, 2026: a slight loss no longer clears -- ROI must be above zero
+    assert sc.grade("x", slight_loss, clv="clv")["verdict"] == "Beating the close but not profitable yet"
+    slight_win = [{"pl": "9.2", "cost": "10", "clv": "0.01"}, {"pl": "-9", "cost": "10", "clv": "0.01"}] * 100
+    assert sc.grade("x", slight_win, clv="clv")["verdict"] == "Clears the bar"
     demote = [{"pl": "9", "cost": "10", "clv": "0.05"}] * 150 + [{"pl": "-8", "cost": "10", "clv": "-0.02"}] * 100
     assert sc.grade("x", demote, clv="clv", money="real")["verdict"].startswith("Demote to paper")
+
+
+def test_retired_lanes_off_board_and_out_of_queue():
+    # Dec 21, 2026 review: retired lanes stay tracked but leave the leaderboard and the Bet Queue
+    from research_lab import bet_queue as bq
+    lanes = sc.lanes()
+    names = {l["name"] for l in sc.retired(lanes)}
+    active, idle, _ = sc.ranked(lanes)
+    assert not names & {l["name"] for l in active + idle}
+    assert not names & set(bq.lane_scores(lanes))
+    assert all(l["verdict"].startswith("Retired") for l in sc.retired(lanes))
