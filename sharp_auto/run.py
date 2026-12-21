@@ -50,6 +50,11 @@ def main() -> dict:
     if live:
         from kalshi_submit import KalshiSubmitClient
         client = KalshiSubmitClient.from_env()
+        try:   # cash per Kalshi pool: API orders only use the cash in their market's pool
+            status["cash_total"] = client.get_balance_dollars()
+            status["cash_by_pool"] = {str(k): round(v, 2) for k, v in (client.get_pool_balances() or {}).items()}
+        except Exception as exc:
+            status["cash_error"] = f"{type(exc).__name__}: {str(exc)[:120]}"
         first = core.reconcile(rows, client.get_all_orders(lookback_hours=72), now)
         for r in first:
             title, msg = core.fill_alert(r)
