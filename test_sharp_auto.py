@@ -200,3 +200,18 @@ def test_low_cash_rejection_retries_with_new_id():
     assert [p["play_id"] for p in core.new_plays([play()], [rej], NOW)] == ["111-total"]
     other = dict(rej, note="Washington")
     assert core.new_plays([play()], [other], NOW) == []
+
+
+def test_not_on_kalshi_retries():
+    skip = {"play_id": "111-total", "status": core.SKIPPED, "note": "game not on Kalshi"}
+    assert [p["play_id"] for p in core.new_plays([play()], [skip], NOW)] == ["111-total"]
+    final = dict(skip, note="moneyline stays manual")
+    assert core.new_plays([play()], [final], NOW) == []
+
+
+def test_kalshi_short_names_match(aliases):
+    p = play(home="UMKC", away="SIU Edwardsville", game="SIU Edwardsville at UMKC", pick="Over 140.5",
+             line="140.5", league="NCAAB")
+    ev = event([mkt("T-141", "SIUE vs Kansas City: Total: Over 140.5 points scored")],
+               ticker="KXNCAAMBTOTAL-26DEC21SIUEUMKC", title="SIUE vs Kansas City")
+    assert core.find_market(p, [ev], aliases)[0]["ticker"] == "T-141"

@@ -98,6 +98,8 @@ def main() -> dict:
             room = core.daily_budget() - spent
         new = core.plan(todo, rows, events, lab_aliases(), now, mode, room=room, hand_bets=hand)
         rejected_before = any(r.get("status") == core.REJECTED and r.get("day") == core.et_day(now) for r in rows)
+        retried = {r["play_id"] for r in new}   # one row per play: a fresh try replaces a "not on Kalshi" skip
+        rows[:] = [x for x in rows if not (core.retry_skip(x) and x.get("play_id") in retried)]
         for r in new:
             if live and r["status"] == core.RESTING:
                 core.place(client, r)
