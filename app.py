@@ -852,7 +852,7 @@ if view == "Leaderboard":
     if retired_lanes:   # Dec 21, 2026 review: still logging, just off the board
         st.markdown("<details class='lb-sub'><summary><span>"
                     f"{len(retired_lanes)} retired lanes (still tracked)</span></summary>"
-                    + "".join(lane_row(l, sub=True) for l in retired_lanes) + "</details>",
+                    + "<div class='lb'>" + "".join(lane_row(l) for l in retired_lanes) + "</div></details>",
                     unsafe_allow_html=True)
 
 elif view == "Today":
