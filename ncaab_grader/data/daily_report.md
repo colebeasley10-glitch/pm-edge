@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-20
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-21T01:45:29+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-21T02:00:34+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -53,10 +53,11 @@ WHY: Model line Iowa Hawkeyes -1 vs market +2.5 (+3.7 pts) from opponent-adjuste
 LOGGED: 2026-12-20T20:00:36+00:00 · model ncaab_v1
 ```
 
-## Watch list (8) — positive EV but not a qualified bet
+## Watch list (9) — positive EV but not a qualified bet
 
 - Iowa Hawkeyes ML +132 (+132) · Alabama Crimson Tide at Iowa Hawkeyes · Mon 7:00 PM ET · EV +4.5% · min +129
 - UC Irvine Anteaters ML -116 (-116) · UC Irvine Anteaters at Hawai'i Rainbow Warriors · Sun 10:00 PM ET · EV +2.8% · min -115
+- App State Mountaineers ML -183 (-183) · App State Mountaineers at Grambling Tigers · Mon 2:00 PM ET · EV +2.0% · min -178
 - OVER 145.5 (-105) · McNeese Cowboys at East Texas A&M Lions · Mon 7:30 PM ET · EV +1.8% · min -102
 - OVER 146.5 (-105) · Le Moyne Dolphins at Notre Dame Fighting Irish · Mon 2:00 PM ET · EV +1.7% · min -102
 - OVER 144.5 (-105) · Jacksonville State Gamecocks at Wichita State Shockers · Mon 7:00 PM ET · EV +1.7% · min -102
@@ -70,7 +71,7 @@ Bankroll $393.53 · 309-314-0 · logged this run 0 · open 14
 
 ## Data gaps
 
-- no line posted yet (19): UMass Boston Beacons @ Massachusetts Minutemen, Carolina University Bruins @ UNC Greensboro Spartans, Toccoa Falls Eagles @ Winthrop Eagles, William Carey Crusaders @ Troy Trojans, Arlington Baptist Patriots @ UT Arlington Mavericks, Kentucky Christian Knights @ Morehead State Eagles, Trinity College of Jacksonville Eagles @ Florida International Panthers, IU Columbus Crimson Pride @ Bellarmine Knights, Ozarks (MO) Bobcats @ Baylor Bears, East West Phantoms @ Western Illinois Leathernecks, Grace Christian Tigers @ Eastern Michigan Eagles, TBD @ TBD, Reinhardt Eagles @ Kennesaw State Owls, Wright State-Lake Lakers @ Southern Indiana Screaming Eagles, Justice Lions @ Utah Valley Wolverines …
+- no line posted yet (18): UMass Boston Beacons @ Massachusetts Minutemen, Carolina University Bruins @ UNC Greensboro Spartans, Toccoa Falls Eagles @ Winthrop Eagles, William Carey Crusaders @ Troy Trojans, Arlington Baptist Patriots @ UT Arlington Mavericks, Kentucky Christian Knights @ Morehead State Eagles, Trinity College of Jacksonville Eagles @ Florida International Panthers, IU Columbus Crimson Pride @ Bellarmine Knights, Ozarks (MO) Bobcats @ Baylor Bears, East West Phantoms @ Western Illinois Leathernecks, Grace Christian Tigers @ Eastern Michigan Eagles, TBD @ TBD, Reinhardt Eagles @ Kennesaw State Owls, Wright State-Lake Lakers @ Southern Indiana Screaming Eagles, Justice Lions @ Utah Valley Wolverines …
 - possession data coverage: 0.989
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
