@@ -98,7 +98,10 @@ def main() -> dict:
                 if (core.f(r.get("filled"), 0) or 0) > 0:
                     title, msg = core.fill_alert(r)
                     r["fill_pushed"] = "1" if push(title, msg) else "0"
-                if r["status"] == core.REJECTED and not rejected_before:
+                if core.low_cash(r):
+                    if not any(core.low_cash(x) for x in rows):
+                        push("⚠️ Kalshi balance too low", f"Couldn't place {r['pick']}. Add money and it retries by itself.")
+                elif r["status"] == core.REJECTED and not rejected_before:
                     rejected_before = True
                     push("⚠️ Kalshi turned down an auto-bet", f"{r['pick']} · {r['note'][:150]} · bet it by hand")
             rows.append(r)

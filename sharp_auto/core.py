@@ -303,9 +303,13 @@ def find_market(play: dict, events: list[dict], aliases: dict) -> tuple[dict | N
 
 
 # ---------------------------------------------------------------- one round's decisions
-def client_id(play_id: str, day: str) -> str:
+def low_cash(r: dict) -> bool:
+    return r.get("status") == REJECTED and "insufficient_balance" in str(r.get("note") or "")
+
+
+def client_id(play_id: str, day: str, attempt: int = 0) -> str:
     h = hashlib.sha1(play_id.encode()).hexdigest()[:10]
-    return f"{PREFIX}{day.replace('-', '')}-{h}"
+    return f"{PREFIX}{day.replace('-', '')}-{h}" + (f"-{attempt}" if attempt else "")
 
 
 def todays(rows: list[dict], day: str) -> list[dict]:
@@ -333,7 +337,8 @@ def paused(rows: list[dict], plays: list[dict]) -> tuple[bool, float | None]:
 
 def new_plays(plays: list[dict], rows: list[dict], now: datetime, hand_bets: set | frozenset = frozenset()) -> list[dict]:
     """Fresh open plays not yet handled here and not already bet by hand (hand_bets: play_ids)."""
-    seen = {r.get("play_id") for r in rows} | set(hand_bets)
+    # a play turned down only for low cash is tried again next round (after a deposit)
+    seen = {r.get("play_id") for r in rows if not low_cash(r)} | set(hand_bets)
     out = []
     for p in plays:
         start, alerted = parse_dt(p.get("game_start")), parse_dt(p.get("alert_time"))
@@ -359,7 +364,8 @@ def plan(plays: list[dict], rows: list[dict], events_by_series: dict[str, list[d
         if series and series not in events_by_series:
             continue                       # Kalshi didn't answer for this series: try again next round
         start = parse_dt(p["game_start"])
-        row = {"client_order_id": client_id(p["play_id"], day), "placed_at": iso(now), "day": day, "mode": mode,
+        tries = sum(1 for r in rows if r.get("play_id") == p["play_id"])
+        row = {"client_order_id": client_id(p["play_id"], day, tries), "placed_at": iso(now), "day": day, "mode": mode,
                "play_id": p["play_id"], "pick": p["pick"], "game": p["game"], "league": p["league"],
                "market": p["market"], "starts": p["game_start"], "expires_at": iso(start - START_BUFFER),
                "target_prob": round(1 / f(p.get("target_decimal"), 0) if f(p.get("target_decimal")) else 0, 4),

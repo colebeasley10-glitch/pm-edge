@@ -192,3 +192,11 @@ def test_hand_bets_and_pre_golive_alerts_left_alone():
 def test_forced_plays_skip_age_rules():
     early = play(play_id="1642231961-total", alert_time=core.iso(core.GO_LIVE - timedelta(hours=3)))
     assert [p["play_id"] for p in core.new_plays([early], [], NOW)] == ["1642231961-total"]
+
+
+def test_low_cash_rejection_retries_with_new_id():
+    rej = {"play_id": "111-total", "status": core.REJECTED, "note": "{'code': 'insufficient_balance'}",
+           "client_order_id": core.client_id("111-total", "2026-12-21")}
+    assert [p["play_id"] for p in core.new_plays([play()], [rej], NOW)] == ["111-total"]
+    other = dict(rej, note="Washington")
+    assert core.new_plays([play()], [other], NOW) == []
