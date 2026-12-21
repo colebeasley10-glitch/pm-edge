@@ -121,7 +121,7 @@ def test_env_cannot_raise_ceilings(monkeypatch):
     monkeypatch.setenv("SHARP_AUTO_STAKE", "50")
     monkeypatch.setenv("SHARP_AUTO_DAILY_BUDGET", "1000")
     monkeypatch.setenv("SHARP_AUTO_MAX_PLAYS", "99")
-    assert core.stake() == 5.0 and core.daily_budget() == 100.0 and core.max_plays() == 20
+    assert core.stake() == 5.0 and core.daily_budget() == 150.0 and core.max_plays() == 20
 
 
 def test_reconcile_and_settle():

@@ -46,7 +46,7 @@ PREFIX = "siqsp-"
 
 CEIL_STAKE = 5.00
 CEIL_PLAYS = 20
-CEIL_DAILY = 100.00
+CEIL_DAILY = 150.00
 TAKER_FEE_RATE = 0.07           # Kalshi: ceil(0.07 * C * P * (1-P)) dollars per order
 MAX_LINE_GAP = 1.0              # Kalshi line may be this many points better than the alert, never worse
 MAX_PLAY_AGE = timedelta(minutes=90)   # only act on fresh alerts (steam is the edge; it fades)

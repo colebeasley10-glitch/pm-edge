@@ -4,7 +4,7 @@ name: Sharp Plays Auto-Bet
 # logs what it would have posted. Runs right after each Research Lab round, so new Sharp Plays alerts
 # are minutes old. Each play: a Kalshi limit order at the alert's "X% or lower" price (fee included),
 # $5 risk on plus-money, bet-to-win $5 on minus-money (Dec 21), same line or better only. Limit = the alert max price (no fee adjustment, Dec 21). Kalshi expires every order itself just before the game starts.
-# Limits in sharp_auto/core.py: $5 a play, 20 plays and $100 a day (Eastern), checked against Kalshi.
+# Limits in sharp_auto/core.py: $5 a play, 20 plays and $150 a day (Eastern), checked against Kalshi.
 # Set SHARP_AUTO_ENABLED to '0' below to turn it off.
 on:
   workflow_run:
@@ -37,7 +37,7 @@ jobs:
           SHARP_AUTO_ENABLED: '1'
           SHARP_AUTO_STAKE: "5"
           SHARP_AUTO_MAX_PLAYS: "20"
-          SHARP_AUTO_DAILY_BUDGET: "100"
+          SHARP_AUTO_DAILY_BUDGET: "150"
           KALSHI_WRITE_API_KEY_ID: ${{ github.ref == 'refs/heads/main' && secrets.KALSHI_WRITE_API_KEY_ID || '' }}
           KALSHI_WRITE_PRIVATE_KEY: ${{ github.ref == 'refs/heads/main' && secrets.KALSHI_WRITE_PRIVATE_KEY || '' }}
           SHARPIQ_PUSH_USER: ${{ secrets.PUSHOVER_USER_KEY }}
