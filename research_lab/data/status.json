@@ -1,6 +1,6 @@
 {
  "day_stats": {
-  "data_failures": 0,
+  "data_failures": 2,
   "day": "20261221",
   "structural_filled": 0,
   "structural_qualified": 0
@@ -8,19 +8,19 @@
  "last_report_preview": {
   "lines": [
    "PM EDGE STRATEGY RESEARCH LAB \u2014 2026-12-20 (PAPER)",
-   "Existing Sharp (paper): 5154-4035, \u2212$2900.99, ROI -3.2%",
+   "Existing Sharp (paper): 5155-4035, \u2212$2895.18, ROI -3.1%",
    "Today's Plays: 189-120, \u2212$73.32, ROI -2.4%",
    "Today's Plays (-200 to +150): 159-127, +$111.21, ROI +3.9%",
    "Structural: 0 quote-level opportunities, 0 fully executable today",
    "New paper trades today: 10 \u00b7 fees $0.00 \u00b7 open exposure $400.00",
    "Top rejections: already_holding_market 323, already_holding_event 115, daily_exposure_cap 109",
-   "Data: 0 failed fetches today; sportsbook snapshot ok",
+   "Data: 2 failed fetches today; sportsbook snapshot stale",
    "Records reconciled: yes"
   ],
   "title": "\ud83e\uddea Research Lab (PAPER) 12/20"
  },
  "last_run": {
-  "at": "2026-12-21T05:32:55.612693Z",
+  "at": "2026-12-21T05:47:53.281366Z",
   "best_price": {
    "compared": 0,
    "new_picks": 0,
@@ -35,14 +35,14 @@
   },
   "book_errors": 0,
   "coles_plays": {
-   "app_props": 4824,
+   "app_props": 4903,
    "apps": {
     "PrizePicks": {
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.prizepicks.com/projections?per_page=2000&single_stat=true&game_mode=pickem",
      "props": null,
      "skipped": {
-      "event_type": 554,
-      "not_standard": 12063
+      "event_type": 623,
+      "not_standard": 12135
      },
      "tried": [
       "partner-api.prizepicks.com/projections: 200 but 0 usable",
@@ -52,7 +52,7 @@
     },
     "Sleeper": {
      "error": null,
-     "props": 1252,
+     "props": 1331,
      "tried": null,
      "url": null
     },
@@ -75,24 +75,27 @@
     ]
    },
    "closest": [
-    "Sleeper Cyrus Allen Under 1.5 Receptions -149 vs fair -129 (-6.1%)",
+    "Sleeper Cyrus Allen Under 1.5 Receptions -152 vs fair -129 (-6.6%)",
     "Underdog DeMario Douglas Under 23.5 Receiving Yards -137 vs fair -116 (-7.0%)",
-    "Underdog Karl-Anthony Towns Under 24.5 Points -137 vs fair -116 (-7.0%)",
     "Underdog Klay Thompson Over 13.5 Points -137 vs fair -115 (-7.2%)",
     "Underdog Kenneth Walker III Over 2.5 Receptions -137 vs fair -115 (-7.4%)",
     "Sleeper Bam Adebayo Over 19.5 Points -143 vs fair -118 (-7.8%)",
     "Sleeper Emmett Johnson Under 11.5 Rushing Yards -122 vs fair -102 (-8.2%)",
-    "Sleeper Xavier Worthy Under 1.5 Receptions -222 vs fair -172 (-8.4%)"
+    "Sleeper Xavier Worthy Under 1.5 Receptions -222 vs fair -172 (-8.4%)",
+    "Sleeper Klay Thompson Over 13.5 Points -141 vs fair -115 (-8.4%)"
    ],
    "clv_tracked": 0,
    "edges": 0,
-   "matched": 116,
+   "matched": 121,
    "new_plays": 0,
    "pushed": 0,
    "settled": 0,
    "voided_mismatched": 0
   },
-  "data_failures": [],
+  "data_failures": [
+   "GET /markets failed: rate_limited",
+   "GET /markets/trades failed: rate_limited"
+  ],
   "ev": {
    "books": {
     "credits_today": 3,
@@ -115,7 +118,9 @@
    "logged": 1,
    "settled_now": 0
   },
-  "notes": [],
+  "notes": [
+   "trade tape unavailable; Hybrid can't confirm flow this round"
+  ],
   "odds_fam": {
    "bets_settled": 0,
    "pushed": 0,
@@ -141,12 +146,12 @@
    "requests_today": 6,
    "samples": [],
    "skipped": [
-    "football: next in 15 min",
-    "basketball: next in 30 min",
-    "hockey: next in 90 min",
-    "baseball: next in 104 min",
-    "soccer: next in 164 min",
-    "tennis: next in 344 min"
+    "football: next in 0 min",
+    "basketball: next in 15 min",
+    "hockey: next in 75 min",
+    "baseball: next in 89 min",
+    "soccer: next in 149 min",
+    "tennis: next in 329 min"
    ],
    "unmatched": {}
   },
@@ -167,8 +172,8 @@
   "sleeper": {
    "edges": 0,
    "errors": [],
-   "lines": 775,
-   "matched_props": 57,
+   "lines": 854,
+   "matched_props": 62,
    "unmatched_stats": [
     "anytime_touchdowns",
     "assists",
@@ -208,13 +213,13 @@
    ]
   },
   "snapshot": {
-   "empty": false,
-   "fresh_rows": 170,
+   "empty": true,
+   "fresh_rows": 0,
    "missing": false,
    "path": "pm_edge_candidate_ledger.csv",
    "rows": 3538,
-   "stale": false,
-   "tickers": 85
+   "stale": true,
+   "tickers": 0
   },
   "strategies": {
    "EV_FINDER_v2": {
@@ -227,7 +232,7 @@
     "rejected": 0,
     "scanned": 0,
     "settle": {
-     "marked": 23,
+     "marked": 0,
      "pending": 24,
      "settled": 0
     }
@@ -242,13 +247,13 @@
     "rejected": 0,
     "scanned": 0,
     "settle": {
-     "marked": 16,
+     "marked": 0,
      "pending": 16,
      "settled": 0
     }
    }
   }
  },
- "last_success": "2026-12-21T05:32:55.612693Z",
+ "last_success": "2026-12-21T05:47:53.281366Z",
  "report_sent": "20261031"
 }
