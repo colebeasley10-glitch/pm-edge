@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-21
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-21T10:00:38+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-21T10:15:30+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -53,11 +53,13 @@ WHY: Model line Iowa Hawkeyes -1 vs market +2.5 (+3.7 pts) from opponent-adjuste
 LOGGED: 2026-12-20T20:00:36+00:00 · model ncaab_v1
 ```
 
-## Watch list (14) — positive EV but not a qualified bet
+## Watch list (18) — positive EV but not a qualified bet
 
 - UNC Asheville Bulldogs ML +720 (+720) · UNC Asheville Bulldogs at UAB Blazers · Mon 3:00 PM ET · EV +10.1% · min +667
 - Cornell Big Red ML -111 (-111) · Cornell Big Red at Monmouth Hawks · Mon 7:00 PM ET · EV +5.0% · min -116
 - Iowa Hawkeyes ML +132 (+132) · Alabama Crimson Tide at Iowa Hawkeyes · Mon 7:00 PM ET · EV +4.5% · min +129
+- Incarnate Word Cardinals ML -134 (-134) · LSU New Orleans Privateers at Incarnate Word Cardinals · Mon 12:00 PM ET · EV +2.9% · min -134
+- Stephen F. Austin Lumberjacks ML -116 (-116) · Stephen F. Austin Lumberjacks at Texas A&M-Corpus Christi Islanders · Mon 8:00 PM ET · EV +2.5% · min -115
 - Northwestern State Demons ML -138 (-138) · SE Louisiana Lions at Northwestern State Demons · Mon 7:30 PM ET · EV +2.0% · min -135
 - App State Mountaineers ML -183 (-183) · App State Mountaineers at Grambling Tigers · Mon 2:00 PM ET · EV +2.0% · min -178
 - OVER 145.5 (-105) · McNeese Cowboys at East Texas A&M Lions · Mon 7:30 PM ET · EV +1.8% · min -102
@@ -65,8 +67,6 @@ LOGGED: 2026-12-20T20:00:36+00:00 · model ncaab_v1
 - OVER 144.5 (-105) · Jacksonville State Gamecocks at Wichita State Shockers · Mon 7:00 PM ET · EV +1.7% · min -102
 - OVER 136.5 (-105) · Tulsa Golden Hurricane at San Francisco Dons · Mon 4:00 PM ET · EV +1.6% · min -102
 - OVER 136.5 (-105) · Bradley Braves at Northern Iowa Panthers · Mon 7:00 PM ET · EV +1.6% · min -102
-- OVER 144.5 (-105) · Loyola Maryland Greyhounds at High Point Panthers · Mon 7:00 PM ET · EV +1.6% · min -102
-- Arizona Wildcats ML -10000 (-10000) · Northern Illinois Huskies at Arizona Wildcats · Mon 9:00 PM ET · EV +0.3% · min -2686
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
