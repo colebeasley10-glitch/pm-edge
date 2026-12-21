@@ -64,6 +64,29 @@ label = {r["play_id"]: f"{r['pick']} · {r['game']} · max {sb.pct(r['target_dec
 if st.session_state.get("sharp_saved"):
     st.success(st.session_state.pop("sharp_saved"))
 st.caption("Logging the same play again replaces your earlier entry for it.")
+
+# Dec 21, 2026: one-tap answer from the "✋ Novig" buzz (Kalshi couldn't take the play).
+# The exact stake/price come later from his daily screenshots; this records that he got it or tried.
+_quick = next((r for r in rows if r["play_id"] == want), None) if want else None
+if _quick is not None and _quick["play_id"] not in {b.get("play_id") for b in conf.values()}:
+    st.markdown(f"**{_quick['pick']}** · {_quick['game']} · max {sb.pct(_quick['target_decimal'])}")
+    q1, q2 = st.columns(2)
+    _ans = None
+    if q1.button("✅ Got it on Novig", type="primary", use_container_width=True):
+        _ans = sb.make_bet(_quick, action="took", book="Novig", stake=10.0, odds=sb.pct(_quick["target_decimal"]),
+                           note="one-tap from Novig buzz; exact price from screenshot")
+    if q2.button("🤷 Tried, didn't get it", use_container_width=True):
+        _ans = sb.make_bet(_quick, action="missed", note="tried on Novig")
+    if _ans is not None:
+        try:
+            sb.append_remote(_ans)
+            st.session_state["sharp_saved"] = f"Saved: {_quick['pick']} — " + (
+                "got it on Novig" if _ans["action"] == "took" else "tried, didn't get it")
+            st.rerun()
+        except Exception as exc:
+            st.error(f"Not saved: {exc}")
+    st.caption("Got a different stake or price? Use the form below to fix it.")
+
 if choices:
     with st.form("log_sharp_bet"):
         pid = st.selectbox("Play", choices, index=choices.index(want) if want in choices else 0,
