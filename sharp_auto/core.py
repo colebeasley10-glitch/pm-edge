@@ -1,0 +1,500 @@
+"""Sharp Plays auto-bet on Kalshi (Dec 21, 2026). REAL MONEY.
+
+Cole approved: every Sharp Plays alert that Kalshi has a market for gets a $5 limit order, at most
+20 plays and $100 a day (Eastern day). Off unless SHARP_AUTO_ENABLED=1 and the Kalshi write keys
+are set; otherwise every round is a dry run that logs what it would have done.
+
+Each round (right after a Research Lab round, see .github/workflows/sharp-auto.yml):
+1. RECONCILE every order we posted (matched by client_order_id): contracts that filled become a
+   bet (first fill buzzes his phone so he doesn't bet it again by hand); an order that expired
+   with nothing filled cost nothing.
+2. SETTLE filled bets from Kalshi's official market result.
+3. ORDER each new Sharp Play (alerted in the last MAX_PLAY_AGE, game not started):
+     * MARKET: the same game on Kalshi, same bet type, at the same line or up to MAX_LINE_GAP
+       points BETTER for us (never worse). Spreads and totals only: moneylines are 1-10 on
+       paper and Kalshi's win markets are easy to mismatch, so they stay manual.
+     * PRICE: the highest whole cent where price + Kalshi's taker fee is still at or under the
+       play's target % (the same "X% or lower" the alert gives). Never pays more than the alert.
+     * ORDER: a plain limit order. It buys whatever is offered at that price or better right
+       away, and the rest waits on the book. KALSHI EXPIRES IT ITSELF just before the game
+       starts, so nothing can rest into a live game even if this job never runs again.
+     * SIZE: about $5 all-in (price + fee) per play.
+4. LIMITS (hard ceilings; env can lower, never raise): $5 a play, 20 plays and $100 a day, checked
+   against both this ledger and Kalshi's own order history.
+5. AUTO-PAUSE: once 100 filled bets are in and their plays lose to Pinnacle's close on average,
+   new orders stop (one phone alert) until Cole turns it back on.
+"""
+from __future__ import annotations
+
+import csv
+import hashlib
+import math
+import os
+import re
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from types import SimpleNamespace
+from zoneinfo import ZoneInfo
+
+EASTERN = ZoneInfo("America/New_York")
+ROOT = Path(__file__).resolve().parent.parent
+DATA_DIR = Path(__file__).resolve().parent / "data"
+LEDGER = DATA_DIR / "orders.csv"
+STATUS = DATA_DIR / "status.json"
+PLAYS = ROOT / "research_lab" / "data" / "SHARP_PLAYS" / "plays.csv"
+PREFIX = "siqsp-"
+
+CEIL_STAKE = 5.00
+CEIL_PLAYS = 20
+CEIL_DAILY = 100.00
+TAKER_FEE_RATE = 0.07           # Kalshi: ceil(0.07 * C * P * (1-P)) dollars per order
+MAX_LINE_GAP = 1.0              # Kalshi line may be this many points better than the alert, never worse
+MAX_PLAY_AGE = timedelta(minutes=90)   # only act on fresh alerts (steam is the edge; it fades)
+START_BUFFER = timedelta(minutes=2)    # Kalshi expires the order this long before the game starts
+MIN_LIFE = timedelta(minutes=5)
+PRICE_LOW, PRICE_HIGH = 0.05, 0.95
+PAUSE_AFTER = 100               # filled bets before the CLV auto-pause can trip
+SERIES = {                      # Sharp Plays league -> Kalshi series for spreads and totals
+    "NBA": {"spread": "KXNBASPREAD", "total": "KXNBATOTAL"},
+    "NCAAB": {"spread": "KXNCAAMBSPREAD", "total": "KXNCAAMBTOTAL"},
+    "NHL": {"spread": "KXNHLSPREAD", "total": "KXNHLTOTAL"},
+    "NCAA": {"spread": "KXNCAAFSPREAD", "total": "KXNCAAFTOTAL"},
+}
+GO_LIVE = datetime(2026, 12, 21, 16, 0, tzinfo=timezone.utc)   # alerts before this stay manual
+SKIP_LEAGUES = {"NFL"}          # Sharp Plays never alerts NFL (loses on paper)
+RESTING, FILLED, EXPIRED, REJECTED, SKIPPED = "resting", "filled", "expired", "rejected", "skipped"
+FIELDS = ["client_order_id", "order_id", "placed_at", "day", "mode", "play_id", "ticker", "side", "pick",
+          "kalshi_pick", "line_taken", "game", "league", "market", "starts", "expires_at", "target_prob",
+          "price", "contracts", "status", "filled", "cost", "fee", "result", "pl", "settled_at", "note",
+          "fill_pushed"]
+
+
+# ---------------------------------------------------------------- small helpers
+def f(x, default=None):
+    try:
+        v = float(x)
+        return default if math.isnan(v) else v
+    except (TypeError, ValueError):
+        return default
+
+
+def parse_dt(s) -> datetime | None:
+    if not s:
+        return None
+    try:
+        d = datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+
+
+def iso(d: datetime) -> str:
+    return d.astimezone(timezone.utc).isoformat().replace("+00:00", "Z")
+
+
+def et_day(d: datetime) -> str:
+    return d.astimezone(EASTERN).strftime("%Y-%m-%d")
+
+
+def _env(name: str, default: float, ceiling: float) -> float:
+    v = f(os.getenv(name), default)
+    return max(0.0, min(v if v is not None else default, ceiling))
+
+
+def stake() -> float:
+    return _env("SHARP_AUTO_STAKE", CEIL_STAKE, CEIL_STAKE)
+
+
+def max_plays() -> int:
+    return int(_env("SHARP_AUTO_MAX_PLAYS", CEIL_PLAYS, CEIL_PLAYS))
+
+
+def daily_budget() -> float:
+    return _env("SHARP_AUTO_DAILY_BUDGET", CEIL_DAILY, CEIL_DAILY)
+
+
+def live_enabled() -> bool:
+    import kalshi_submit
+    return os.getenv("SHARP_AUTO_ENABLED", "").strip() == "1" and kalshi_submit.write_configured()
+
+
+def taker_fee(price: float, contracts: int) -> float:
+    return math.ceil(TAKER_FEE_RATE * contracts * price * (1 - price) * 100 - 1e-9) / 100
+
+
+def fee_each(price: float) -> float:
+    return TAKER_FEE_RATE * price * (1 - price)
+
+
+# ---------------------------------------------------------------- ledger
+def load(path: Path | None = None) -> list[dict]:
+    p = path or LEDGER
+    if not p.exists():
+        return []
+    with p.open(newline="", encoding="utf-8") as fh:
+        return [dict(r) for r in csv.DictReader(fh)]
+
+
+def save(rows: list[dict], path: Path | None = None) -> None:
+    p = path or LEDGER
+    p.parent.mkdir(parents=True, exist_ok=True)
+    tmp = p.with_suffix(".tmp")
+    with tmp.open("w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=FIELDS, extrasaction="ignore", lineterminator="\n")
+        w.writeheader()
+        for r in rows:
+            w.writerow({k: r.get(k, "") for k in FIELDS})
+    tmp.replace(p)
+
+
+def load_plays(path: Path | None = None) -> list[dict]:
+    p = path or PLAYS
+    if not p.exists():
+        return []
+    with p.open(newline="", encoding="utf-8") as fh:
+        return [dict(r) for r in csv.DictReader(fh)]
+
+
+# ---------------------------------------------------------------- pricing
+def limit_price(target_prob: float) -> float | None:
+    """Highest whole cent where price + taker fee per contract <= the play's target %."""
+    if not target_prob or not (0 < target_prob < 1):
+        return None
+    for cents in range(int(target_prob * 100), 0, -1):
+        p = cents / 100
+        if p + fee_each(p) <= target_prob + 1e-9:
+            return p if PRICE_LOW <= p <= PRICE_HIGH else None
+    return None
+
+
+def contracts_for(price: float, budget: float) -> int:
+    """Contracts whose price + fee fits in the budget."""
+    if not (0 < price < 1) or budget <= 0:
+        return 0
+    n = int(math.floor(budget / (price + fee_each(price)) + 1e-9))
+    while n > 0 and n * price + taker_fee(price, n) > budget + 1e-9:
+        n -= 1
+    return n
+
+
+def max_cost(row: dict) -> float:
+    p, n = f(row.get("price"), 0.0), int(f(row.get("contracts"), 0) or 0)
+    return round(n * p + taker_fee(p, n), 2) if n and p else 0.0
+
+
+# ---------------------------------------------------------------- matching a play to a Kalshi market
+_DATE = re.compile(r"-(\d{2})([A-Z]{3})(\d{2})")
+_MONTHS = {m: i for i, m in enumerate(["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT",
+                                       "NOV", "DEC"], 1)}
+
+
+def ticker_date(event_ticker: str) -> str | None:
+    m = _DATE.search(event_ticker or "")
+    if not m or m.group(2) not in _MONTHS:
+        return None
+    return f"20{m.group(1)}-{_MONTHS[m.group(2)]:02d}-{int(m.group(3)):02d}"
+
+
+def _teams(event: dict) -> tuple[str | None, str | None]:
+    from pmedge.market_parse import _participants
+    title = str(event.get("title") or "")
+    a, b = _participants(title.split(":", 1)[0])
+    if a and b:
+        return a, b
+    for m in event.get("markets") or []:      # fall back to a market title "A vs B: ..."
+        a, b = _participants(str(m.get("title") or "").split(":", 1)[0])
+        if a and b:
+            return a, b
+    return None, None
+
+
+def _same(a: str, b: str, aliases: dict) -> bool:
+    from pmedge.matcher import shadow_team_match
+    return shadow_team_match(a, b, aliases)[0] >= 0.90
+
+
+def same_game(event: dict, play: dict, aliases: dict) -> bool:
+    """Both teams match (either order) and the ticker's date is the game's date (ET or UTC)."""
+    a, b = _teams(event)
+    if not a or not b:
+        return False
+    h, w = play["home"], play["away"]
+    if not ((_same(a, h, aliases) and _same(b, w, aliases)) or (_same(a, w, aliases) and _same(b, h, aliases))):
+        return False
+    # Strict: "Los Angeles C" must not pass for the Lakers, and one name must not match both teams
+    if _same(a, h, aliases) and _same(a, w, aliases):
+        return False
+    start = parse_dt(play.get("game_start"))
+    day = ticker_date(event.get("event_ticker") or "")
+    if start and day:
+        ok = {et_day(start)}
+        if start.astimezone(EASTERN).hour < 6:     # late West Coast game: Kalshi may use the local date
+            ok.add(et_day(start - timedelta(hours=6)))
+        return day in ok
+    return True
+
+
+def _side_of(selection: str, play: dict, aliases: dict) -> str | None:
+    h, a = _same(selection, play["home"], aliases), _same(selection, play["away"], aliases)
+    if h and not a:
+        return "home"
+    if a and not h:
+        return "away"
+    return None
+
+
+def pick_line(play: dict) -> float | None:
+    """The play's own number: totals the total, spreads its side's handicap."""
+    line = f(play.get("line"))
+    if line is None:
+        return None
+    if play.get("market") == "spread":
+        return line if play.get("side") == "home" else -line
+    return line
+
+
+def find_market(play: dict, events: list[dict], aliases: dict) -> tuple[dict | None, str]:
+    """The Kalshi market for this play -> ({ticker, side, kalshi_pick, line_taken, ask}, '') or (None, why)."""
+    from pmedge.market_parse import parse_market
+    market, want = play.get("market"), pick_line(play)
+    if market not in {"spread", "total"} or want is None:
+        return None, "moneyline stays manual"
+    games = [e for e in events if same_game(e, play, aliases)]
+    if not games:
+        return None, "game not on Kalshi"
+    if len(games) > 1:
+        return None, "more than one Kalshi game matched"
+    team = play["home"] if play.get("side") == "home" else play["away"]
+    best = None
+    for m in games[0].get("markets") or []:
+        if str(m.get("status") or "").lower() not in {"open", "active"}:
+            continue
+        spec = parse_market(m)
+        if spec.market_type != market or spec.point is None:
+            continue
+        if market == "total":
+            pts = spec.point                           # YES = Over pts
+            if play.get("side") == "over":
+                gap, side, ours, label = want - pts, "YES", pts, f"Over {pts:g}"
+            else:
+                gap, side, ours, label = pts - want, "NO", pts, f"Under {pts:g}"
+        else:
+            who = _side_of(spec.selection or "", play, aliases)
+            if who is None:
+                continue
+            n = -spec.point                            # "<who> wins by over n"
+            if want < 0 and who == play.get("side"):   # our favorite laying points: buy YES at -n
+                gap, side, ours, label = (-want) - n, "YES", -n, f"{team} {-n:+g}"
+            elif want >= 0 and who != play.get("side"):   # our dog getting points: buy NO = us +n
+                gap, side, ours, label = n - want, "NO", n, f"{team} +{n:g}"
+            else:
+                continue
+        if gap < -1e-9 or gap > MAX_LINE_GAP + 1e-9:
+            continue                                   # worse line, or too far from the alert
+        ask = f(m.get("yes_ask")) if side == "YES" else f(m.get("no_ask"))
+        cand = {"ticker": m["ticker"], "side": side, "kalshi_pick": label, "line_taken": ours,
+                "ask": ask, "gap": gap}
+        if best is None or gap < best["gap"]:
+            best = cand
+    if best is None:
+        return None, "no Kalshi line at or better than the alert"
+    return best, ""
+
+
+# ---------------------------------------------------------------- one round's decisions
+def client_id(play_id: str, day: str) -> str:
+    h = hashlib.sha1(play_id.encode()).hexdigest()[:10]
+    return f"{PREFIX}{day.replace('-', '')}-{h}"
+
+
+def todays(rows: list[dict], day: str) -> list[dict]:
+    return [r for r in rows if r.get("day") == day and r.get("status") not in {SKIPPED, REJECTED}]
+
+
+def committed_today(rows: list[dict], day: str) -> float:
+    total = 0.0
+    for r in todays(rows, day):
+        if r.get("status") == RESTING:
+            total += max_cost(r)
+        elif r.get("status") != EXPIRED:
+            total += f(r.get("cost"), 0.0) + f(r.get("fee"), 0.0)
+    return round(total, 2)
+
+
+def paused(rows: list[dict], plays: list[dict]) -> tuple[bool, float | None]:
+    """(paused?, average CLV of filled bets' plays)."""
+    clv = {p["play_id"]: f(p.get("clv")) for p in plays}
+    got = [clv[r["play_id"]] for r in rows if (f(r.get("filled"), 0.0) or 0) > 0
+           and clv.get(r.get("play_id")) is not None]
+    avg = sum(got) / len(got) if got else None
+    return (len(got) >= PAUSE_AFTER and avg is not None and avg < 0), avg
+
+
+def new_plays(plays: list[dict], rows: list[dict], now: datetime, hand_bets: set | frozenset = frozenset()) -> list[dict]:
+    """Fresh open plays not yet handled here and not already bet by hand (hand_bets: play_ids)."""
+    seen = {r.get("play_id") for r in rows} | set(hand_bets)
+    out = []
+    for p in plays:
+        start, alerted = parse_dt(p.get("game_start")), parse_dt(p.get("alert_time"))
+        if p.get("play_id") in seen or p.get("status") != "open" or p.get("league") in SKIP_LEAGUES:
+            continue
+        if not start or not alerted or alerted < GO_LIVE or now - alerted > MAX_PLAY_AGE \
+                or start - START_BUFFER - now < MIN_LIFE:
+            continue
+        out.append(p)
+    return sorted(out, key=lambda p: p.get("alert_time") or "")
+
+
+def plan(plays: list[dict], rows: list[dict], events_by_series: dict[str, list[dict]], aliases: dict,
+         now: datetime, mode: str, *, room: float | None = None, hand_bets: set | frozenset = frozenset()) -> list[dict]:
+    """New ledger rows for this round (orders to post, or skips with a reason)."""
+    day = et_day(now)
+    count = len(todays(rows, day))
+    room = daily_budget() - committed_today(rows, day) if room is None else room
+    out = []
+    for p in new_plays(plays, rows, now, hand_bets):
+        series = SERIES.get(p.get("league") or "", {}).get(p.get("market") or "")
+        if series and series not in events_by_series:
+            continue                       # Kalshi didn't answer for this series: try again next round
+        start = parse_dt(p["game_start"])
+        row = {"client_order_id": client_id(p["play_id"], day), "placed_at": iso(now), "day": day, "mode": mode,
+               "play_id": p["play_id"], "pick": p["pick"], "game": p["game"], "league": p["league"],
+               "market": p["market"], "starts": p["game_start"], "expires_at": iso(start - START_BUFFER),
+               "target_prob": round(1 / f(p.get("target_decimal"), 0) if f(p.get("target_decimal")) else 0, 4),
+               "filled": 0, "cost": 0.0, "fee": 0.0}
+        mk, why = (None, "league not on Kalshi") if not series else \
+            find_market(p, events_by_series.get(series, []), aliases)
+        price = limit_price(row["target_prob"])
+        n = contracts_for(price, min(stake(), room)) if price else 0
+        if mk is None:
+            row.update(status=SKIPPED, note=why)
+        elif price is None:
+            row.update(status=SKIPPED, note="target price out of range")
+        elif count >= max_plays():
+            row.update(status=SKIPPED, note=f"daily limit of {max_plays()} plays reached")
+        elif n < 1:
+            row.update(status=SKIPPED, note=f"daily ${daily_budget():.0f} budget used up")
+        else:
+            row.update(status=RESTING, ticker=mk["ticker"], side=mk["side"], kalshi_pick=mk["kalshi_pick"],
+                       line_taken=f"{mk['line_taken']:g}", price=price, contracts=n,
+                       note=f"ask {mk['ask'] * 100:.0f}c" if mk.get("ask") else "")
+            count += 1
+            room -= max_cost(row)
+        out.append(row)
+    return out
+
+
+def place(client, row: dict) -> None:
+    """One limit order that Kalshi expires by itself just before the game starts."""
+    expires = int(parse_dt(row["expires_at"]).timestamp())
+    try:
+        resp = client.create_buy_order(ticker=row["ticker"], outcome_side=row["side"], count=int(row["contracts"]),
+                                       max_price=float(row["price"]), execution="LIMIT",
+                                       client_order_id=row["client_order_id"], expires_at=expires)
+        order = resp.get("order", resp) if isinstance(resp, dict) else {}
+        row["order_id"] = order.get("order_id") or ""
+        apply_order(row, order)
+    except Exception as exc:
+        if getattr(exc, "status_code", None) not in (None, 0):   # Kalshi said no: nothing is resting
+            row.update(status=REJECTED, cost=0.0, fee=0.0, pl=0.0, note=f"{str(exc)[:160]}")
+        else:   # unknown outcome: keep it resting; the next reconcile finds the truth
+            row["note"] = f"unclear reply, will reconcile: {type(exc).__name__}: {str(exc)[:120]}"
+
+
+# ---------------------------------------------------------------- reconcile / settle
+def _order_fill(order: dict) -> float:
+    raw = order.get("fill_count_fp") if order.get("fill_count_fp") is not None else order.get("fill_count")
+    return f(raw, 0.0) or 0.0
+
+
+def _dollars(order: dict, key: str) -> float | None:
+    v = f(order.get(f"{key}_dollars"))
+    if v is None and order.get(key) is not None:
+        v = (f(order.get(key), 0.0) or 0.0) / 100.0       # legacy cents
+    return v
+
+
+def apply_order(row: dict, order: dict) -> None:
+    """Copy Kalshi's fill numbers onto the row (cost/fee from Kalshi when it reports them)."""
+    filled = _order_fill(order)
+    if filled <= 0:
+        return
+    price = f(row.get("price"), 0.0)
+    cost = sum(x for x in (_dollars(order, "taker_fill_cost"), _dollars(order, "maker_fill_cost")) if x is not None)
+    fee = sum(x for x in (_dollars(order, "taker_fees"), _dollars(order, "maker_fees")) if x is not None)
+    row["filled"] = round(filled, 2)
+    row["cost"] = round(cost if cost > 0 else filled * price, 2)
+    row["fee"] = round(fee if fee > 0 else taker_fee(price, int(round(filled))), 2)
+
+
+def reconcile(rows: list[dict], orders: list[dict], now: datetime) -> list[dict]:
+    """Update live resting rows from Kalshi. Returns rows that got their first fill this round."""
+    by_cid = {str(o.get("client_order_id") or ""): o for o in orders}
+    first = []
+    for r in rows:
+        if r.get("mode") != "live" or r.get("status") != RESTING:
+            continue
+        before = f(r.get("filled"), 0.0) or 0.0
+        o = by_cid.get(r["client_order_id"])
+        if o:
+            r["order_id"] = o.get("order_id") or r.get("order_id")
+            apply_order(r, o)
+            finished = str(o.get("status") or "").lower() in {"canceled", "cancelled", "executed", "filled", "expired"}
+        else:
+            finished = False
+        exp = parse_dt(r.get("expires_at"))
+        if exp is not None and now > exp + timedelta(minutes=2):
+            finished = True
+        filled = f(r.get("filled"), 0.0) or 0.0
+        if filled > 0 and before <= 0 and not r.get("fill_pushed"):
+            first.append(r)
+        if finished:
+            r["status"] = FILLED if filled > 0 else EXPIRED
+            if filled <= 0:
+                r.update(cost=0.0, fee=0.0, pl=0.0)
+    return first
+
+
+def settle(rows: list[dict], markets: dict, now: datetime) -> int:
+    n = 0
+    for r in rows:
+        if r.get("status") not in {FILLED, RESTING} or (f(r.get("filled"), 0.0) or 0) <= 0:
+            continue
+        result = str((markets.get(r.get("ticker")) or {}).get("result") or "").lower()
+        if result not in {"yes", "no", "void", "voided", "canceled", "cancelled"}:
+            continue
+        cost, fee, filled = f(r.get("cost"), 0.0), f(r.get("fee"), 0.0), f(r.get("filled"), 0.0)
+        if result in {"yes", "no"}:
+            won = result == str(r.get("side") or "").lower()
+            r.update(status="won" if won else "lost", result=result,
+                     pl=round((filled - cost - fee) if won else -(cost + fee), 2))
+        else:
+            r.update(status="void", result="void", pl=0.0)
+        r["settled_at"] = iso(now)
+        n += 1
+    return n
+
+
+def summarize(rows: list[dict], mode: str = "live") -> dict:
+    mine = [r for r in rows if r.get("mode") == mode]
+    done = [r for r in mine if r.get("status") in {"won", "lost"}]
+    staked = sum(f(r.get("cost"), 0.0) + f(r.get("fee"), 0.0) for r in done)
+    pl = sum(f(r.get("pl"), 0.0) for r in done)
+    return {"orders": sum(r.get("status") not in {SKIPPED, REJECTED} for r in mine),
+            "filled": sum((f(r.get("filled"), 0.0) or 0) > 0 for r in mine),
+            "won": sum(r["status"] == "won" for r in done), "lost": sum(r["status"] == "lost" for r in done),
+            "pl": round(pl, 2), "roi": round(pl / staked, 4) if staked else None,
+            "skipped": sum(r.get("status") == SKIPPED for r in mine),
+            "rejected": sum(r.get("status") == REJECTED for r in mine)}
+
+
+def pct(price) -> str:
+    p = f(price)
+    return "" if p is None else f"{p * 100:.0f}%"
+
+
+def fill_alert(r: dict) -> tuple[str, str]:
+    filled, cost, fee = f(r.get("filled"), 0.0), f(r.get("cost"), 0.0), f(r.get("fee"), 0.0)
+    avg = (cost + fee) / filled if filled else f(r.get("price"))
+    return (f"🤖 Kalshi bought {r.get('kalshi_pick') or r.get('pick')} · ${cost + fee:.2f} at {pct(avg)}",
+            f"{r.get('game')} · already bet, skip it by hand")

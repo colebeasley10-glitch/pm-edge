@@ -35,6 +35,8 @@ try:
 except Exception:
     my_bets = sb.load_bets()
 my_res = sb.load_results()
+_auto_b, _auto_r = sb.auto_bets()          # Dec 21, 2026: Kalshi auto-bets count as real bets
+my_bets, my_res = my_bets + _auto_b, {**my_res, **_auto_r}
 ms = sb.summary(rows, my_bets, my_res)
 m1, m2, m3, m4 = st.columns(4)
 m1.metric("Record", f"{ms['won']}-{ms['lost']}" + (f" ({ms['open']} open)" if ms["open"] else ""))
@@ -57,7 +59,8 @@ if want and want not in choices:
         choices.insert(0, want)
 label = {r["play_id"]: f"{r['pick']} · {r['game']} · max {sb.pct(r['target_decimal'])}"
          + (" ✅" if conf.get(r["play_id"], {}).get("action") == "took" else
-            " ❌" if conf.get(r["play_id"], {}).get("action") == "missed" else "") for r in recent_open}
+            " ❌" if conf.get(r["play_id"], {}).get("action") == "missed" else "")
+         + (" 🤖" if r["play_id"] + "#auto" in conf else "") for r in recent_open}
 if st.session_state.get("sharp_saved"):
     st.success(st.session_state.pop("sharp_saved"))
 st.caption("Logging the same play again replaces your earlier entry for it.")

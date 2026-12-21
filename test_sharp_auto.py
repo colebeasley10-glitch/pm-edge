@@ -1,0 +1,189 @@
+"""Sharp Plays Kalshi auto-bet (Dec 21, 2026)."""
+from datetime import datetime, timedelta, timezone
+
+import pytest
+
+from sharp_auto import core
+
+NOW = datetime(2026, 12, 21, 20, 0, tzinfo=timezone.utc)   # 3 PM ET, after GO_LIVE
+START = NOW + timedelta(hours=4)
+
+
+def play(**kw):
+    p = {"play_id": "111-total", "alert_time": core.iso(NOW - timedelta(minutes=10)), "league": "NBA",
+         "game": "Detroit Pistons at Philadelphia 76ers", "home": "Philadelphia 76ers", "away": "Detroit Pistons",
+         "game_start": core.iso(START), "market": "total", "pick": "Over 227", "side": "over", "line": "227.0",
+         "target_decimal": "2.04", "status": "open", "clv": ""}
+    p.update(kw)
+    return p
+
+
+def mkt(ticker, title, yes_ask=0.5, no_ask=0.5, status="active"):
+    return {"ticker": ticker, "title": title, "status": status, "yes_ask": yes_ask, "no_ask": no_ask}
+
+
+def event(markets, ticker="KXNBATOTAL-26DEC21DETPHI", title="Detroit vs Philadelphia"):
+    return {"event_ticker": ticker, "title": title, "markets": markets}
+
+
+TOTALS = event([mkt("T-226", "Detroit vs Philadelphia: Total: Over 226.5 points scored"),
+                mkt("T-228", "Detroit vs Philadelphia: Total: Over 227.5 points scored"),
+                mkt("T-230", "Detroit vs Philadelphia: Total: Over 229.5 points scored")])
+SPREADS = event([mkt("S-PHI4", "Detroit vs Philadelphia: Spread: Philadelphia wins by over 3.5 points"),
+                 mkt("S-PHI3", "Detroit vs Philadelphia: Spread: Philadelphia wins by over 2.5 points"),
+                 mkt("S-DET2", "Detroit vs Philadelphia: Spread: Detroit wins by over 1.5 points")],
+                ticker="KXNBASPREAD-26DEC21DETPHI")
+
+
+@pytest.fixture
+def aliases():
+    from research_lab.pinnacle import lab_aliases
+    return lab_aliases()
+
+
+def test_price_includes_fee_and_never_beats_target():
+    p = core.limit_price(1 / 2.04)          # target 49%
+    assert p == 0.47
+    assert p + core.fee_each(p) <= 1 / 2.04
+    assert core.limit_price(0.99) is None   # out of band
+
+
+def test_contracts_fit_five_dollars():
+    n = core.contracts_for(0.47, 5.0)
+    assert n * 0.47 + core.taker_fee(0.47, n) <= 5.0
+    assert (n + 1) * 0.47 + core.taker_fee(0.47, n + 1) > 5.0
+
+
+def test_total_over_takes_same_or_lower_line(aliases):
+    mk, why = core.find_market(play(), [TOTALS], aliases)
+    assert mk["ticker"] == "T-226" and mk["side"] == "YES" and mk["kalshi_pick"] == "Over 226.5"
+
+
+def test_total_under_buys_no_on_higher_line(aliases):
+    mk, _ = core.find_market(play(side="under", pick="Under 227"), [TOTALS], aliases)
+    assert mk["ticker"] == "T-228" and mk["side"] == "NO" and mk["kalshi_pick"] == "Under 227.5"
+
+
+def test_total_never_worse_line(aliases):
+    mk, why = core.find_market(play(line="225.0"), [TOTALS], aliases)   # Over 225: only 226.5+ on Kalshi
+    assert mk is None and "better" in why
+
+
+def test_spread_favorite_buys_yes(aliases):
+    p = play(play_id="111-spread", market="spread", side="home", line="-3.0", pick="Philadelphia 76ers -3")
+    mk, _ = core.find_market(p, [SPREADS], aliases)
+    assert mk["ticker"] == "S-PHI3" and mk["side"] == "YES" and mk["line_taken"] == -2.5
+
+
+def test_spread_dog_buys_no_on_favorite(aliases):
+    p = play(play_id="111-spread", market="spread", side="away", line="-3.0", pick="Detroit Pistons +3")
+    mk, _ = core.find_market(p, [SPREADS], aliases)
+    assert mk["ticker"] == "S-PHI4" and mk["side"] == "NO" and mk["kalshi_pick"] == "Detroit Pistons +3.5"
+
+
+def test_wrong_game_or_date_not_matched(aliases):
+    # 7 PM ET game on Dec 21 (Dec 22 in UTC): Kalshi's ticker uses the ET date
+    assert core.find_market(play(), [event(TOTALS["markets"], ticker="KXNBATOTAL-26DEC22DETPHI")], aliases)[0] is None
+    assert core.find_market(play(home="Boston Celtics"), [TOTALS], aliases)[0] is None
+
+
+def test_moneyline_stays_manual(aliases):
+    assert core.find_market(play(market="ml"), [TOTALS], aliases) == (None, "moneyline stays manual")
+
+
+def test_plan_limits(aliases, monkeypatch):
+    events = {"KXNBATOTAL": [TOTALS]}
+    plays = [play(play_id=f"{i}-total") for i in range(25)]
+    rows = core.plan(plays, [], events, aliases, NOW, "dry")
+    ordered = [r for r in rows if r["status"] == core.RESTING]
+    assert len(ordered) == 20                                       # 20 plays a day
+    assert sum(core.max_cost(r) for r in ordered) <= 100.0
+    assert all(core.max_cost(r) <= 5.0 for r in ordered)
+    assert rows[-1]["note"].startswith("daily limit")
+    # expires before the game
+    assert core.parse_dt(ordered[0]["expires_at"]) < START
+
+
+def test_budget_room_respected(aliases):
+    rows = core.plan([play()], [], {"KXNBATOTAL": [TOTALS]}, aliases, NOW, "live", room=0.0)
+    assert rows[0]["status"] == core.SKIPPED
+
+
+def test_stale_or_started_or_nfl_plays_skipped():
+    old = play(alert_time=core.iso(NOW - timedelta(hours=3)))
+    soon = play(game_start=core.iso(NOW + timedelta(minutes=4)))
+    nfl = play(league="NFL")
+    assert core.new_plays([old, soon, nfl], [], NOW) == []
+    assert core.new_plays([play()], [{"play_id": "111-total"}], NOW) == []
+
+
+def test_env_cannot_raise_ceilings(monkeypatch):
+    monkeypatch.setenv("SHARP_AUTO_STAKE", "50")
+    monkeypatch.setenv("SHARP_AUTO_DAILY_BUDGET", "1000")
+    monkeypatch.setenv("SHARP_AUTO_MAX_PLAYS", "99")
+    assert core.stake() == 5.0 and core.daily_budget() == 100.0 and core.max_plays() == 20
+
+
+def test_reconcile_and_settle():
+    row = {"client_order_id": "c1", "mode": "live", "status": core.RESTING, "price": 0.47, "contracts": 10,
+           "side": "YES", "ticker": "T-226", "expires_at": core.iso(START)}
+    first = core.reconcile([row], [{"client_order_id": "c1", "status": "resting", "fill_count_fp": "4",
+                                    "taker_fill_cost_dollars": "1.88", "taker_fees_dollars": "0.07"}], NOW)
+    assert first == [row] and row["status"] == core.RESTING and row["cost"] == 1.88
+    core.reconcile([row], [], START + timedelta(minutes=5))
+    assert row["status"] == core.FILLED
+    core.settle([row], {"T-226": {"result": "yes"}}, START + timedelta(hours=3))
+    assert row["status"] == "won" and row["pl"] == round(4 - 1.88 - 0.07, 2)
+
+
+def test_unfilled_order_expires_free():
+    row = {"client_order_id": "c1", "mode": "live", "status": core.RESTING, "price": 0.47, "contracts": 10,
+           "expires_at": core.iso(START)}
+    core.reconcile([row], [{"client_order_id": "c1", "status": "canceled", "fill_count_fp": "0"}], START)
+    assert row["status"] == core.EXPIRED and row["cost"] == 0.0
+
+
+def test_autopause_on_negative_clv():
+    rows = [{"play_id": str(i), "filled": 3} for i in range(100)]
+    plays = [{"play_id": str(i), "clv": "-0.01"} for i in range(100)]
+    assert core.paused(rows, plays)[0] is True
+    assert core.paused(rows[:50], plays)[0] is False
+
+
+def test_limit_order_payload(monkeypatch):
+    import kalshi_submit
+    sent = {}
+    c = kalshi_submit.KalshiSubmitClient.__new__(kalshi_submit.KalshiSubmitClient)
+    c._request = lambda m, p, json_body=None, **k: sent.update(json_body) or {"order": {}}
+    exp = int(START.timestamp())
+    c.create_buy_order(ticker="T", outcome_side="NO", count=3, max_price=0.47, execution="LIMIT",
+                       client_order_id="x", expires_at=exp)
+    assert sent["time_in_force"] == "good_till_canceled" and "post_only" not in sent
+    assert sent["expiration_time"] == exp and sent["side"] == "ask" and sent["price"] == "0.5300"
+    with pytest.raises(ValueError):
+        c.create_buy_order(ticker="T", outcome_side="NO", count=3, max_price=0.47, execution="LIMIT",
+                           client_order_id="x")
+
+
+def test_auto_bets_show_as_real_bets(tmp_path):
+    from research_lab import sharp_bets as sb
+    p = tmp_path / "orders.csv"
+    core.save([{"client_order_id": "c1", "mode": "live", "play_id": "111-total", "kalshi_pick": "Over 226.5",
+                "game": "g", "league": "NBA", "placed_at": core.iso(NOW), "filled": 10, "cost": 4.7, "fee": 0.18,
+                "status": "won", "pl": 5.12, "line_taken": "226.5"},
+               {"client_order_id": "c2", "mode": "live", "play_id": "222-total", "filled": 0, "status": "expired"}], p)
+    bets, res = sb.auto_bets(p)
+    assert len(bets) == 1 and bets[0]["book"] == "Kalshi (auto)" and bets[0]["stake"] == 4.88
+    assert res["auto-c1"]["pl"] == 5.12
+    s = sb.summary([play()], bets, res)
+    assert s["took"] == 1 and s["pl"] == 5.12 and s["unconfirmed"] == []
+
+
+def test_kalshi_outage_retries_next_round(aliases):
+    assert core.plan([play()], [], {}, aliases, NOW, "dry") == []      # no row: not marked skipped
+
+
+def test_hand_bets_and_pre_golive_alerts_left_alone():
+    assert core.new_plays([play()], [], NOW, {"111-total"}) == []
+    early = play(alert_time=core.iso(core.GO_LIVE - timedelta(minutes=1)))
+    assert core.new_plays([early], [], core.GO_LIVE + timedelta(minutes=5)) == []

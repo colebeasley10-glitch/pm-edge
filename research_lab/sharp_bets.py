@@ -60,12 +60,43 @@ def load_results(base: Path | None = None) -> dict:
 
 
 def latest(bets: list[dict]) -> dict[str, dict]:
-    """play_id -> his latest confirmation (a later entry replaces an earlier one)."""
+    """play_id -> his latest confirmation (a later entry replaces an earlier one).
+    Kalshi auto-bets (Dec 21, 2026) sit beside a hand bet on the same play: key play_id + '#auto'."""
     out: dict[str, dict] = {}
     for b in sorted(bets, key=lambda b: b.get("logged_at") or ""):
         if b.get("play_id"):
-            out[b["play_id"]] = b
+            out[b["play_id"] + ("#auto" if b.get("auto") else "")] = b
     return out
+
+
+AUTO_LEDGER = Path(__file__).resolve().parent.parent / "sharp_auto" / "data" / "orders.csv"
+
+
+def auto_bets(path: Path | None = None) -> tuple[list[dict], dict]:
+    """(bet rows, results) for Kalshi auto-bets that filled (sharp_auto/), shaped like his hand bets."""
+    p = path or AUTO_LEDGER
+    if not p.exists():
+        return [], {}
+    with p.open(newline="", encoding="utf-8") as fh:
+        rows = list(csv.DictReader(fh))
+    bets, results = [], {}
+    for r in rows:
+        try:
+            filled, cost, fee = float(r.get("filled") or 0), float(r.get("cost") or 0), float(r.get("fee") or 0)
+        except ValueError:
+            continue
+        if r.get("mode") != "live" or filled <= 0 or cost + fee <= 0:
+            continue
+        dec = filled / (cost + fee)
+        bid = "auto-" + r["client_order_id"]
+        bets.append({"bet_id": bid, "logged_at": r.get("placed_at", ""), "play_id": r.get("play_id", ""),
+                     "action": "took", "pick": r.get("kalshi_pick") or r.get("pick", ""), "game": r.get("game", ""),
+                     "league": r.get("league", ""), "book": "Kalshi (auto)", "stake": round(cost + fee, 2),
+                     "odds": pct(dec), "decimal": round(dec, 4), "line_taken": r.get("line_taken", ""),
+                     "target_odds": "", "fair_prob": "", "note": "auto-bet", "auto": True})
+        if r.get("status") in {"won", "lost", "void"}:
+            results[bid] = {"status": r["status"], "pl": float(r.get("pl") or 0), "settled_at": r.get("settled_at", "")}
+    return bets, results
 
 
 def pct(dec) -> str:
@@ -196,7 +227,7 @@ def summary(plays: list[dict], bets: list[dict], results: dict) -> dict:
             "at_or_better": (sum(float(b["decimal"]) >= american_to_decimal(b["target_odds"]) - 1e-9 for b in beat)
                              / len(beat)) if beat else None,
             "avg_ev": sum(ev) / len(ev) if ev else None,
-            "unconfirmed": [p for p in plays if p["play_id"] not in conf]}
+            "unconfirmed": [p for p in plays if p["play_id"] not in {b.get("play_id") for b in conf.values()}]}
 
 
 # ------------------------------------------------------------------ app writes (GitHub contents API)

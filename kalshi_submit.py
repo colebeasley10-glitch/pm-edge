@@ -8,7 +8,10 @@ It contains no cancel, amend, decrease, transfer, withdrawal, or autonomous
 submission path. Callers must require an explicit user approval action, with one
 owner-approved exception: league/live_sharp.py places capped $2 Sharp copies on
 its own ($2/bet, $105/day, IOC only, off unless
-LIVE_SHARP_ENABLED=1).
+LIVE_SHARP_ENABLED=1). Dec 21, 2026: sharp_auto/ places Cole-approved Sharp Plays
+limit orders ($5/play, 20 plays and $100/day, off unless SHARP_AUTO_ENABLED=1) using
+execution="LIMIT": takes what is offered at the limit, rests the rest, and Kalshi
+expires it at the expires_at timestamp (just before the game starts).
 """
 from __future__ import annotations
 
@@ -314,8 +317,10 @@ class KalshiSubmitClient:
             raise ValueError("ticker is required")
         if side not in {"YES", "NO"}:
             raise ValueError("outcome_side must be YES or NO")
-        if execution not in {"TAKE", "MAKE"}:
-            raise ValueError("execution must be TAKE or MAKE")
+        if execution not in {"TAKE", "MAKE", "LIMIT"}:
+            raise ValueError("execution must be TAKE, MAKE or LIMIT")
+        if execution == "LIMIT" and expires_at is None:
+            raise ValueError("LIMIT orders need expires_at (they must never rest into a game)")
         if count < 1:
             raise ValueError("count must be positive")
         if not (0 < max_price < 1):
@@ -338,6 +343,9 @@ class KalshiSubmitClient:
             "self_trade_prevention_type": "taker_at_cross",
             "cancel_order_on_pause": True,
         }
+        if execution == "LIMIT":
+            # Dec 21, 2026: plain limit -- fills now up to the limit, rests the rest until expires_at
+            payload["expiration_time"] = max(int(time.time()) + 60, int(expires_at))
         if execution == "MAKE":
             payload["post_only"] = True
             # Pregame maker orders expire at the event-start timestamp carried

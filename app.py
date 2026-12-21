@@ -771,6 +771,8 @@ def _my_bets():
     except Exception:
         bets = sb.load_bets()
     res, plays_ = sb.load_results(), {r["play_id"]: r for r in sp.load()}
+    ab, ar = sb.auto_bets()                 # Dec 21, 2026: Kalshi auto-bets are real bets too
+    bets, res = bets + ab, {**res, **ar}
     return sb, bets, res, plays_, sb.summary(list(plays_.values()), bets, res)
 
 
