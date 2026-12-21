@@ -1,11 +1,11 @@
 # NCAA Basketball Model — daily report 2026-12-20
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-21T03:15:33+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-21T03:30:41+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
-**Paper bankroll:** $526.00 (start $500, at risk $15.00) · ¼-Kelly comparison $533.10
-**Season to date (BET tier):** 35-29-0 · flat P/L $+26.00 (+8.3% on risk) · ¼-Kelly P/L $+33.10 · beat close 38%
+**Paper bankroll:** $530.76 (start $500, at risk $10.00) · ¼-Kelly comparison $536.57
+**Season to date (BET tier):** 36-29-0 · flat P/L $+30.76 (+9.7% on risk) · ¼-Kelly P/L $+36.57 · beat close 38%
 
 ## Qualified bets (2)
 
@@ -53,7 +53,7 @@ WHY: Model line Iowa Hawkeyes -1 vs market +2.5 (+3.7 pts) from opponent-adjuste
 LOGGED: 2026-12-20T20:00:36+00:00 · model ncaab_v1
 ```
 
-## Watch list (12) — positive EV but not a qualified bet
+## Watch list (14) — positive EV but not a qualified bet
 
 - UNC Asheville Bulldogs ML +720 (+720) · UNC Asheville Bulldogs at UAB Blazers · Mon 3:00 PM ET · EV +10.1% · min +667
 - Cornell Big Red ML -111 (-111) · Cornell Big Red at Monmouth Hawks · Mon 7:00 PM ET · EV +5.0% · min -116
