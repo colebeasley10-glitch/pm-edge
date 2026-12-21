@@ -13,8 +13,8 @@ Each round (right after a Research Lab round, see .github/workflows/sharp-auto.y
      * MARKET: the same game on Kalshi, same bet type, at the same line or up to MAX_LINE_GAP
        points BETTER for us (never worse). Spreads and totals only: moneylines are 1-10 on
        paper and Kalshi's win markets are easy to mismatch, so they stay manual.
-     * PRICE: the highest whole cent where price + Kalshi's taker fee is still at or under the
-       play's target % (the same "X% or lower" the alert gives). Never pays more than the alert.
+     * PRICE: the alert's "X% or lower" max price (whole cent, rounded down; Kalshi's fee is on
+       top -- Cole's call, Dec 21, 2026). Anything already offered cheaper fills at that price.
      * ORDER: a plain limit order. It buys whatever is offered at that price or better right
        away, and the rest waits on the book. KALSHI EXPIRES IT ITSELF just before the game
        starts, so nothing can rest into a live game even if this job never runs again.
@@ -157,14 +157,13 @@ def load_plays(path: Path | None = None) -> list[dict]:
 
 # ---------------------------------------------------------------- pricing
 def limit_price(target_prob: float) -> float | None:
-    """Highest whole cent where price + taker fee per contract <= the play's target %."""
+    """The alert's max price, rounded down to a whole cent (Dec 21, 2026: Cole chose no fee
+    adjustment). A limit order fills at the best price offered up to this, so a cheaper ask
+    is taken at the cheaper price."""
     if not target_prob or not (0 < target_prob < 1):
         return None
-    for cents in range(int(target_prob * 100), 0, -1):
-        p = cents / 100
-        if p + fee_each(p) <= target_prob + 1e-9:
-            return p if PRICE_LOW <= p <= PRICE_HIGH else None
-    return None
+    p = math.floor(target_prob * 100 + 1e-9) / 100
+    return p if PRICE_LOW <= p <= PRICE_HIGH else None
 
 
 def contracts_for(price: float, budget: float) -> int:

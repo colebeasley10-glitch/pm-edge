@@ -41,10 +41,10 @@ def aliases():
     return lab_aliases()
 
 
-def test_price_includes_fee_and_never_beats_target():
-    p = core.limit_price(1 / 2.04)          # target 49%
-    assert p == 0.47
-    assert p + core.fee_each(p) <= 1 / 2.04
+def test_price_is_alert_max_rounded_down():
+    p = core.limit_price(1 / 2.04)          # target 49.02%
+    assert p == 0.49
+    assert core.limit_price(0.4899) == 0.48
     assert core.limit_price(0.99) is None   # out of band
 
 
