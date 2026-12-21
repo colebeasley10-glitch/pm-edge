@@ -187,3 +187,8 @@ def test_hand_bets_and_pre_golive_alerts_left_alone():
     assert core.new_plays([play()], [], NOW, {"111-total"}) == []
     early = play(alert_time=core.iso(core.GO_LIVE - timedelta(minutes=1)))
     assert core.new_plays([early], [], core.GO_LIVE + timedelta(minutes=5)) == []
+
+
+def test_forced_plays_skip_age_rules():
+    early = play(play_id="1642231961-total", alert_time=core.iso(core.GO_LIVE - timedelta(hours=3)))
+    assert [p["play_id"] for p in core.new_plays([early], [], NOW)] == ["1642231961-total"]

@@ -61,6 +61,8 @@ SERIES = {                      # Sharp Plays league -> Kalshi series for spread
     "NCAA": {"spread": "KXNCAAFSPREAD", "total": "KXNCAAFTOTAL"},
 }
 GO_LIVE = datetime(2026, 12, 21, 16, 0, tzinfo=timezone.utc)   # alerts before this stay manual
+# Dec 21, 2026: earlier A+ alerts Cole asked to try on Kalshi anyway (exempt from GO_LIVE and MAX_PLAY_AGE)
+FORCE_PLAYS = {"1642231961-total", "1642228338-total", "1642231962-total"}
 SKIP_LEAGUES = {"NFL"}          # Sharp Plays never alerts NFL (loses on paper)
 RESTING, FILLED, EXPIRED, REJECTED, SKIPPED = "resting", "filled", "expired", "rejected", "skipped"
 FIELDS = ["client_order_id", "order_id", "placed_at", "day", "mode", "play_id", "ticker", "side", "pick",
@@ -337,8 +339,9 @@ def new_plays(plays: list[dict], rows: list[dict], now: datetime, hand_bets: set
         start, alerted = parse_dt(p.get("game_start")), parse_dt(p.get("alert_time"))
         if p.get("play_id") in seen or p.get("status") != "open" or p.get("league") in SKIP_LEAGUES:
             continue
-        if not start or not alerted or alerted < GO_LIVE or now - alerted > MAX_PLAY_AGE \
-                or start - START_BUFFER - now < MIN_LIFE:
+        forced = p.get("play_id") in FORCE_PLAYS
+        if not start or not alerted or start - START_BUFFER - now < MIN_LIFE or \
+                (not forced and (alerted < GO_LIVE or now - alerted > MAX_PLAY_AGE)):
             continue
         out.append(p)
     return sorted(out, key=lambda p: p.get("alert_time") or "")
