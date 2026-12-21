@@ -35,6 +35,37 @@ def push(title: str, message: str, play_id: str | None = None, url_title: str = 
         return False
 
 
+def check_acks(rows: list[dict], plays: list[dict], status: dict) -> set[str]:
+    """One tap on the ✋ Novig buzz's Acknowledge = "got it on Novig" (logged to the bet tracker).
+    Exact stake/price still come from his daily Novig screenshots."""
+    import alert_gate
+    from research_lab import sharp_bets
+    by_id = {p["play_id"]: p for p in plays}
+    done: set[str] = set()
+    for r in rows:
+        if not r.get("novig_receipt") or r.get("novig_ack"):
+            if r.get("novig_ack") == "yes":
+                done.add(r.get("play_id"))
+            continue
+        a = alert_gate.acked(r["novig_receipt"])
+        if a == "expired":
+            r["novig_ack"] = "expired"
+        elif a == "yes":
+            play = by_id.get(r["play_id"]) or {"play_id": r["play_id"], "pick": r.get("pick", ""),
+                                               "game": r.get("game", ""), "league": r.get("league", "")}
+            try:
+                price = sharp_bets.pct(play.get("target_decimal")) or "50%"
+                sharp_bets.append_remote(sharp_bets.make_bet(
+                    play, action="took", book="Novig", stake=10.0, odds=price,
+                    note="one tap (Acknowledge) on Novig buzz; exact price from screenshot"))
+                r["novig_ack"] = "yes"
+                done.add(r["play_id"])
+                status.setdefault("novig_acks", []).append(r.get("pick"))
+            except Exception as exc:
+                status["novig_ack_error"] = f"{type(exc).__name__}: {str(exc)[:120]}"
+    return done
+
+
 def series_events_all(k, series: str, max_pages: int = 10) -> list[dict]:
     """Every open event of a series, following Kalshi's cursor (college basketball has far more than
     one page of 200; Dec 21, 2026: SIUE/UMKC sat on page 2 and was missed)."""
@@ -110,6 +141,12 @@ def main() -> dict:
         hand = {b["play_id"] for b in sharp_bets.load_bets() if b.get("action") == "took"}
     except Exception:
         hand = set()
+    answered = check_acks(rows, plays, status) | hand
+    try:
+        from research_lab import sharp_bets
+        answered |= {b["play_id"] for b in sharp_bets.load_bets()}
+    except Exception:
+        pass
     todo = core.new_plays(plays, rows, now, hand)
     status["new_plays"] = len(todo)
     if todo and stop:
@@ -133,15 +170,25 @@ def main() -> dict:
             room = core.daily_budget() - spent
         new = core.plan(todo, rows, events, lab_aliases(), now, mode, room=room, hand_bets=hand)
         rejected_before = any(r.get("status") == core.REJECTED and r.get("day") == core.et_day(now) for r in rows)
+        pushed = {x["play_id"]: x for x in rows if x.get("novig_receipt") or x.get("novig_pushed") == "1"}
         retried = {r["play_id"] for r in new}   # one row per play: a fresh try replaces a "not on Kalshi" skip
         rows[:] = [x for x in rows if not (core.retry_skip(x) and x.get("play_id") in retried)]
         plays_by_id = {p["play_id"]: p for p in plays}
         for r in new:
             # Dec 21, 2026: Kalshi can't take it -> one buzz to bet it on Novig by hand (logged = tracked)
-            if live and r["status"] == core.SKIPPED and core.hand_note(r) \
-                    and not any(x.get("play_id") == r["play_id"] and x.get("novig_pushed") for x in rows):
+            # Dec 21, 2026 fix: the old skip row was dropped above, so the same buzz went out every
+            # round. Carry the earlier buzz over instead of sending it again.
+            old = pushed.get(r["play_id"])
+            if old is not None:
+                for k in ("novig_pushed", "novig_receipt", "novig_ack"):
+                    if old.get(k):
+                        r[k] = old[k]
+            elif live and r["status"] == core.SKIPPED and core.hand_note(r) and r["play_id"] not in answered:
+                import alert_gate
                 title, msg = core.novig_alert(r, plays_by_id.get(r["play_id"], {}))
-                r["novig_pushed"] = "1" if push(title, msg, r["play_id"], html=True) else "0"
+                receipt = alert_gate.send_ack("sharp_plays", title, msg)
+                r["novig_pushed"] = "1" if receipt else "0"
+                r["novig_receipt"] = receipt or ""
             if live and r["status"] == core.RESTING:
                 core.place(client, r)
                 if (core.f(r.get("filled"), 0) or 0) > 0:

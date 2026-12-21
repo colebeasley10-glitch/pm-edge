@@ -43,6 +43,44 @@ def keys() -> tuple[str, str]:
     return os.getenv("SHARPIQ_PUSH_USER", "").strip(), os.getenv("SHARPIQ_PUSH_TOKEN", "").strip()
 
 
+RECEIPT_URL = "https://api.pushover.net/1/receipts/{}.json"
+
+
+def send_ack(source: str, title: str, message: str, *, post=requests.post) -> str | None:
+    """Dec 21, 2026: a buzz with Pushover's one-tap "Acknowledge" button (emergency priority, but
+    set to never repeat). Returns the receipt id to poll, or None if it wasn't sent."""
+    if source not in allowed():
+        print(f"ALERT MUTED ({source}):", title)
+        return None
+    user, token = keys()
+    if not user or not token:
+        print(f"ALERT SKIPPED (no SHARPIQ_PUSH keys, {source}):", title)
+        return None
+    payload = {"token": token, "user": user, "title": title[:250], "message": message[:1024],
+               "priority": "2", "retry": "10800", "expire": "10800", "sound": "pushover"}
+    try:
+        r = post(PUSH_URL, data=payload, timeout=15)
+        if getattr(r, "status_code", 500) >= 400:
+            print("Pushover ack error:", r.status_code, getattr(r, "text", "")[:300])
+            return None
+        return (r.json() or {}).get("receipt") or None
+    except Exception as exc:
+        print("Pushover ack error:", exc)
+        return None
+
+
+def acked(receipt: str, get=requests.get) -> str:
+    """'yes' once he tapped Acknowledge, 'expired' when the window closed untapped, else ''."""
+    _, token = keys()
+    try:
+        d = get(RECEIPT_URL.format(receipt), params={"token": token}, timeout=15).json() or {}
+    except Exception:
+        return ""
+    if str(d.get("acknowledged")) == "1":
+        return "yes"
+    return "expired" if str(d.get("expired")) == "1" else ""
+
+
 def send(source: str, title: str, message: str, url: str | None = None, *, url_title: str = "Open",
          priority: int = 1, post=requests.post, html: bool = False) -> bool:
     """Push one alert if `source` is allowed. Returns True only when Pushover accepted it."""
