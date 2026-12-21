@@ -44,7 +44,7 @@ def keys() -> tuple[str, str]:
 
 
 def send(source: str, title: str, message: str, url: str | None = None, *, url_title: str = "Open",
-         priority: int = 1, post=requests.post) -> bool:
+         priority: int = 1, post=requests.post, html: bool = False) -> bool:
     """Push one alert if `source` is allowed. Returns True only when Pushover accepted it."""
     if source not in allowed():
         print(f"ALERT MUTED ({source}):", title)
@@ -57,6 +57,8 @@ def send(source: str, title: str, message: str, url: str | None = None, *, url_t
                "priority": str(priority)}
     if url:
         payload["url"], payload["url_title"] = url, url_title
+    if html:   # Dec 21, 2026: Pushover renders <a href> links in the message (one-tap answers)
+        payload["html"] = "1"
     try:
         r = post(PUSH_URL, data=payload, timeout=15)
     except requests.RequestException as exc:

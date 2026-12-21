@@ -223,4 +223,4 @@ def test_novig_alert_only_for_kalshi_misses():
     assert not core.hand_note({"note": "daily limit of 20 plays reached"})
     title, msg = core.novig_alert({"pick": "Over 140.5", "game": "SIUE at UMKC", "starts": core.iso(START)},
                                   {"target_decimal": "2.0688"})
-    assert title == "✋ Novig: Over 140.5 · 48.3% or lower" and "Not on Kalshi" in msg
+    assert title == "✋ Novig: Over 140.5 · 48.3% or lower" and "Not on Kalshi" in msg and "ans=got" in msg

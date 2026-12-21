@@ -516,7 +516,11 @@ def novig_alert(r: dict, play: dict) -> tuple[str, str]:
     price = dec_pct(play.get("target_decimal")) if play.get("target_decimal") else ""
     start = parse_dt(r.get("starts"))
     when = f" · {start.astimezone(EASTERN).strftime('%-I:%M %p')}" if start else ""
-    return (f"✋ Novig: {r.get('pick')} · {price} or lower", f"Not on Kalshi. {r.get('game')}{when}")
+    from urllib.parse import quote
+    link = "{APP}/Research_Lab_Sharp_Plays?play=" + quote(str(r.get("play_id") or ""))
+    return (f"✋ Novig: {r.get('pick')} · {price} or lower",
+            f"Not on Kalshi. {r.get('game')}{when}\n\n"
+            f"<a href=\"{link}&ans=got\">✅ Got it</a>     <a href=\"{link}&ans=tried\">🤷 Tried, missed</a>")
 
 
 def pct(price) -> str:

@@ -72,6 +72,14 @@ if _quick is not None and _quick["play_id"] not in {b.get("play_id") for b in co
     st.markdown(f"**{_quick['pick']}** · {_quick['game']} · max {sb.pct(_quick['target_decimal'])}")
     q1, q2 = st.columns(2)
     _ans = None
+    _tap = st.query_params.get("ans")          # one tap straight from the ✋ Novig notification
+    if _tap == "got":
+        _ans = sb.make_bet(_quick, action="took", book="Novig", stake=10.0, odds=sb.pct(_quick["target_decimal"]),
+                           note="one-tap from Novig buzz; exact price from screenshot")
+    elif _tap == "tried":
+        _ans = sb.make_bet(_quick, action="missed", note="tried on Novig")
+    if _tap:
+        del st.query_params["ans"]
     if q1.button("✅ Got it on Novig", type="primary", use_container_width=True):
         _ans = sb.make_bet(_quick, action="took", book="Novig", stake=10.0, odds=sb.pct(_quick["target_decimal"]),
                            note="one-tap from Novig buzz; exact price from screenshot")
