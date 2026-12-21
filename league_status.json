@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-21T11:45:50.813939Z",
+ "ran_at": "2026-12-21T12:01:04.814655Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -26,35 +26,39 @@
      "ticker": "KXIDNSLGAME-26DEC22PJEPEJ-PEJ",
      "side": "NO",
      "ask": 0.18,
-     "fair": 0.941,
-     "edge": 0.7506
+     "fair": 0.94,
+     "edge": 0.7496
+    },
+    {
+     "ticker": "KXNCAAWBGAME-26DEC21FGCUAC-AC",
+     "side": "NO",
+     "ask": 0.23,
+     "fair": 0.67,
+     "edge": 0.4274
     },
     {
      "ticker": "KXNCAAWBGAME-26DEC21FGCUAC-FGCU",
      "side": "YES",
      "ask": 0.23,
-     "fair": 0.665,
-     "edge": 0.4224
-    },
-    {
-     "ticker": "KXNCAAWBGAME-26DEC21FGCUAC-AC",
-     "side": "NO",
-     "ask": 0.24,
-     "fair": 0.665,
-     "edge": 0.4121
+     "fair": 0.67,
+     "edge": 0.4274
     }
    ],
    "shadow_opened": 0,
    "diag": {
     "poly_events": 600,
-    "poly_games": 151,
-    "kalshi_events": 764,
+    "poly_games": 152,
+    "kalshi_events": 768,
     "matched": 92,
     "priced": 177,
     "best_gaps": [
      [
-      0.435,
+      0.44,
       "KXNCAAWBGAME-26DEC21FGCUAC-FGCU"
+     ],
+     [
+      0.025,
+      "KXDOTA2GAME-26DEC210800RECSTA-REC"
      ],
      [
       0.015,
@@ -62,15 +66,7 @@
      ],
      [
       0.015,
-      "KXKHLGAME-26DEC210730ADMSIB-SIB"
-     ],
-     [
-      0.015,
       "KXDOTA2GAME-26DEC211100MODUSYES-MODUS"
-     ],
-     [
-      0.01,
-      "KXNCAAMBGAME-26DEC21BRADUNI-UNI"
      ],
      [
       0.005,
@@ -83,6 +79,10 @@
      [
       0.005,
       "KXNHLGAME-26DEC22NJNYR-NYR"
+     ],
+     [
+      0.005,
+      "KXNHLGAME-26DEC21CARVGK-CAR"
      ]
     ]
    }
@@ -94,28 +94,83 @@
   },
   "sharp": {
    "picks_found": 4,
-   "opened": 3,
+   "opened": 1,
    "skipped": {
-    "same_game": 1
+    "same_game": 1,
+    "already_holding": 2
    },
    "diag": {
-    "skipped_settles_late": 2
+    "skipped_settles_late": 3
    }
   },
   "crypto": {
-   "picks_found": 0,
+   "picks_found": 4,
    "opened": 0,
    "skipped": {},
    "benched": true,
-   "shadow": [],
+   "shadow": [
+    {
+     "ticker": "KXETHD-26DEC2108-T1484.99",
+     "side": "NO",
+     "ask": 0.07,
+     "fair": 0.2439,
+     "edge": 0.1693
+    },
+    {
+     "ticker": "KXETHD-26DEC2108-T1489.99",
+     "side": "NO",
+     "ask": 0.2,
+     "fair": 0.3619,
+     "edge": 0.1507
+    },
+    {
+     "ticker": "KXETHD-26DEC2108-T1504.99",
+     "side": "YES",
+     "ask": 0.11,
+     "fair": 0.2542,
+     "edge": 0.1373
+    },
+    {
+     "ticker": "KXETHD-26DEC2108-T1479.99",
+     "side": "NO",
+     "ask": 0.03,
+     "fair": 0.1502,
+     "edge": 0.1181
+    }
+   ],
    "shadow_opened": 0,
    "diag": {
-    "markets_priced": 0,
+    "markets_priced": 608,
     "vol": {
-     "BTC-USD": 0.006042606757451407,
-     "ETH-USD": 0.007964362640305436
+     "BTC-USD": 0.006037325368198823,
+     "ETH-USD": 0.007968977510281645
     },
-    "best": []
+    "best": [
+     [
+      -0.184,
+      "KXETHD-26DEC2108-T1484.99"
+     ],
+     [
+      -0.172,
+      "KXETHD-26DEC2108-T1489.99"
+     ],
+     [
+      0.144,
+      "KXETHD-26DEC2108-T1504.99"
+     ],
+     [
+      -0.13,
+      "KXETHD-26DEC2108-T1479.99"
+     ],
+     [
+      0.123,
+      "KXETHD-26DEC2108-T1499.99"
+     ],
+     [
+      -0.121,
+      "KXBTCD-26DEC2108-T44899.99"
+     ]
+    ]
    }
   }
  },
@@ -126,7 +181,7 @@
   "0": "20261027"
  },
  "update": {
-  "marked": 15,
+  "marked": 17,
   "settled": 0
  },
  "shadow_update": {
@@ -157,16 +212,16 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 9239,
+   "picks": 9240,
    "open": 19,
    "won": 5167,
-   "lost": 4053,
-   "pl": -3008.7699999998963,
-   "risked": 92393.35999999924,
-   "clv_sum": -5108.920000000001,
-   "clv_n": 9113,
-   "roi": -0.03256478604090079,
-   "clv": -0.5606188960825196
+   "lost": 4054,
+   "pl": -3019.0799999998962,
+   "risked": 92403.66999999924,
+   "clv_sum": -5146.420000000001,
+   "clv_n": 9114,
+   "roi": -0.032672728258519614,
+   "clv": -0.5646719332894449
   },
   {
    "strategy": "weather",
