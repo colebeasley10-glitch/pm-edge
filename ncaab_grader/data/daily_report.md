@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-21
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-21T22:00:38+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-21T22:15:49+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -69,11 +69,11 @@ LOGGED: 2026-12-20T20:00:36+00:00 · model ncaab_v1
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $393.53 · 309-314-0 · logged this run 0 · open 15
+Bankroll $388.38 · 310-316-0 · logged this run 0 · open 12
 
 ## Data gaps
 
-- no line posted yet (30): Grace Christian Tigers @ Eastern Michigan Eagles, Omaha Mavericks @ Howard Bison, Reinhardt Eagles @ Kennesaw State Owls, Wright State-Lake Lakers @ Southern Indiana Screaming Eagles, Justice Lions @ Utah Valley Wolverines, Nelson American Indian Warriors @ New Mexico State Aggies, Kent State Golden Flashes @ UTEP Miners, Providence (MT) Argonauts @ Montana Grizzlies, Saint Mary of the Woods Pomeroys @ Southeast Missouri State Redhawks, Western Kentucky Hilltoppers @ Tulane Green Wave, Coastal Carolina Chanticleers @ William & Mary Tribe, Charleston Southern Buccaneers @ IU Indianapolis Jaguars, Sacred Heart Pioneers @ Kentucky Wildcats, Huston Tillotson Rams @ UTSA Roadrunners, Kean Cougars @ Saint Peter's Peacocks …
-- possession data coverage: 0.988
+- no line posted yet (30): Grace Christian Tigers @ Eastern Michigan Eagles, Reinhardt Eagles @ Kennesaw State Owls, Wright State-Lake Lakers @ Southern Indiana Screaming Eagles, Justice Lions @ Utah Valley Wolverines, Nelson American Indian Warriors @ New Mexico State Aggies, Kent State Golden Flashes @ UTEP Miners, Providence (MT) Argonauts @ Montana Grizzlies, Saint Mary of the Woods Pomeroys @ Southeast Missouri State Redhawks, Western Kentucky Hilltoppers @ Tulane Green Wave, Coastal Carolina Chanticleers @ William & Mary Tribe, Charleston Southern Buccaneers @ IU Indianapolis Jaguars, Sacred Heart Pioneers @ Kentucky Wildcats, Huston Tillotson Rams @ UTSA Roadrunners, Kean Cougars @ Saint Peter's Peacocks, Apprentice School Builders @ Old Dominion Monarchs …
+- possession data coverage: 0.986
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
