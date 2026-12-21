@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-21
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-21T23:00:41+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-21T23:15:30+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -66,11 +66,11 @@ LOGGED: 2026-12-20T20:00:36+00:00 · model ncaab_v1
 - OVER 145.5 (-105) · McNeese Cowboys at East Texas A&M Lions · Mon 7:30 PM ET · EV +1.8% · min -102
 - OVER 147.5 (-105) · Oklahoma Sooners at SMU Mustangs · Tue 8:30 PM ET · EV +1.7% · min -102
 - OVER 144.5 (-105) · Jacksonville State Gamecocks at Wichita State Shockers · Mon 7:00 PM ET · EV +1.7% · min -102
-- OVER 167.5 (-105) · North Dakota State Bison at Cal State Northridge Matadors · Tue 10:00 PM ET · EV +1.7% · min -102
+- OVER 150.5 (-105) · North Dakota Fighting Hawks at Colorado Buffaloes · Tue 3:00 PM ET · EV +1.7% · min -102
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $388.38 · 310-316-0 · logged this run 2 · open 14
+Bankroll $388.38 · 310-316-0 · logged this run 0 · open 14
 
 ## Data gaps
 
