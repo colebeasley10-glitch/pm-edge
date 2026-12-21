@@ -26,12 +26,37 @@ def push(title: str, message: str) -> bool:
         return False
 
 
+def series_events_all(k, series: str, max_pages: int = 10) -> list[dict]:
+    """Every open event of a series, following Kalshi's cursor (college basketball has far more than
+    one page of 200; Dec 21, 2026: SIUE/UMKC sat on page 2 and was missed)."""
+    from pmedge.kalshi import normalize_market
+    from research_lab.public_data import with_matchup
+    out, cursor = [], None
+    for _ in range(max_pages):
+        params = {"series_ticker": series, "status": "open", "with_nested_markets": "true", "limit": 200}
+        if cursor:
+            params["cursor"] = cursor
+        data = k._get("/events", params)
+        for e in data.get("events") or []:
+            ms = []
+            for raw in e.get("markets") or []:
+                m = normalize_market(raw)
+                m["title"] = with_matchup(e.get("title") or "", m["title"])
+                ms.append(m)
+            out.append({"event_ticker": e.get("event_ticker") or "", "title": e.get("title") or "",
+                        "series_ticker": series, "markets": ms})
+        cursor = data.get("cursor")
+        if not cursor or not data.get("events"):
+            break
+    return out
+
+
 def fetch_events(series: set[str]) -> tuple[dict[str, list[dict]], list[str]]:
     from research_lab.public_data import PublicKalshi, PublicDataError
     k, out, errors = PublicKalshi(), {}, []
     for s in sorted(series):
         try:
-            out[s] = k.series_events(s)
+            out[s] = series_events_all(k, s)
         except PublicDataError as exc:
             errors.append(f"{s}: {str(exc)[:80]}")
     return out, errors
@@ -88,6 +113,7 @@ def main() -> dict:
         from research_lab.pinnacle import lab_aliases
         series = {core.SERIES.get(p["league"], {}).get(p["market"]) for p in todo} - {None}
         events, errors = fetch_events(series)
+        status["kalshi_events"] = {k: len(v) for k, v in events.items()}
         if errors:
             status["kalshi_errors"] = errors
         room = None
