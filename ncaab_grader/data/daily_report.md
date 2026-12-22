@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-22
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-22T23:15:30+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-22T23:30:30+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,10 +11,9 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (10) — positive EV but not a qualified bet
+## Watch list (9) — positive EV but not a qualified bet
 
 - Princeton Tigers ML -112 (-112) · Temple Owls at Princeton Tigers · Tue 7:00 PM ET · EV +5.3% · min -117
-- Villanova Wildcats ML -134 (-134) · Providence Friars at Villanova Wildcats · Tue 6:30 PM ET · EV +2.9% · min -134
 - Georgia Tech Yellow Jackets ML -412 (-412) · Longwood Lancers at Georgia Tech Yellow Jackets · Tue 7:00 PM ET · EV +2.7% · min -406
 - OVER 147.5 (-105) · Oklahoma Sooners at SMU Mustangs · Tue 8:30 PM ET · EV +1.7% · min -102
 - OVER 167.5 (-105) · North Dakota State Bison at Cal State Northridge Matadors · Tue 10:00 PM ET · EV +1.7% · min -102
