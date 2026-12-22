@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-22
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-22T05:45:29+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-22T06:00:37+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -28,11 +28,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $362.41 · 313-324-0 · logged this run 1 · open 18
+Bankroll $362.41 · 313-324-0 · logged this run 0 · open 18
 
 ## Data gaps
 
 - no line posted yet (12): Saint Mary of the Woods Pomeroys @ Southeast Missouri State Redhawks, Huston Tillotson Rams @ UTSA Roadrunners, Kean Cougars @ Saint Peter's Peacocks, Apprentice School Builders @ Old Dominion Monarchs, Coastal Georgia Mariner @ Georgia State Panthers, Southwest Mustangs @ North Texas Mean Green, Cornerstone CORNERSTNE @ Bowling Green Falcons, East West Phantoms @ Eastern Illinois Panthers, Northwest University Eagles @ Montana State Bobcats, Grace (CA) Talons @ Cal State Fullerton Titans, Central Baptist Mustangs @ Oral Roberts Golden Eagles, Crowley's Ridge Pioneers @ Arkansas State Red Wolves
-- possession data coverage: 0.988
+- possession data coverage: 0.989
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
