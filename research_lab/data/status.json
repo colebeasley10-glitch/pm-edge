@@ -20,7 +20,7 @@
   "title": "\ud83e\uddea Research Lab (PAPER) 12/21"
  },
  "last_run": {
-  "at": "2026-12-22T21:51:55.320367Z",
+  "at": "2026-12-22T22:02:40.524430Z",
   "best_price": {
    "compared": 0,
    "new_picks": 0,
@@ -28,21 +28,21 @@
   },
   "bet_queue": {
    "alerted": 0,
-   "candidates": 20,
-   "eligible_lanes": 15,
+   "candidates": 16,
+   "eligible_lanes": 14,
    "queued": 0,
    "settled": 0
   },
   "book_errors": 0,
   "coles_plays": {
-   "app_props": 12642,
+   "app_props": 12676,
    "apps": {
     "PrizePicks": {
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.prizepicks.com/projections?per_page=2000&single_stat=true&game_mode=pickem",
      "props": null,
      "skipped": {
-      "event_type": 976,
-      "not_standard": 29693
+      "event_type": 969,
+      "not_standard": 29945
      },
      "tried": [
       "partner-api.prizepicks.com/projections: 200 but 0 usable",
@@ -52,13 +52,13 @@
     },
     "Sleeper": {
      "error": null,
-     "props": 2984,
+     "props": 3009,
      "tried": null,
      "url": null
     },
     "Underdog": {
      "error": null,
-     "props": 9658,
+     "props": 9667,
      "tried": [
       "api.underdogfantasy.com/beta/v7/over_under_lines: 404",
       "api.underdogfantasy.com/beta/v6/over_under_lines: 426"
@@ -69,8 +69,8 @@
    "best_of": {
     "added": 0,
     "top_lanes": [
-     "Hunter's Plays v2",
      "Sharp Plays (line steam)",
+     "Hunter's Plays v2",
      "NCAAB Model \u2014 bets (flat $5)"
     ]
    },
@@ -86,7 +86,7 @@
    ],
    "clv_tracked": 2,
    "edges": 0,
-   "matched": 1136,
+   "matched": 1134,
    "new_plays": 0,
    "pushed": 0,
    "settled": 0,
@@ -94,6 +94,7 @@
   },
   "data_failures": [],
   "ev": {
+   "book_offers": 26,
    "books": {
     "credits_today": 3,
     "daily_credits": 6,
@@ -104,11 +105,13 @@
     "taken_at": "2026-12-22T05:03:00.473204Z"
    },
    "errors": [],
-   "games": 0,
-   "picks": 0
+   "games": 31,
+   "kalshi_offers": 4,
+   "picks": 82,
+   "polymarket_offers": 42
   },
   "maker_candidates": {
-   "candidates": 0,
+   "candidates": 24,
    "sharp_agrees": 0
   },
   "my_bets": {
@@ -124,43 +127,55 @@
    "settled": 0
   },
   "odds_fam_board": {
-   "arbs_possible": 0,
+   "arbs_possible": 64,
    "bets_graded": 0,
    "clv_scored": 0,
    "props": 1352,
-   "rows": 1352
+   "rows": 1434
   },
   "paper_only": true,
   "pinnacle": {
    "budget": 90,
    "errors": [],
-   "fetched": [],
-   "kalshi_markets": 0,
-   "matched": 0,
-   "note": "no Pinnacle fetch due this round",
-   "pinnacle_games": 0,
-   "requests_today": 63,
-   "samples": [],
-   "skipped": [
-    "basketball: next in 10 min",
-    "football: next in 41 min",
-    "hockey: next in 116 min",
-    "baseball: next in 40 min",
-    "soccer: next in 130 min",
-    "tennis: next in 85 min"
+   "fetched": [
+    "basketball"
    ],
-   "unmatched": {}
+   "kalshi_markets": 690,
+   "matched": 14,
+   "pinnacle_games": 59,
+   "requests_today": 64,
+   "samples": [
+    "no_pinnacle_match: Dallas vs Golden State: Dallas wins",
+    "no_pinnacle_match: Dallas vs Golden State: Golden State wins",
+    "no_pinnacle_match: Charlotte vs Orlando: Charlotte wins",
+    "no_pinnacle_match: Charlotte vs Orlando: Orlando wins",
+    "no_pinnacle_match: Cleveland vs Washington: Cleveland wins",
+    "no_pinnacle_match: Cleveland vs Washington: Washington wins",
+    "no_pinnacle_match: Detroit vs Atlanta: Detroit wins",
+    "no_pinnacle_match: Detroit vs Atlanta: Atlanta wins"
+   ],
+   "skipped": [
+    "football: next in 30 min",
+    "hockey: next in 105 min",
+    "baseball: next in 29 min",
+    "soccer: next in 120 min",
+    "tennis: next in 74 min"
+   ],
+   "unmatched": {
+    "no_pinnacle_match": 620,
+    "pinnacle_line_not_offered": 56
+   }
   },
   "prop_board": {
-   "new_plays": 0,
-   "props": 0,
+   "new_plays": 1,
+   "props": 113,
    "pushed": 0,
    "settled": 0
   },
   "reconciled": true,
   "sharp_bets": 0,
   "sharp_plays": {
-   "games": 0,
+   "games": 55,
    "new_plays": 0,
    "pushed": 0,
    "settled": 0
@@ -168,7 +183,7 @@
   "sleeper": {
    "edges": 0,
    "errors": [],
-   "lines": 1429,
+   "lines": 1434,
    "matched_props": 103,
    "unmatched_stats": [
     "anytime_touchdowns",
@@ -220,17 +235,17 @@
   "strategies": {
    "EV_FINDER_v2": {
     "filled": 0,
-    "no_fill": 0,
+    "no_fill": 1,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 1,
     "reconcile_problems": [],
     "rejected": 0,
-    "scanned": 0,
+    "scanned": 82,
     "settle": {
-     "marked": 25,
-     "pending": 27,
-     "settled": 0
+     "marked": 24,
+     "pending": 26,
+     "settled": 1
     }
    },
    "EV_FINDER_v3": {
@@ -241,15 +256,15 @@
     "qualified": 0,
     "reconcile_problems": [],
     "rejected": 0,
-    "scanned": 0,
+    "scanned": 82,
     "settle": {
      "marked": 18,
-     "pending": 19,
-     "settled": 0
+     "pending": 18,
+     "settled": 1
     }
    }
   }
  },
- "last_success": "2026-12-22T21:51:55.320367Z",
+ "last_success": "2026-12-22T22:02:40.524430Z",
  "report_sent": "20261031"
 }
