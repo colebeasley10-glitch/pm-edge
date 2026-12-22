@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-21
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-22T03:15:30+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-22T03:30:41+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,12 +11,14 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (10) — positive EV but not a qualified bet
+## Watch list (13) — positive EV but not a qualified bet
 
 - Princeton Tigers ML -112 (-112) · Temple Owls at Princeton Tigers · Tue 7:00 PM ET · EV +5.3% · min -117
 - Wofford Terriers ML -112 (-112) · Western Carolina Catamounts at Wofford Terriers · Tue 6:00 PM ET · EV +5.1% · min -117
 - Wofford Terriers -1.5 (+108) · Western Carolina Catamounts at Wofford Terriers · Tue 6:00 PM ET · EV +4.4% · min +103
 - Villanova Wildcats ML -134 (-134) · Providence Friars at Villanova Wildcats · Tue 6:30 PM ET · EV +2.9% · min -134
+- IU Indianapolis Jaguars ML -156 (-156) · Charleston Southern Buccaneers at IU Indianapolis Jaguars · Tue 12:00 PM ET · EV +2.2% · min -153
+- OVER 148.5 (-105) · American University Eagles at Pennsylvania Quakers · Tue 6:00 PM ET · EV +1.7% · min -102
 - OVER 147.5 (-105) · Oklahoma Sooners at SMU Mustangs · Tue 8:30 PM ET · EV +1.7% · min -102
 - OVER 150.5 (-105) · North Dakota Fighting Hawks at Colorado Buffaloes · Tue 3:00 PM ET · EV +1.7% · min -102
 - OVER 167.5 (-105) · North Dakota State Bison at Cal State Northridge Matadors · Tue 10:00 PM ET · EV +1.7% · min -102
@@ -26,11 +28,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $372.41 · 313-322-0 · logged this run 0 · open 9
+Bankroll $367.41 · 313-323-0 · logged this run 8 · open 16
 
 ## Data gaps
 
-- no line posted yet (30): Saint Mary of the Woods Pomeroys @ Southeast Missouri State Redhawks, Charleston Southern Buccaneers @ IU Indianapolis Jaguars, Huston Tillotson Rams @ UTSA Roadrunners, Kean Cougars @ Saint Peter's Peacocks, Apprentice School Builders @ Old Dominion Monarchs, Coastal Georgia Mariner @ Georgia State Panthers, Fairfield Stags @ New Hampshire Wildcats, Alabama A&M Bulldogs @ NC State Wolfpack, Southwest Mustangs @ North Texas Mean Green, Texas Southern Tigers @ Rice Owls, Cornerstone CORNERSTNE @ Bowling Green Falcons, East West Phantoms @ Eastern Illinois Panthers, Northwest University Eagles @ Montana State Bobcats, Coppin State Eagles @ James Madison Dukes, Jackson State Tigers @ Louisiana Tech Bulldogs …
-- possession data coverage: 0.981
+- no line posted yet (15): Saint Mary of the Woods Pomeroys @ Southeast Missouri State Redhawks, Huston Tillotson Rams @ UTSA Roadrunners, Kean Cougars @ Saint Peter's Peacocks, Apprentice School Builders @ Old Dominion Monarchs, Coastal Georgia Mariner @ Georgia State Panthers, Southwest Mustangs @ North Texas Mean Green, Cornerstone CORNERSTNE @ Bowling Green Falcons, East West Phantoms @ Eastern Illinois Panthers, Northwest University Eagles @ Montana State Bobcats, Grace (CA) Talons @ Cal State Fullerton Titans, Fairleigh Dickinson Knights @ Indiana Hoosiers, Elon Phoenix @ Radford Highlanders, Central Baptist Mustangs @ Oral Roberts Golden Eagles, Crowley's Ridge Pioneers @ Arkansas State Red Wolves, Alabama State Hornets @ Hawai'i Rainbow Warriors
+- possession data coverage: 0.978
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
