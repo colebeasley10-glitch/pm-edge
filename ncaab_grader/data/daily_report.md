@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-22
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-22T22:00:38+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-22T22:15:32+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -28,11 +28,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $367.08 · 314-324-0 · logged this run 0 · open 26
+Bankroll $366.98 · 315-325-0 · logged this run 0 · open 24
 
 ## Data gaps
 
 - no line posted yet (3): Central Baptist Mustangs @ Oral Roberts Golden Eagles, Crowley's Ridge Pioneers @ Arkansas State Red Wolves, WVU Tech Golden Bears @ Marshall Thundering Herd
-- possession data coverage: 0.989
+- possession data coverage: 0.987
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
