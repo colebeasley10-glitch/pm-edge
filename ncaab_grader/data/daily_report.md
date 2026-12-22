@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-22
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-22T17:45:32+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-22T18:00:39+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,7 +11,7 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (24) — positive EV but not a qualified bet
+## Watch list (23) — positive EV but not a qualified bet
 
 - Princeton Tigers ML -112 (-112) · Temple Owls at Princeton Tigers · Tue 7:00 PM ET · EV +5.3% · min -117
 - Wofford Terriers ML -112 (-112) · Western Carolina Catamounts at Wofford Terriers · Tue 6:00 PM ET · EV +5.1% · min -117
@@ -32,7 +32,7 @@ Bankroll $362.41 · 313-324-0 · logged this run 0 · open 24
 
 ## Data gaps
 
-- no line posted yet (17): Huston Tillotson Rams @ UTSA Roadrunners, Kean Cougars @ Saint Peter's Peacocks, Apprentice School Builders @ Old Dominion Monarchs, Coastal Georgia Mariner @ Georgia State Panthers, Southwest Mustangs @ North Texas Mean Green, Cornerstone CORNERSTNE @ Bowling Green Falcons, East West Phantoms @ Eastern Illinois Panthers, Northwest University Eagles @ Montana State Bobcats, Grace (CA) Talons @ Cal State Fullerton Titans, Central Baptist Mustangs @ Oral Roberts Golden Eagles, Crowley's Ridge Pioneers @ Arkansas State Red Wolves, NJIT Highlanders @ Wagner Seahawks, Ohio Bobcats @ Robert Morris Colonials, Georgetown Hoyas @ UConn Huskies, New Mexico Lobos @ Boise State Broncos …
+- no line posted yet (15): Southwest Mustangs @ North Texas Mean Green, Cornerstone CORNERSTNE @ Bowling Green Falcons, East West Phantoms @ Eastern Illinois Panthers, Northwest University Eagles @ Montana State Bobcats, Grace (CA) Talons @ Cal State Fullerton Titans, Central Baptist Mustangs @ Oral Roberts Golden Eagles, Crowley's Ridge Pioneers @ Arkansas State Red Wolves, NJIT Highlanders @ Wagner Seahawks, Ohio Bobcats @ Robert Morris Colonials, Georgetown Hoyas @ UConn Huskies, New Mexico Lobos @ Boise State Broncos, Marquette Golden Eagles @ Butler Bulldogs, Santa Clara Broncos @ Oregon State Beavers, WVU Tech Golden Bears @ Marshall Thundering Herd, SE Louisiana Lions @ Dayton Flyers
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
