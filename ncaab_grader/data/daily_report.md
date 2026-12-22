@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-21
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-22T00:15:29+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-22T00:30:33+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,20 +11,20 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (15) — positive EV but not a qualified bet
+## Watch list (13) — positive EV but not a qualified bet
 
 - Princeton Tigers ML -112 (-112) · Temple Owls at Princeton Tigers · Tue 7:00 PM ET · EV +5.3% · min -117
 - Wofford Terriers ML -112 (-112) · Western Carolina Catamounts at Wofford Terriers · Tue 6:00 PM ET · EV +5.1% · min -117
 - Wofford Terriers -1.5 (+108) · Western Carolina Catamounts at Wofford Terriers · Tue 6:00 PM ET · EV +4.4% · min +103
 - Villanova Wildcats ML -134 (-134) · Providence Friars at Villanova Wildcats · Tue 6:30 PM ET · EV +2.9% · min -134
 - Stephen F. Austin Lumberjacks ML -116 (-116) · Stephen F. Austin Lumberjacks at Texas A&M-Corpus Christi Islanders · Mon 8:00 PM ET · EV +2.5% · min -115
-- Northwestern State Demons ML -138 (-138) · SE Louisiana Lions at Northwestern State Demons · Mon 7:30 PM ET · EV +2.0% · min -135
-- OVER 145.5 (-105) · McNeese Cowboys at East Texas A&M Lions · Mon 7:30 PM ET · EV +1.8% · min -102
 - OVER 147.5 (-105) · Oklahoma Sooners at SMU Mustangs · Tue 8:30 PM ET · EV +1.7% · min -102
 - OVER 150.5 (-105) · North Dakota Fighting Hawks at Colorado Buffaloes · Tue 3:00 PM ET · EV +1.7% · min -102
 - OVER 167.5 (-105) · North Dakota State Bison at Cal State Northridge Matadors · Tue 10:00 PM ET · EV +1.7% · min -102
 - OVER 154.5 (-105) · Northeastern Huskies at California Golden Bears · Tue 6:00 PM ET · EV +1.7% · min -102
 - Rhode Island Rams ML -285 (-285) · Buffalo Bulls at Rhode Island Rams · Tue 6:00 PM ET · EV +1.3% · min -268
+- Penn State Nittany Lions +1.5 (-118) · Saint Joseph's Hawks at Penn State Nittany Lions · Tue 7:00 PM ET · EV +1.1% · min -116
+- Arizona Wildcats ML -10000 (-10000) · Northern Illinois Huskies at Arizona Wildcats · Mon 9:00 PM ET · EV +0.3% · min -2686
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
