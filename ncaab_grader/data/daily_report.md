@@ -1,11 +1,11 @@
 # NCAA Basketball Model — daily report 2026-12-21
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-22T02:30:33+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-22T02:45:48+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
-**Paper bankroll:** $535.52 (start $500, at risk $5.00) · ¼-Kelly comparison $539.31
-**Season to date (BET tier):** 37-29-0 · flat P/L $+35.52 (+11.0% on risk) · ¼-Kelly P/L $+39.31 · beat close 39%
+**Paper bankroll:** $540.02 (start $500, at risk $0.00) · ¼-Kelly comparison $541.99
+**Season to date (BET tier):** 38-29-0 · flat P/L $+40.02 (+12.2% on risk) · ¼-Kelly P/L $+41.99 · beat close 39%
 
 ## Qualified bets (0)
 
@@ -26,11 +26,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $387.41 · 313-319-0 · logged this run 0 · open 12
+Bankroll $372.41 · 313-322-0 · logged this run 0 · open 9
 
 ## Data gaps
 
 - no line posted yet (30): Saint Mary of the Woods Pomeroys @ Southeast Missouri State Redhawks, Charleston Southern Buccaneers @ IU Indianapolis Jaguars, Huston Tillotson Rams @ UTSA Roadrunners, Kean Cougars @ Saint Peter's Peacocks, Apprentice School Builders @ Old Dominion Monarchs, Coastal Georgia Mariner @ Georgia State Panthers, Fairfield Stags @ New Hampshire Wildcats, Alabama A&M Bulldogs @ NC State Wolfpack, Southwest Mustangs @ North Texas Mean Green, Texas Southern Tigers @ Rice Owls, Cornerstone CORNERSTNE @ Bowling Green Falcons, East West Phantoms @ Eastern Illinois Panthers, Northwest University Eagles @ Montana State Bobcats, Coppin State Eagles @ James Madison Dukes, Jackson State Tigers @ Louisiana Tech Bulldogs …
-- possession data coverage: 0.985
+- possession data coverage: 0.979
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
