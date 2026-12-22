@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-22
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-22T15:15:30+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-22T15:30:36+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,7 +11,7 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (24) — positive EV but not a qualified bet
+## Watch list (25) — positive EV but not a qualified bet
 
 - Princeton Tigers ML -112 (-112) · Temple Owls at Princeton Tigers · Tue 7:00 PM ET · EV +5.3% · min -117
 - Wofford Terriers ML -112 (-112) · Western Carolina Catamounts at Wofford Terriers · Tue 6:00 PM ET · EV +5.1% · min -117
@@ -28,7 +28,7 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $362.41 · 313-324-0 · logged this run 0 · open 23
+Bankroll $362.41 · 313-324-0 · logged this run 1 · open 24
 
 ## Data gaps
 
