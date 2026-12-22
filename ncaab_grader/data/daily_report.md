@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-22
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-22T18:45:30+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-22T19:00:39+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -32,7 +32,7 @@ Bankroll $362.41 · 313-324-0 · logged this run 0 · open 24
 
 ## Data gaps
 
-- no line posted yet (15): Southwest Mustangs @ North Texas Mean Green, Cornerstone CORNERSTNE @ Bowling Green Falcons, East West Phantoms @ Eastern Illinois Panthers, Northwest University Eagles @ Montana State Bobcats, Grace (CA) Talons @ Cal State Fullerton Titans, Central Baptist Mustangs @ Oral Roberts Golden Eagles, Crowley's Ridge Pioneers @ Arkansas State Red Wolves, NJIT Highlanders @ Wagner Seahawks, Ohio Bobcats @ Robert Morris Colonials, Georgetown Hoyas @ UConn Huskies, New Mexico Lobos @ Boise State Broncos, Marquette Golden Eagles @ Butler Bulldogs, Santa Clara Broncos @ Oregon State Beavers, WVU Tech Golden Bears @ Marshall Thundering Herd, SE Louisiana Lions @ Dayton Flyers
+- no line posted yet (15): East West Phantoms @ Eastern Illinois Panthers, Northwest University Eagles @ Montana State Bobcats, Grace (CA) Talons @ Cal State Fullerton Titans, Central Baptist Mustangs @ Oral Roberts Golden Eagles, Crowley's Ridge Pioneers @ Arkansas State Red Wolves, NJIT Highlanders @ Wagner Seahawks, Ohio Bobcats @ Robert Morris Colonials, Georgetown Hoyas @ UConn Huskies, New Mexico Lobos @ Boise State Broncos, Marquette Golden Eagles @ Butler Bulldogs, Santa Clara Broncos @ Oregon State Beavers, WVU Tech Golden Bears @ Marshall Thundering Herd, SE Louisiana Lions @ Dayton Flyers, St. John's Red Storm @ Seton Hall Pirates, Idaho Vandals @ Arizona State Sun Devils
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
