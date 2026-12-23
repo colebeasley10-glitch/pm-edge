@@ -48,7 +48,8 @@ RECEIPT_URL = "https://api.pushover.net/1/receipts/{}.json"
 
 def send_ack(source: str, title: str, message: str, *, post=requests.post) -> str | None:
     """Dec 21, 2026: a buzz with Pushover's one-tap "Acknowledge" button (emergency priority, but
-    set to never repeat). Returns the receipt id to poll, or None if it wasn't sent."""
+    set to never repeat: it expires before its first retry; Pushover rejects retry >= 3600).
+    Returns the receipt id to poll, or None if it wasn't sent."""
     if source not in allowed():
         print(f"ALERT MUTED ({source}):", title)
         return None
@@ -57,7 +58,7 @@ def send_ack(source: str, title: str, message: str, *, post=requests.post) -> st
         print(f"ALERT SKIPPED (no SHARPIQ_PUSH keys, {source}):", title)
         return None
     payload = {"token": token, "user": user, "title": title[:250], "message": message[:1024],
-               "priority": "2", "retry": "10800", "expire": "10800", "sound": "pushover"}
+               "priority": "2", "retry": "3500", "expire": "3400", "sound": "pushover"}
     try:
         r = post(PUSH_URL, data=payload, timeout=15)
         if getattr(r, "status_code", 500) >= 400:

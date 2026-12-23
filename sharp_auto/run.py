@@ -66,6 +66,22 @@ def check_acks(rows: list[dict], plays: list[dict], status: dict) -> set[str]:
     return done
 
 
+def buzz_hand_bets(rows: list[dict], plays: list[dict], answered: set, now: datetime) -> int:
+    """One buzz for EVERY play he has to bet by hand (not on Kalshi, or Kalshi turned it down).
+    A buzz that fails to send is tried again next round."""
+    import alert_gate
+    by_id, sent = {p["play_id"]: p for p in plays}, 0
+    for r in rows:
+        if r.get("play_id") in answered or not core.needs_hand(r, now):
+            continue
+        title, msg = core.novig_alert(r, by_id.get(r["play_id"], {}))
+        receipt = alert_gate.send_ack("sharp_plays", title, msg)
+        ok = bool(receipt) or push(title, msg.replace("\nTap Acknowledge once you get it.", ""))
+        r["novig_receipt"], r["novig_pushed"] = receipt or "", "1" if ok else "0"
+        sent += ok
+    return sent
+
+
 def series_events_all(k, series: str, max_pages: int = 10) -> list[dict]:
     """Every open event of a series, following Kalshi's cursor (college basketball has far more than
     one page of 200; Dec 21, 2026: SIUE/UMKC sat on page 2 and was missed)."""
@@ -169,13 +185,10 @@ def main() -> dict:
             status["spent_today"] = spent
             room = core.daily_budget() - spent
         new = core.plan(todo, rows, events, lab_aliases(), now, mode, room=room, hand_bets=hand)
-        rejected_before = any(r.get("status") == core.REJECTED and r.get("day") == core.et_day(now) for r in rows)
         pushed = {x["play_id"]: x for x in rows if x.get("novig_receipt") or x.get("novig_pushed") == "1"}
         retried = {r["play_id"] for r in new}   # one row per play: a fresh try replaces a "not on Kalshi" skip
         rows[:] = [x for x in rows if not (core.retry_skip(x) and x.get("play_id") in retried)]
-        plays_by_id = {p["play_id"]: p for p in plays}
         for r in new:
-            # Dec 21, 2026: Kalshi can't take it -> one buzz to bet it on Novig by hand (logged = tracked)
             # Dec 21, 2026 fix: the old skip row was dropped above, so the same buzz went out every
             # round. Carry the earlier buzz over instead of sending it again.
             old = pushed.get(r["play_id"])
@@ -183,12 +196,6 @@ def main() -> dict:
                 for k in ("novig_pushed", "novig_receipt", "novig_ack"):
                     if old.get(k):
                         r[k] = old[k]
-            elif live and r["status"] == core.SKIPPED and core.hand_note(r) and r["play_id"] not in answered:
-                import alert_gate
-                title, msg = core.novig_alert(r, plays_by_id.get(r["play_id"], {}))
-                receipt = alert_gate.send_ack("sharp_plays", title, msg)
-                r["novig_pushed"] = "1" if receipt else "0"
-                r["novig_receipt"] = receipt or ""
             if live and r["status"] == core.RESTING:
                 core.place(client, r)
                 if (core.f(r.get("filled"), 0) or 0) > 0:
@@ -197,13 +204,12 @@ def main() -> dict:
                 if core.low_cash(r):
                     if not any(core.low_cash(x) for x in rows):
                         push("⚠️ Kalshi balance too low", f"Couldn't place {r['pick']}. Add money and it retries by itself.")
-                elif r["status"] == core.REJECTED and not rejected_before:
-                    rejected_before = True
-                    push("⚠️ Kalshi turned down an auto-bet", f"{r['pick']} · {r['note'][:150]} · bet it by hand")
             rows.append(r)
         status["orders"] = [f"{r['pick']} -> {r.get('kalshi_pick') or '-'} {r['status']}"
                             + (f" {r['contracts']} @ {core.pct(r['price'])}" if r.get("contracts") else "")
                             + (f" ({r['note']})" if r.get("note") else "") for r in new]
+    if live:
+        status["hand_alerts"] = buzz_hand_bets(rows, plays, answered, now)
     status["summary"] = core.summarize(rows, mode)
     core.save(rows)
     core.STATUS.write_text(json.dumps(status, indent=2, default=str))

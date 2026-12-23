@@ -235,3 +235,43 @@ def test_size_risk_5_on_plus_win_5_on_minus():
         assert n * (1 - p) - core.taker_fee(p, n) >= 5.0
         assert (n - 1) * (1 - p) - core.taker_fee(p, n - 1) < 5.0
     assert core.size_for(0.70, room=6.0) * 0.70 <= 6.0
+
+
+def test_every_blocked_play_buzzes_once(monkeypatch):
+    import alert_gate
+    from sharp_auto import run
+    now = START - timedelta(hours=3)
+    base = {"mode": "live", "day": core.et_day(now), "starts": core.iso(START), "game": "A at B", "pick": "Over 1"}
+    rows = [dict(base, play_id="a", status="rejected", note="Trading_is_not_currently_allowed_in_Washington"),
+            dict(base, play_id="b", status="rejected", note="Trading_is_not_currently_allowed_in_Washington"),
+            dict(base, play_id="c", status="skipped", note="game not on Kalshi", novig_pushed="0"),
+            dict(base, play_id="d", status="rejected", note="insufficient_balance"),
+            dict(base, play_id="e", status="skipped", note="daily limit of 20 plays reached"),
+            dict(base, play_id="f", status="filled", note=""),
+            dict(base, play_id="g", status="rejected", note="blocked")]
+    sent = []
+    monkeypatch.setattr(alert_gate, "send_ack", lambda s, t, m: sent.append(m) or "rcpt")
+    assert run.buzz_hand_bets(rows, [], {"g"}, now) == 3
+    assert "Kalshi blocked it" in sent[0] and "Not on Kalshi" in sent[2]
+    assert run.buzz_hand_bets(rows, [], {"g"}, now) == 0          # never twice
+    rows[0]["novig_pushed"] = ""
+    assert run.buzz_hand_bets(rows, [], set(), START) == 0         # game started
+    # button alert refused -> plain buzz instead
+    monkeypatch.setattr(alert_gate, "send_ack", lambda *a: None)
+    monkeypatch.setattr(run, "push", lambda *a, **k: True)
+    assert run.buzz_hand_bets(rows, [], {"g"}, now) == 1 and rows[0]["novig_pushed"] == "1"
+
+
+def test_ack_buzz_fits_pushover_limits(monkeypatch):
+    import alert_gate
+    monkeypatch.setenv("SHARPIQ_PUSH_USER", "u")
+    monkeypatch.setenv("SHARPIQ_PUSH_TOKEN", "t")
+    got = {}
+
+    class R:
+        status_code = 200
+
+        def json(self):
+            return {"receipt": "r"}
+    assert alert_gate.send_ack("sharp_plays", "t", "m", post=lambda u, data, timeout: got.update(data) or R()) == "r"
+    assert 30 <= int(got["retry"]) < 3600 and int(got["expire"]) < int(got["retry"])   # valid, and buzzes once

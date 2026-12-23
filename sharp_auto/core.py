@@ -527,13 +527,22 @@ def hand_note(r: dict) -> bool:
     return str(r.get("note") or "").startswith(HAND_NOTES)
 
 
+def needs_hand(r: dict, now: datetime) -> bool:
+    """Dec 23, 2026: a live play Kalshi couldn't take or turned down, not started, not buzzed yet."""
+    start = parse_dt(r.get("starts"))
+    blocked = r.get("status") == REJECTED and not low_cash(r)
+    return (r.get("mode") == "live" and (blocked or (r.get("status") == SKIPPED and hand_note(r)))
+            and r.get("novig_pushed") != "1" and r.get("day") == et_day(now)
+            and start is not None and start - now >= MIN_LIFE)
+
+
 def novig_alert(r: dict, play: dict) -> tuple[str, str]:
     from research_lab.sharp_bets import pct as dec_pct
     price = dec_pct(play.get("target_decimal")) if play.get("target_decimal") else ""
     start = parse_dt(r.get("starts"))
     when = f" · {start.astimezone(EASTERN).strftime('%-I:%M %p')}" if start else ""
     return (f"✋ Novig: {r.get('pick')} · {price} or lower",
-            f"Not on Kalshi. {r.get('game')}{when}\nTap Acknowledge once you get it.")
+            f"{'Kalshi blocked it' if r.get('status') == REJECTED else 'Not on Kalshi'}. {r.get('game')}{when}\nTap Acknowledge once you get it.")
 
 
 def pct(price) -> str:
