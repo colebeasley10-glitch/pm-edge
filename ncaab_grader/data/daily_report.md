@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-22
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-23T01:15:28+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-23T01:30:31+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,9 +11,8 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (4) — positive EV but not a qualified bet
+## Watch list (3) — positive EV but not a qualified bet
 
-- OVER 147.5 (-105) · Oklahoma Sooners at SMU Mustangs · Tue 8:30 PM ET · EV +1.7% · min -102
 - OVER 167.5 (-105) · North Dakota State Bison at Cal State Northridge Matadors · Tue 10:00 PM ET · EV +1.7% · min -102
 - Marquette Golden Eagles ML -284 (-284) · Marquette Golden Eagles at Butler Bulldogs · Wed 6:00 PM ET · EV +1.4% · min -268
 - BYU Cougars ML -10000 (-10000) · La Salle Explorers at BYU Cougars · Tue 9:00 PM ET · EV +0.3% · min -2702
@@ -24,7 +23,7 @@ Bankroll $341.33 · 316-331-0 · logged this run 0 · open 17
 
 ## Data gaps
 
-- no line posted yet (2): Crowley's Ridge Pioneers @ Arkansas State Red Wolves, WVU Tech Golden Bears @ Marshall Thundering Herd
+- no line posted yet (1): WVU Tech Golden Bears @ Marshall Thundering Herd
 - possession data coverage: 0.985
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
