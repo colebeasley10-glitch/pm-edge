@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-23
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-23T13:15:30+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-23T13:30:32+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
