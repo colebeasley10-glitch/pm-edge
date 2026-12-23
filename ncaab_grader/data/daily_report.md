@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-23
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-23T21:15:29+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-23T21:30:38+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -22,6 +22,6 @@ Bankroll $348.53 · 324-337-0 · logged this run 0 · open 3
 ## Data gaps
 
 - no line posted yet (1): WVU Tech Golden Bears @ Marshall Thundering Herd
-- possession data coverage: 0.99
+- possession data coverage: 0.989
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
