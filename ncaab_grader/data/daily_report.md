@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-23
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-23T22:45:30+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-23T23:00:40+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,9 +11,9 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (1) — positive EV but not a qualified bet
+## Watch list (0) — positive EV but not a qualified bet
 
-- Marquette Golden Eagles ML -284 (-284) · Marquette Golden Eagles at Butler Bulldogs · Wed 6:00 PM ET · EV +1.4% · min -268
+- none
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
@@ -22,6 +22,6 @@ Bankroll $348.53 · 324-337-0 · logged this run 0 · open 3
 ## Data gaps
 
 - no line posted yet (1): WVU Tech Golden Bears @ Marshall Thundering Herd
-- possession data coverage: 0.99
+- possession data coverage: 0.989
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
