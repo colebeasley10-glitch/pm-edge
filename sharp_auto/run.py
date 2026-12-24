@@ -56,8 +56,10 @@ def check_acks(rows: list[dict], plays: list[dict], status: dict) -> set[str]:
             try:
                 price = sharp_bets.pct(play.get("target_decimal")) or "50%"
                 sharp_bets.append_remote(sharp_bets.make_bet(
-                    play, action="took", book="Novig", stake=10.0, odds=price,
-                    note="one tap (Acknowledge) on Novig buzz; exact price from screenshot"))
+                    play, action="took", book="Novig",
+                    stake=core.left_dollars(r) if (core.f(r.get("filled"), 0) or 0) > 0 else 10.0, odds=price,
+                    note="one tap (Acknowledge) on Novig buzz; exact price from screenshot"
+                         + (" (late: Kalshi didn't fill)" if r.get("late_novig") == "1" else "")))
                 r["novig_ack"] = "yes"
                 done.add(r["play_id"])
                 status.setdefault("novig_acks", []).append(r.get("pick"))
@@ -78,6 +80,8 @@ def buzz_hand_bets(rows: list[dict], plays: list[dict], answered: set, now: date
         receipt = alert_gate.send_ack("sharp_plays", title, msg)
         ok = bool(receipt) or push(title, msg.replace("\nTap Acknowledge once you get it.", ""))
         r["novig_receipt"], r["novig_pushed"] = receipt or "", "1" if ok else "0"
+        if ok and core.kalshi_missed(r):
+            r["late_novig"] = "1"
         sent += ok
     return sent
 
@@ -211,6 +215,11 @@ def main() -> dict:
     if live:
         status["hand_alerts"] = buzz_hand_bets(rows, plays, answered, now)
     status["summary"] = core.summarize(rows, mode)
+    try:
+        from research_lab import sharp_bets
+        status["late_novig"] = core.late_novig_summary(rows, sharp_bets.load_bets(), sharp_bets.load_results())
+    except Exception as exc:
+        status["late_novig_error"] = f"{type(exc).__name__}: {str(exc)[:120]}"
     core.save(rows)
     core.STATUS.write_text(json.dumps(status, indent=2, default=str))
     print(json.dumps(status, indent=2, default=str))

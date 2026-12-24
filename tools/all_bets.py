@@ -112,6 +112,7 @@ def main() -> list[dict]:
             "result": result, "profit": round(sum(bets), 2) if bets else None,
             "paper_result": {"won": "Win", "lost": "Loss", "void": "Push", "open": "Pending"}.get(p["status"], p["status"]),
             "clv_pts": None if _f(p.get("clv")) is None else round(_f(p["clv"]) * 100, 1),
+            "late_novig": any(o.get("late_novig") == "1" for o in orders.get(p["play_id"], [])),
             "notes": k.get("note", ""), "play_id": p["play_id"]})
     return out
 

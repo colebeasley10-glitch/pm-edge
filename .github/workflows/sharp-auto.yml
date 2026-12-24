@@ -3,7 +3,7 @@ name: Sharp Plays Auto-Bet
 # REAL MONEY when SHARP_AUTO_ENABLED is "1" (Cole approved Dec 21, 2026); otherwise a dry run that only
 # logs what it would have posted. Runs right after each Research Lab round, so new Sharp Plays alerts
 # are minutes old. Each play: a Kalshi limit order at the alert's "X% or lower" price (fee included),
-# $5 risk on plus-money, bet-to-win $5 on minus-money (Dec 21), same line or better only. Limit = the alert max price (no fee adjustment, Dec 21). Kalshi expires every order itself just before the game starts.
+# $5 risk on plus-money, bet-to-win $5 on minus-money (Dec 21), same line or better only. Limit = the alert max price (no fee adjustment, Dec 21). Kalshi expires every order itself one hour before the game (Dec 24); what didn't fill buzzes him to try Novig.
 # Limits in sharp_auto/core.py: $5 a play, 20 plays and $150 a day (Eastern), checked against Kalshi.
 # Set SHARP_AUTO_ENABLED to '0' below to turn it off.
 on:

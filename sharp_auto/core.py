@@ -21,6 +21,10 @@ Each round (right after a Research Lab round, see .github/workflows/sharp-auto.y
      * SIZE: about $5 all-in (price + fee) per play.
 4. LIMITS (hard ceilings; env can lower, never raise): $5 a play, 20 plays and $100 a day, checked
    against both this ledger and Kalshi's own order history.
+     Dec 24, 2026 (Cole): KALSHI NOW EXPIRES EACH ORDER ONE HOUR BEFORE THE GAME (NOVIG_LEAD). A late
+     alert gets LATE_WINDOW on Kalshi instead; with under LATE_MIN to go it goes straight to Novig.
+     Once Kalshi's own record says the order is finished, whatever didn't fill buzzes his phone
+     once to bet on Novig by hand (never while the Kalshi order could still fill). No cancel call is needed.
 5. AUTO-PAUSE: once 100 filled bets are in and their plays lose to Pinnacle's close on average,
    new orders stop (one phone alert) until Cole turns it back on.
 """
@@ -50,7 +54,11 @@ CEIL_DAILY = 150.00
 TAKER_FEE_RATE = 0.07           # Kalshi: ceil(0.07 * C * P * (1-P)) dollars per order
 MAX_LINE_GAP = 1.0              # Kalshi line may be this many points better than the alert, never worse
 MAX_PLAY_AGE = timedelta(minutes=90)   # only act on fresh alerts (steam is the edge; it fades)
-START_BUFFER = timedelta(minutes=2)    # Kalshi expires the order this long before the game starts
+START_BUFFER = timedelta(minutes=2)    # never let an order live closer to the start than this
+NOVIG_LEAD = timedelta(minutes=60)     # Dec 24, 2026: Kalshi stops trying here; the rest goes to Novig by hand
+LATE_WINDOW = timedelta(minutes=10)    # alert inside the last hour or so: this long on Kalshi, then Novig
+LATE_MIN = timedelta(minutes=30)       # less than this to go: no time for Kalshi (rounds are ~15 min apart)
+MIN_LEFT = 1.00                        # a partial fill with less than this many dollars left isn't worth a buzz
 MIN_LIFE = timedelta(minutes=5)
 PRICE_LOW, PRICE_HIGH = 0.05, 0.95
 PAUSE_AFTER = 100               # filled bets before the CLV auto-pause can trip
@@ -68,7 +76,7 @@ RESTING, FILLED, EXPIRED, REJECTED, SKIPPED = "resting", "filled", "expired", "r
 FIELDS = ["client_order_id", "order_id", "placed_at", "day", "mode", "play_id", "ticker", "side", "pick",
           "kalshi_pick", "line_taken", "game", "league", "market", "starts", "expires_at", "target_prob",
           "price", "contracts", "status", "filled", "cost", "fee", "result", "pl", "settled_at", "note",
-          "fill_pushed", "novig_pushed", "novig_receipt", "novig_ack"]
+          "fill_pushed", "novig_pushed", "novig_receipt", "novig_ack", "kalshi_done", "late_novig"]
 
 
 # ---------------------------------------------------------------- small helpers
@@ -319,6 +327,16 @@ def find_market(play: dict, events: list[dict], aliases: dict) -> tuple[dict | N
 
 
 # ---------------------------------------------------------------- one round's decisions
+def order_expiry(start: datetime, now: datetime) -> datetime | None:
+    """When Kalshi should give up on a new order, or None if there's only time for Novig."""
+    if start - now < LATE_MIN:
+        return None
+    return max(start - NOVIG_LEAD, now + LATE_WINDOW)
+
+
+TOO_LATE = "too close to the game for Kalshi"
+
+
 def low_cash(r: dict) -> bool:
     return r.get("status") == REJECTED and "insufficient_balance" in str(r.get("note") or "")
 
@@ -387,10 +405,11 @@ def plan(plays: list[dict], rows: list[dict], events_by_series: dict[str, list[d
         if series and series not in events_by_series:
             continue                       # Kalshi didn't answer for this series: try again next round
         start = parse_dt(p["game_start"])
+        expires = order_expiry(start, now)
         tries = sum(1 for r in rows if r.get("play_id") == p["play_id"] and not retry_skip(r))
         row = {"client_order_id": client_id(p["play_id"], day, tries), "placed_at": iso(now), "day": day, "mode": mode,
                "play_id": p["play_id"], "pick": p["pick"], "game": p["game"], "league": p["league"],
-               "market": p["market"], "starts": p["game_start"], "expires_at": iso(start - START_BUFFER),
+               "market": p["market"], "starts": p["game_start"], "expires_at": iso(expires or start - START_BUFFER),
                "target_prob": round(1 / f(p.get("target_decimal"), 0) if f(p.get("target_decimal")) else 0, 4),
                "filled": 0, "cost": 0.0, "fee": 0.0}
         mk, why = (None, "league not on Kalshi") if not series else \
@@ -401,6 +420,8 @@ def plan(plays: list[dict], rows: list[dict], events_by_series: dict[str, list[d
             row.update(status=SKIPPED, note=why)
         elif price is None:
             row.update(status=SKIPPED, note="target price out of range")
+        elif expires is None:
+            row.update(status=SKIPPED, note=TOO_LATE)
         elif count >= max_plays():
             row.update(status=SKIPPED, note=f"daily limit of {max_plays()} plays reached")
         elif n < 1:
@@ -471,11 +492,15 @@ def reconcile(rows: list[dict], orders: list[dict], now: datetime) -> list[dict]
             r["order_id"] = o.get("order_id") or r.get("order_id")
             apply_order(r, o)
             finished = str(o.get("status") or "").lower() in {"canceled", "cancelled", "executed", "filled", "expired"}
+            if finished:
+                r["kalshi_done"] = "1"         # Kalshi's own word: nothing left that could still fill
         else:
             finished = False
-        exp = parse_dt(r.get("expires_at"))
+        exp, start = parse_dt(r.get("expires_at")), parse_dt(r.get("starts"))
         if exp is not None and now > exp + timedelta(minutes=2):
-            finished = True
+            # past its expiry but Kalshi still lists it as live (or didn't list it): keep checking until
+            # the game starts, so a play is never sent to Novig while the Kalshi order might fill
+            finished = finished or start is None or now >= start
         filled = f(r.get("filled"), 0.0) or 0.0
         if filled > 0 and before <= 0 and not r.get("fill_pushed"):
             first.append(r)
@@ -519,7 +544,8 @@ def summarize(rows: list[dict], mode: str = "live") -> dict:
             "rejected": sum(r.get("status") == REJECTED for r in mine)}
 
 
-HAND_NOTES = ("game not on Kalshi", "no Kalshi line at or better", "moneyline stays manual", "league not on Kalshi")
+HAND_NOTES = ("game not on Kalshi", "no Kalshi line at or better", "moneyline stays manual", "league not on Kalshi",
+              TOO_LATE)
 
 
 def hand_note(r: dict) -> bool:
@@ -527,10 +553,30 @@ def hand_note(r: dict) -> bool:
     return str(r.get("note") or "").startswith(HAND_NOTES)
 
 
+def unfilled_part(r: dict) -> float:
+    """Share of the order Kalshi didn't fill (1.0 = nothing filled)."""
+    n, got = f(r.get("contracts"), 0.0) or 0.0, f(r.get("filled"), 0.0) or 0.0
+    return max(0.0, (n - got) / n) if n else 0.0
+
+
+def left_dollars(r: dict) -> float:
+    return round(unfilled_part(r) * (f(r.get("contracts"), 0.0) or 0.0) * (f(r.get("price"), 0.0) or 0.0), 2)
+
+
+def kalshi_missed(r: dict) -> bool:
+    """Dec 24, 2026: Kalshi confirms the order is finished and it didn't (fully) fill."""
+    if str(r.get("kalshi_done") or "") != "1" or r.get("status") not in {EXPIRED, FILLED}:
+        return False
+    return left_dollars(r) >= MIN_LEFT
+
+
 def needs_hand(r: dict, now: datetime) -> bool:
     """Dec 23, 2026: a live play Kalshi couldn't take or turned down, not started, not buzzed yet."""
     start = parse_dt(r.get("starts"))
     blocked = r.get("status") == REJECTED and not low_cash(r)
+    if kalshi_missed(r):       # may have been ordered the evening before, so no same-day rule here
+        return (r.get("mode") == "live" and r.get("novig_pushed") != "1"
+                and start is not None and start - now >= MIN_LIFE)
     return (r.get("mode") == "live" and (blocked or (r.get("status") == SKIPPED and hand_note(r)))
             and r.get("novig_pushed") != "1" and r.get("day") == et_day(now)
             and start is not None and start - now >= MIN_LIFE)
@@ -541,8 +587,18 @@ def novig_alert(r: dict, play: dict) -> tuple[str, str]:
     price = dec_pct(play.get("target_decimal")) if play.get("target_decimal") else ""
     start = parse_dt(r.get("starts"))
     when = f" · {start.astimezone(EASTERN).strftime('%-I:%M %p')}" if start else ""
+    if r.get("status") == REJECTED:
+        why = "Kalshi blocked it"
+    elif r.get("status") == FILLED:
+        why = f"Kalshi only got part, ${left_dollars(r):.2f} left"
+    elif r.get("status") == EXPIRED:
+        why = "Kalshi didn't fill"
+    elif r.get("note") == TOO_LATE:
+        why = "Starting soon"
+    else:
+        why = "Not on Kalshi"
     return (f"✋ Novig: {r.get('pick')} · {price} or lower",
-            f"{'Kalshi blocked it' if r.get('status') == REJECTED else 'Not on Kalshi'}. {r.get('game')}{when}\nTap Acknowledge once you get it.")
+            f"{why}. {r.get('game')}{when}\nTap Acknowledge once you get it.")
 
 
 def pct(price) -> str:
@@ -555,3 +611,15 @@ def fill_alert(r: dict) -> tuple[str, str]:
     avg = (cost + fee) / filled if filled else f(r.get("price"))
     return (f"🤖 Kalshi bought {r.get('kalshi_pick') or r.get('pick')} · ${cost + fee:.2f} at {pct(avg)}",
             f"{r.get('game')} · already bet, skip it by hand")
+
+
+def late_novig_summary(rows: list[dict], bets: list[dict], results: dict) -> dict:
+    """The after-Kalshi Novig bets on their own (Dec 24, 2026), to see whether the late ones make money."""
+    late = {r.get("play_id") for r in rows if r.get("late_novig") == "1"}
+    by_play = {b["play_id"]: b for b in sorted(bets, key=lambda b: b.get("logged_at") or "")
+               if b.get("play_id") in late and not b.get("auto")}
+    got = [b for b in by_play.values() if b.get("action") == "took"]
+    done = [results[b["bet_id"]] for b in got if b.get("bet_id") in results]
+    return {"buzzed": len(late), "got": len(got), "won": sum(d.get("status") == "won" for d in done),
+            "lost": sum(d.get("status") == "lost" for d in done),
+            "pl": round(sum(f(d.get("pl"), 0.0) or 0.0 for d in done), 2)}

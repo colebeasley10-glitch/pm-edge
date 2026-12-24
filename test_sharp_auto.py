@@ -155,7 +155,7 @@ def test_limit_order_payload(monkeypatch):
     sent = {}
     c = kalshi_submit.KalshiSubmitClient.__new__(kalshi_submit.KalshiSubmitClient)
     c._request = lambda m, p, json_body=None, **k: sent.update(json_body) or {"order": {}}
-    exp = int(START.timestamp())
+    exp = int(datetime.now(timezone.utc).timestamp()) + 3600
     c.create_buy_order(ticker="T", outcome_side="NO", count=3, max_price=0.47, execution="LIMIT",
                        client_order_id="x", expires_at=exp)
     assert sent["time_in_force"] == "good_till_canceled" and "post_only" not in sent
@@ -275,3 +275,66 @@ def test_ack_buzz_fits_pushover_limits(monkeypatch):
             return {"receipt": "r"}
     assert alert_gate.send_ack("sharp_plays", "t", "m", post=lambda u, data, timeout: got.update(data) or R()) == "r"
     assert 30 <= int(got["retry"]) < 3600 and int(got["expire"]) < int(got["retry"])   # valid, and buzzes once
+
+
+# ------------------------------------------------- Dec 24, 2026: one hour before the game -> Novig
+def _order(**kw):
+    r = {"client_order_id": "c1", "mode": "live", "status": core.RESTING, "price": 0.48, "contracts": 10,
+         "play_id": "111-total", "pick": "Over 227", "game": "A at B", "day": "2026-12-20",
+         "starts": core.iso(START), "expires_at": core.iso(START - timedelta(hours=1))}
+    r.update(kw)
+    return r
+
+
+def _kalshi(status, filled="0"):
+    return [{"client_order_id": "c1", "status": status, "fill_count_fp": filled}]
+
+
+def test_order_expires_an_hour_before_or_ten_minutes_if_late(aliases):
+    ev = {"KXNBATOTAL": [TOTALS]}
+    exp = lambda now: core.plan([play(alert_time=core.iso(now))], [], ev, aliases, now, "dry")[0]
+    assert core.parse_dt(exp(NOW)["expires_at"]) == START - timedelta(hours=1)
+    late = START - timedelta(minutes=45)
+    assert core.parse_dt(exp(late)["expires_at"]) == late + timedelta(minutes=10)
+    r = exp(START - timedelta(minutes=20))
+    assert r["status"] == core.SKIPPED and core.needs_hand(dict(r, mode="live"), START - timedelta(minutes=20))
+
+
+def test_unfilled_goes_to_novig_only_after_kalshi_confirms():
+    t = START - timedelta(minutes=50)
+    r = _order()
+    core.reconcile([r], _kalshi("resting"), t)          # past expiry but still listed live
+    assert r["status"] == core.RESTING and not core.needs_hand(r, t)
+    core.reconcile([r], [], t)                          # missing from the list: not proof either
+    assert r["status"] == core.RESTING and not core.needs_hand(r, t)
+    core.reconcile([r], _kalshi("canceled"), t)
+    assert r["status"] == core.EXPIRED and core.needs_hand(r, t)      # ordered the day before: still buzzes
+    assert "didn't fill" in core.novig_alert(r, {"target_decimal": "2.04"})[1]
+    assert not core.needs_hand(dict(r, novig_pushed="1"), t)
+    assert not core.needs_hand(r, START)
+
+
+def test_filled_never_buzzes_and_partial_says_whats_left():
+    t = START - timedelta(minutes=50)
+    full, part, crumb = _order(), _order(), _order()
+    core.reconcile([full], _kalshi("executed", "10"), t)
+    core.reconcile([part], _kalshi("canceled", "4"), t)
+    core.reconcile([crumb], _kalshi("canceled", "9"), t)
+    assert not core.needs_hand(full, t) and not core.needs_hand(crumb, t) and core.needs_hand(part, t)
+    assert "$2.88 left" in core.novig_alert(part, {"target_decimal": "2.04"})[1]
+
+
+def test_late_novig_buzz_is_tagged_and_scored(monkeypatch, tmp_path):
+    import alert_gate
+    from sharp_auto import run
+    t = START - timedelta(minutes=50)
+    r = _order()
+    core.reconcile([r], _kalshi("canceled"), t)
+    monkeypatch.setattr(alert_gate, "send_ack", lambda *a: "rcpt")
+    assert run.buzz_hand_bets([r], [], set(), t) == 1 and r["late_novig"] == "1"
+    core.save([r], tmp_path / "o.csv")
+    back = core.load(tmp_path / "o.csv")
+    assert run.buzz_hand_bets(back, [], set(), t) == 0   # one buzz, even after a save/reload
+    s = core.late_novig_summary(back, [{"play_id": "111-total", "action": "took", "bet_id": "b"}],
+                                {"b": {"status": "won", "pl": 10.4}})
+    assert s == {"buzzed": 1, "got": 1, "won": 1, "lost": 0, "pl": 10.4}
