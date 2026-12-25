@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-25T07:30:41.366875Z",
+ "ran_at": "2026-12-25T07:45:37.921796Z",
  "strategies": {
   "weather": {
    "picks_found": 3,
@@ -11,15 +11,15 @@
      "ticker": "KXLOWTSEA-26DEC25-T34",
      "side": "YES",
      "ask": 0.01,
-     "fair": 0.1356,
-     "edge": 0.1249
+     "fair": 0.1348,
+     "edge": 0.1241
     },
     {
      "ticker": "KXLOWTSFO-26DEC25-B49.5",
      "side": "NO",
-     "ask": 0.6,
-     "fair": 0.6976,
-     "edge": 0.0807
+     "ask": 0.61,
+     "fair": 0.701,
+     "edge": 0.0742
     },
     {
      "ticker": "KXHIGHTSEA-26DEC25-B51.5",
@@ -38,7 +38,7 @@
     "samples": [
      {
       "event": "KXLOWTSFO-26DEC25",
-      "note": "KSFO low forecast 48.5\u00b0F \u00b12.3",
+      "note": "KSFO low forecast 48.7\u00b0F \u00b12.5",
       "model_vs_ask": [
        [
         "44\u00b0 or below",
@@ -47,12 +47,12 @@
        ],
        [
         "45\u00b0 to 46\u00b0",
-        0.15,
+        0.14,
         0.02
        ],
        [
         "47\u00b0 to 48\u00b0",
-        0.3,
+        0.28,
         0.15
        ],
        [
@@ -62,34 +62,34 @@
        ],
        [
         "51\u00b0 to 52\u00b0",
-        0.15,
+        0.17,
         0.45
        ],
        [
         "53\u00b0 or above",
-        0.04,
+        0.07,
         0.02
        ]
       ]
      },
      {
       "event": "KXLOWTSEA-26DEC25",
-      "note": "KSEA low forecast 36.8\u00b0F \u00b13.0",
+      "note": "KSEA low forecast 36.9\u00b0F \u00b13.1",
       "model_vs_ask": [
        [
         "33\u00b0 or below",
-        0.14,
+        0.13,
         0.01
        ],
        [
         "34\u00b0 to 35\u00b0",
-        0.2,
+        0.19,
         0.02
        ],
        [
         "36\u00b0 to 37\u00b0",
-        0.26,
-        0.15
+        0.25,
+        0.16
        ],
        [
         "38\u00b0 to 39\u00b0",
@@ -103,7 +103,7 @@
        ],
        [
         "42\u00b0 or above",
-        0.06,
+        0.07,
         0.02
        ]
       ]
@@ -120,17 +120,17 @@
        [
         "57\u00b0 to 58\u00b0",
         0.28,
-        0.27
+        0.25
        ],
        [
         "59\u00b0 to 60\u00b0",
         0.25,
-        0.54
+        0.6
        ],
        [
         "61\u00b0 to 62\u00b0",
         0.14,
-        0.18
+        0.17
        ],
        [
         "63\u00b0 to 64\u00b0",
@@ -166,7 +166,7 @@
        [
         "49\u00b0 to 50\u00b0",
         0.16,
-        0.66
+        0.69
        ],
        [
         "51\u00b0 to 52\u00b0",
@@ -197,7 +197,7 @@
        [
         "66\u00b0 to 67\u00b0",
         0.29,
-        0.3
+        0.33
        ],
        [
         "68\u00b0 to 69\u00b0",
@@ -223,7 +223,7 @@
        [
         "66\u00b0 or below",
         0.88,
-        0.84
+        0.86
        ],
        [
         "67\u00b0 to 68\u00b0",
@@ -273,15 +273,11 @@
    "shadow_opened": 0,
    "diag": {
     "poly_events": 600,
-    "poly_games": 165,
-    "kalshi_events": 997,
+    "poly_games": 167,
+    "kalshi_events": 994,
     "matched": 111,
     "priced": 214,
     "best_gaps": [
-     [
-      0.01,
-      "KXCS2GAME-26DEC250700LUNWW-WW"
-     ],
      [
       0.005,
       "KXVALORANTGAME-26DEC261100TTPCFIC-PCFIC"
@@ -309,6 +305,10 @@
      [
       0.005,
       "KXNHLGAME-26DEC26CBJWSH-CBJ"
+     ],
+     [
+      0.005,
+      "KXNCAAFGAME-26DEC28DUKEARIZ-ARIZ"
      ]
     ]
    }
@@ -320,14 +320,14 @@
   },
   "sharp": {
    "picks_found": 4,
-   "opened": 1,
+   "opened": 0,
    "skipped": {
-    "already_holding": 1,
+    "wide_spread": 2,
     "same_game": 1,
-    "wide_spread": 1
+    "already_holding": 1
    },
    "diag": {
-    "skipped_settles_late": 1
+    "skipped_settles_late": 2
    }
   },
   "crypto": {
@@ -340,8 +340,8 @@
    "diag": {
     "markets_priced": 0,
     "vol": {
-     "BTC-USD": 0.007476369877602286,
-     "ETH-USD": 0.006828744446718316
+     "BTC-USD": 0.00745473246792695,
+     "ETH-USD": 0.006832566598468038
     },
     "best": []
    }
@@ -354,7 +354,7 @@
   "0": "20261027"
  },
  "update": {
-  "marked": 20,
+  "marked": 21,
   "settled": 0
  },
  "shadow_update": {
