@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-25T02:08:14.547064Z",
+ "ran_at": "2026-12-25T02:19:38.479428Z",
  "strategies": {
   "weather": {
    "picks_found": 8,
@@ -29,18 +29,11 @@
      "edge": 0.1283
     },
     {
-     "ticker": "KXLOWTSATX-26DEC25-B28.5",
-     "side": "NO",
-     "ask": 0.7,
-     "fair": 0.8343,
-     "edge": 0.1193
-    },
-    {
      "ticker": "KXLOWTPHIL-26DEC25-B33.5",
      "side": "NO",
-     "ask": 0.56,
+     "ask": 0.55,
      "fair": 0.6907,
-     "edge": 0.1131
+     "edge": 0.1229
     },
     {
      "ticker": "KXHIGHCHI-26DEC25-B39.5",
@@ -48,6 +41,13 @@
      "ask": 0.85,
      "fair": 0.97,
      "edge": 0.1109
+    },
+    {
+     "ticker": "KXLOWTSATX-26DEC25-B28.5",
+     "side": "NO",
+     "ask": 0.71,
+     "fair": 0.8343,
+     "edge": 0.1093
     },
     {
      "ticker": "KXHIGHTDAL-26DEC25-B63.5",
@@ -88,12 +88,12 @@
        [
         "47\u00b0 to 48\u00b0",
         0.29,
-        0.21
+        0.22
        ],
        [
         "49\u00b0 to 50\u00b0",
         0.31,
-        0.55
+        0.56
        ],
        [
         "51\u00b0 to 52\u00b0",
@@ -160,7 +160,7 @@
        [
         "26\u00b0 to 27\u00b0",
         0.07,
-        0.44
+        0.46
        ],
        [
         "28\u00b0 to 29\u00b0",
@@ -206,7 +206,7 @@
        [
         "33\u00b0 to 34\u00b0",
         0.31,
-        0.52
+        0.55
        ],
        [
         "35\u00b0 or above",
@@ -263,7 +263,7 @@
        [
         "3\u00b0 to 4\u00b0",
         0.27,
-        0.13
+        0.14
        ],
        [
         "5\u00b0 to 6\u00b0",
@@ -273,7 +273,7 @@
        [
         "7\u00b0 to 8\u00b0",
         0.15,
-        0.37
+        0.36
        ],
        [
         "9\u00b0 to 10\u00b0",
@@ -345,12 +345,12 @@
        [
         "25\u00b0 to 26\u00b0",
         0.17,
-        0.15
+        0.16
        ],
        [
         "27\u00b0 to 28\u00b0",
         0.24,
-        0.24
+        0.25
        ],
        [
         "29\u00b0 or above",
@@ -412,7 +412,7 @@
        [
         "18\u00b0 to 19\u00b0",
         0.29,
-        0.27
+        0.28
        ],
        [
         "20\u00b0 to 21\u00b0",
@@ -479,12 +479,12 @@
        [
         "57\u00b0 to 58\u00b0",
         0.27,
-        0.37
+        0.36
        ],
        [
         "59\u00b0 to 60\u00b0",
         0.25,
-        0.51
+        0.52
        ],
        [
         "61\u00b0 to 62\u00b0",
@@ -524,13 +524,13 @@
    "shadow_opened": 0,
    "diag": {
     "poly_events": 600,
-    "poly_games": 154,
-    "kalshi_events": 1002,
-    "matched": 102,
-    "priced": 196,
+    "poly_games": 153,
+    "kalshi_events": 1005,
+    "matched": 103,
+    "priced": 198,
     "best_gaps": [
      [
-      0.025,
+      0.015,
       "KXCS2GAME-26DEC250700LUNWW-WW"
      ],
      [
@@ -574,80 +574,26 @@
    "opened": 0,
    "skipped": {
     "already_holding": 3,
-    "same_game": 1
+    "wide_spread": 1
    },
    "diag": {
-    "skipped_settles_late": 1
+    "skipped_settles_late": 3
    }
   },
   "crypto": {
-   "picks_found": 4,
+   "picks_found": 0,
    "opened": 0,
    "skipped": {},
    "benched": true,
-   "shadow": [
-    {
-     "ticker": "KXETHD-26DEC2422-T1559.99",
-     "side": "NO",
-     "ask": 0.13,
-     "fair": 0.2993,
-     "edge": 0.1613
-    },
-    {
-     "ticker": "KXBTCD-26DEC2422-T49099.99",
-     "side": "NO",
-     "ask": 0.08,
-     "fair": 0.2436,
-     "edge": 0.1584
-    },
-    {
-     "ticker": "KXBTCD-26DEC2422-T49699.99",
-     "side": "YES",
-     "ask": 0.1,
-     "fair": 0.2607,
-     "edge": 0.1544
-    },
-    {
-     "ticker": "KXBTCD-26DEC2422-T49199.99",
-     "side": "NO",
-     "ask": 0.16,
-     "fair": 0.3188,
-     "edge": 0.1493
-    }
-   ],
+   "shadow": [],
    "shadow_opened": 0,
    "diag": {
-    "markets_priced": 488,
+    "markets_priced": 0,
     "vol": {
-     "BTC-USD": 0.007830711407497713,
-     "ETH-USD": 0.007401032259773409
+     "BTC-USD": 0.00782883514917435,
+     "ETH-USD": 0.007401414431379711
     },
-    "best": [
-     [
-      -0.189,
-      "KXETHD-26DEC2422-T1559.99"
-     ],
-     [
-      -0.174,
-      "KXBTCD-26DEC2422-T49099.99"
-     ],
-     [
-      -0.169,
-      "KXBTCD-26DEC2422-T49199.99"
-     ],
-     [
-      0.161,
-      "KXBTCD-26DEC2422-T49699.99"
-     ],
-     [
-      -0.154,
-      "KXETHD-26DEC2422-T1554.99"
-     ],
-     [
-      -0.149,
-      "KXBTCD-26DEC2422-T48999.99"
-     ]
-    ]
+    "best": []
    }
   }
  },
