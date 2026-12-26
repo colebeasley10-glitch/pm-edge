@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-26
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-26T13:45:28+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-26T14:00:42+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -21,7 +21,7 @@ Bankroll $358.02 · 326-337-0 · logged this run 0 · open 1
 
 ## Data gaps
 
-- no line posted yet (1): Cleary University Cougars @ Duquesne Dukes
+- no line posted yet (2): Cleary University Cougars @ Duquesne Dukes, Missouri Baptist Spartans @ Saint Louis Billikens
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
