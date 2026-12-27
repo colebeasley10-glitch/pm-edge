@@ -349,6 +349,9 @@ def _lanes() -> list[dict]:
     for kind in sorted({r.get("kind") for r in of if r.get("kind")}):
         out.append(grade(f"Hunter's Plays — {kind}", [r for r in of if r.get("kind") == kind], risk=10.0, clv="clv"))
     out.append(grade("Sharp Plays (line steam)", _rows("research_lab/data/SHARP_PLAYS/plays.csv"), risk=10.0, clv="clv"))
+    pb = _rows("research_lab/data/PRICE_BUMP/orders.csv")   # Dec 27, 2026: Kalshi orders raised 1c if unfilled
+    out.append(grade("Sharp Plays +1¢ bump test", [r for r in pb if r.get("phase") == "test"], risk="cost", clv="clv",
+                     note="Paper: Kalshi orders raised 1¢ after 15 min unfilled, never above fair. Orders from Dec 27 on"))
     cp = _rows("research_lab/data/COLES_PLAYS/plays.csv")   # Nov 10, 2026: Cole's elite list
     out.append(grade("Cole's Plays", cp, risk=10.0, clv="clv",
                      note="Elite list: pick'em apps beating Pinnacle's fair + the best plays from the top 3 lanes; $10 a pick, paper"))
