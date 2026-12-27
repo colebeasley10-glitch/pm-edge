@@ -20,7 +20,7 @@
   "title": "\ud83e\uddea Research Lab (PAPER) 12/26"
  },
  "last_run": {
-  "at": "2026-12-27T18:49:41.078161Z",
+  "at": "2026-12-27T19:02:30.712842Z",
   "best_price": {
    "compared": 0,
    "new_picks": 0,
@@ -35,14 +35,14 @@
   },
   "book_errors": 0,
   "coles_plays": {
-   "app_props": 8476,
+   "app_props": 8408,
    "apps": {
     "PrizePicks": {
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.prizepicks.com/projections?per_page=2000&single_stat=true&game_mode=pickem",
      "props": null,
      "skipped": {
-      "event_type": 1717,
-      "not_standard": 22949
+      "event_type": 1696,
+      "not_standard": 22792
      },
      "tried": [
       "partner-api.prizepicks.com/projections: 200 but 0 usable",
@@ -52,13 +52,13 @@
     },
     "Sleeper": {
      "error": null,
-     "props": 2796,
+     "props": 2805,
      "tried": null,
      "url": null
     },
     "Underdog": {
      "error": null,
-     "props": 5680,
+     "props": 5603,
      "tried": [
       "api.underdogfantasy.com/beta/v7/over_under_lines: 404",
       "api.underdogfantasy.com/beta/v6/over_under_lines: 426"
@@ -94,6 +94,7 @@
   },
   "data_failures": [],
   "ev": {
+   "book_offers": 160,
    "books": {
     "credits_today": 0,
     "daily_credits": 6,
@@ -104,11 +105,13 @@
     "taken_at": "2026-12-23T05:02:23.048546Z"
    },
    "errors": [],
-   "games": 0,
-   "picks": 0
+   "games": 21,
+   "kalshi_offers": 40,
+   "picks": 214,
+   "polymarket_offers": 22
   },
   "maker_candidates": {
-   "candidates": 0,
+   "candidates": 82,
    "sharp_agrees": 0
   },
   "my_bets": {
@@ -124,37 +127,51 @@
    "settled": 0
   },
   "odds_fam_board": {
-   "arbs_possible": 0,
+   "arbs_possible": 214,
    "bets_graded": 0,
    "clv_scored": 0,
    "props": 1846,
-   "rows": 1846
+   "rows": 2060
   },
   "paper_only": true,
   "pinnacle": {
    "budget": 90,
    "errors": [],
-   "fetched": [],
-   "kalshi_markets": 0,
-   "matched": 0,
-   "note": "no Pinnacle fetch due this round",
-   "pinnacle_games": 0,
-   "requests_today": 60,
-   "samples": [],
-   "skipped": [
-    "football: next in 11 min",
-    "basketball: next in 57 min",
-    "hockey: next in 73 min",
-    "baseball: next in 73 min",
-    "soccer: next in 117 min",
-    "tennis: next in 283 min"
+   "fetched": [
+    "football"
    ],
-   "unmatched": {}
+   "kalshi_markets": 1592,
+   "matched": 126,
+   "ncaaf_lines_saved": 17,
+   "pinnacle_games": 23,
+   "requests_today": 61,
+   "samples": [
+    "no_pinnacle_match: Houston vs Oregon: Oregon wins",
+    "no_pinnacle_match: Houston vs Oregon: Houston wins",
+    "no_moneyline: Florida vs Nebraska: Nebraska wins",
+    "no_moneyline: Florida vs Nebraska: Florida wins",
+    "no_moneyline: USC vs Ole Miss: Ole Miss wins",
+    "no_moneyline: USC vs Ole Miss: USC wins",
+    "no_pinnacle_match: South Dakota St. vs Montana St.: Montana St. wins",
+    "no_pinnacle_match: South Dakota St. vs Montana St.: South Dakota St. wins"
+   ],
+   "skipped": [
+    "basketball: next in 45 min",
+    "hockey: next in 60 min",
+    "baseball: next in 60 min",
+    "soccer: next in 104 min",
+    "tennis: next in 270 min"
+   ],
+   "unmatched": {
+    "no_moneyline": 4,
+    "no_pinnacle_match": 919,
+    "pinnacle_line_not_offered": 543
+   }
   },
   "price_bump": {
-   "added": 48,
+   "added": 0,
    "errors": [],
-   "settled": 23,
+   "settled": 0,
    "summary": {
     "look_back": {
      "bump": {
@@ -214,14 +231,14 @@
   },
   "prop_board": {
    "new_plays": 0,
-   "props": 0,
+   "props": 191,
    "pushed": 0,
    "settled": 0
   },
   "reconciled": true,
   "sharp_bets": 0,
   "sharp_plays": {
-   "games": 0,
+   "games": 6,
    "new_plays": 0,
    "pushed": 0,
    "settled": 0
@@ -229,7 +246,7 @@
   "sleeper": {
    "edges": 0,
    "errors": [],
-   "lines": 2063,
+   "lines": 2065,
    "matched_props": 496,
    "unmatched_stats": [
     "anytime_touchdowns",
@@ -285,10 +302,10 @@
     "no_fill": 0,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 1,
     "reconcile_problems": [],
-    "rejected": 0,
-    "scanned": 0,
+    "rejected": 1,
+    "scanned": 214,
     "settle": {
      "marked": 18,
      "pending": 21,
@@ -303,7 +320,7 @@
     "qualified": 0,
     "reconcile_problems": [],
     "rejected": 0,
-    "scanned": 0,
+    "scanned": 214,
     "settle": {
      "marked": 13,
      "pending": 15,
@@ -312,6 +329,6 @@
    }
   }
  },
- "last_success": "2026-12-27T18:49:41.078161Z",
+ "last_success": "2026-12-27T19:02:30.712842Z",
  "report_sent": "20261031"
 }
