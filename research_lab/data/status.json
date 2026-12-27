@@ -8,11 +8,11 @@
  "last_report_preview": {
   "lines": [
    "PM EDGE STRATEGY RESEARCH LAB \u2014 2026-12-26 (PAPER)",
-   "Existing Sharp (paper): 5589-4372, \u2212$3037.32, ROI -3.0%",
+   "Existing Sharp (paper): 5589-4373, \u2212$3047.33, ROI -3.1%",
    "Today's Plays: 205-130, \u2212$61.25, ROI -1.8%",
    "Today's Plays (-200 to +150): 168-137, +$85.74, ROI +2.8%",
    "Structural: 0 quote-level opportunities, 0 fully executable today",
-   "New paper trades today: 9 \u00b7 fees $0.00 \u00b7 open exposure $310.00",
+   "New paper trades today: 9 \u00b7 fees $0.00 \u00b7 open exposure $320.00",
    "Top rejections: already_holding_market 71, already_holding_event 27, daily_exposure_cap 6",
    "Data: 0 failed fetches today; sportsbook snapshot stale",
    "Records reconciled: yes"
@@ -20,7 +20,7 @@
   "title": "\ud83e\uddea Research Lab (PAPER) 12/26"
  },
  "last_run": {
-  "at": "2026-12-27T07:03:14.159183Z",
+  "at": "2026-12-27T07:17:42.342799Z",
   "best_price": {
    "compared": 0,
    "new_picks": 0,
@@ -35,14 +35,14 @@
   },
   "book_errors": 0,
   "coles_plays": {
-   "app_props": 9316,
+   "app_props": 9432,
    "apps": {
     "PrizePicks": {
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.prizepicks.com/projections?per_page=2000&single_stat=true&game_mode=pickem",
      "props": null,
      "skipped": {
-      "event_type": 920,
-      "not_standard": 18382
+      "event_type": 931,
+      "not_standard": 18604
      },
      "tried": [
       "partner-api.prizepicks.com/projections: 200 but 0 usable",
@@ -52,13 +52,13 @@
     },
     "Sleeper": {
      "error": null,
-     "props": 2349,
+     "props": 2399,
      "tried": null,
      "url": null
     },
     "Underdog": {
      "error": null,
-     "props": 6967,
+     "props": 7033,
      "tried": [
       "api.underdogfantasy.com/beta/v7/over_under_lines: 404",
       "api.underdogfantasy.com/beta/v6/over_under_lines: 426"
@@ -81,8 +81,8 @@
     "Underdog Shedeur Sanders Over 25.5 Rushing Yards -137 vs fair -125 (-3.6%)",
     "Sleeper Ted Hurst Under 3.5 Receptions -185 vs fair -167 (-3.7%)",
     "Sleeper Brandin Cooks Under 8.5 Receiving Yards -127 vs fair -115 (-4.4%)",
-    "Sleeper Justin Herbert Under 20.5 Pass Completions -110 vs fair +100 (-4.5%)",
-    "Underdog Jacoby Brissett Under 33.5 Pass Attempts -137 vs fair -123 (-4.5%)"
+    "Underdog Jacoby Brissett Under 33.5 Pass Attempts -137 vs fair -123 (-4.5%)",
+    "Sleeper Quinshon Judkins Under 40.5 Rushing Yards -132 vs fair -118 (-4.7%)"
    ],
    "clv_tracked": 0,
    "edges": 0,
@@ -94,6 +94,7 @@
   },
   "data_failures": [],
   "ev": {
+   "book_offers": 0,
    "books": {
     "credits_today": 0,
     "daily_credits": 6,
@@ -104,11 +105,13 @@
     "taken_at": "2026-12-23T05:02:23.048546Z"
    },
    "errors": [],
-   "games": 0,
-   "picks": 0
+   "games": 11,
+   "kalshi_offers": 22,
+   "picks": 126,
+   "polymarket_offers": 12
   },
   "maker_candidates": {
-   "candidates": 0,
+   "candidates": 126,
    "sharp_agrees": 0
   },
   "my_bets": {
@@ -123,32 +126,44 @@
    "settled": 0
   },
   "odds_fam_board": {
-   "arbs_possible": 0,
+   "arbs_possible": 126,
    "bets_graded": 0,
    "clv_scored": 0,
    "props": 868,
-   "rows": 868
+   "rows": 994
   },
   "paper_only": true,
   "pinnacle": {
    "budget": 90,
    "errors": [],
-   "fetched": [],
-   "kalshi_markets": 0,
-   "matched": 0,
-   "note": "no Pinnacle fetch due this round",
-   "pinnacle_games": 0,
-   "requests_today": 9,
-   "samples": [],
-   "skipped": [
-    "football: next in 29 min",
-    "basketball: next in 14 min",
-    "hockey: next in 0 min",
-    "baseball: next in 14 min",
-    "soccer: next in 74 min",
-    "tennis: next in 254 min"
+   "fetched": [
+    "basketball",
+    "hockey"
    ],
-   "unmatched": {}
+   "kalshi_markets": 1249,
+   "matched": 74,
+   "pinnacle_games": 11,
+   "requests_today": 11,
+   "samples": [
+    "no_pinnacle_match: Brooklyn vs New York: Brooklyn wins",
+    "no_pinnacle_match: Brooklyn vs New York: New York wins",
+    "no_pinnacle_match: Portland vs Detroit: Portland wins",
+    "no_pinnacle_match: Portland vs Detroit: Detroit wins",
+    "no_pinnacle_match: Memphis vs Los Angeles L: Memphis wins",
+    "no_pinnacle_match: Memphis vs Los Angeles L: Los Angeles L wins",
+    "no_pinnacle_match: Philadelphia vs Los Angeles C: Philadelphia wins",
+    "no_pinnacle_match: Philadelphia vs Los Angeles C: Los Angeles C wins"
+   ],
+   "skipped": [
+    "football: next in 15 min",
+    "baseball: next in 0 min",
+    "soccer: next in 60 min",
+    "tennis: next in 240 min"
+   ],
+   "unmatched": {
+    "no_pinnacle_match": 951,
+    "pinnacle_line_not_offered": 224
+   }
   },
   "prop_board": {
    "new_plays": 0,
@@ -159,7 +174,7 @@
   "reconciled": true,
   "sharp_bets": 0,
   "sharp_plays": {
-   "games": 0,
+   "games": 11,
    "new_plays": 0,
    "pushed": 0,
    "settled": 0
@@ -167,7 +182,7 @@
   "sleeper": {
    "edges": 0,
    "errors": [],
-   "lines": 1811,
+   "lines": 1843,
    "matched_props": 350,
    "unmatched_stats": [
     "anytime_touchdowns",
@@ -220,14 +235,14 @@
   },
   "strategies": {
    "EV_FINDER_v2": {
-    "filled": 0,
+    "filled": 1,
     "no_fill": 0,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 1,
     "reconcile_problems": [],
     "rejected": 0,
-    "scanned": 0,
+    "scanned": 126,
     "settle": {
      "marked": 17,
      "pending": 18,
@@ -242,7 +257,7 @@
     "qualified": 0,
     "reconcile_problems": [],
     "rejected": 0,
-    "scanned": 0,
+    "scanned": 126,
     "settle": {
      "marked": 13,
      "pending": 13,
@@ -251,6 +266,6 @@
    }
   }
  },
- "last_success": "2026-12-27T07:03:14.159183Z",
+ "last_success": "2026-12-27T07:17:42.342799Z",
  "report_sent": "20261031"
 }
