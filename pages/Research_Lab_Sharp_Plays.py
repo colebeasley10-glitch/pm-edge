@@ -152,6 +152,18 @@ if _pb:
                          "Couldn't tell": _s["maybe"]})
     st.dataframe(_tbl, hide_index=True, width="stretch")
 
+sys.modules.pop("research_lab.late_market", None)
+from research_lab import late_market as lmkt  # noqa: E402
+_lm = lmkt.load()
+if _lm:
+    _s = lmkt.summary(_lm)
+    st.subheader("Misses at market test (paper)")
+    st.caption("Kalshi orders that never filled, bought at the real market price when they expire (about an hour before the game).")
+    st.dataframe([{"Bets": _s["bets"], "Record": f"{_s['won']}-{_s['lost']}", "P/L": f"${_s['pl']:+.2f}",
+                   "CLV (pts)": "—" if _s["clv"] is None else f"{_s['clv'] * 100:+.1f}",
+                   "Paid over fair (pts)": "—" if _s["over_fair"] is None else f"{_s['over_fair'] * 100:+.1f}"}],
+                 hide_index=True, width="stretch")
+
 st.subheader("Paper record (every alert, 1u = $10)")
 s = sp.summary(rows)
 c1, c2, c3, c4 = st.columns(4)
