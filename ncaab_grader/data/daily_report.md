@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-27
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-27T19:45:29+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-27T20:00:35+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -21,7 +21,7 @@ Bankroll $358.02 · 326-337-0 · logged this run 0 · open 2
 
 ## Data gaps
 
-- no line posted yet (26): Missouri Baptist Spartans @ Saint Louis Billikens, Our Lady of the Lake Saints @ Sam Houston Bearkats, McDaniel Green Terror @ George Mason Patriots, Cairn Highlanders @ Drexel Dragons, Manhattanville Valiants @ Fairleigh Dickinson Knights, St. Thomas (FL) Bobcats @ Florida Atlantic Owls, Truett McConnell Bears @ North Carolina Central Eagles, Virginia Lynchburg Dragons @ South Carolina Upstate Spartans, Florida Tech Panthers @ Florida Gulf Coast Eagles, Fort Lauderdale Eagles @ Jacksonville Dolphins, Roberts Wesleyan Redhawks @ St. Bonaventure Bonnies, College of Biblical Studies Ambassadors @ Grambling Tigers, Southern New Orleans Knights @ Southern Jaguars, Morris Hornets @ Winthrop Eagles, Columbia (SC) Fighting Koalas @ UNC Wilmington Seahawks …
+- no line posted yet (27): Our Lady of the Lake Saints @ Sam Houston Bearkats, McDaniel Green Terror @ George Mason Patriots, Cairn Highlanders @ Drexel Dragons, Manhattanville Valiants @ Fairleigh Dickinson Knights, St. Thomas (FL) Bobcats @ Florida Atlantic Owls, Truett McConnell Bears @ North Carolina Central Eagles, Virginia Lynchburg Dragons @ South Carolina Upstate Spartans, Florida Tech Panthers @ Florida Gulf Coast Eagles, Fort Lauderdale Eagles @ Jacksonville Dolphins, Roberts Wesleyan Redhawks @ St. Bonaventure Bonnies, College of Biblical Studies Ambassadors @ Grambling Tigers, Southern New Orleans Knights @ Southern Jaguars, Morris Hornets @ Winthrop Eagles, Columbia (SC) Fighting Koalas @ UNC Wilmington Seahawks, Lynchburg Hornets @ Longwood Lancers …
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
