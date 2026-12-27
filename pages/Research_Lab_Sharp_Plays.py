@@ -133,6 +133,25 @@ if took:
                   for b in sorted(took, key=lambda b: b.get("logged_at") or "", reverse=True)],
                  hide_index=True, width="stretch")
 
+# Dec 27, 2026: +1c price-bump test (paper; the live Kalshi orders don't change)
+sys.modules.pop("research_lab.price_bump", None)
+from research_lab import price_bump as pbump  # noqa: E402
+_pb = pbump.load()
+if _pb:
+    st.subheader("+1¢ bump test (paper)")
+    st.caption("If a Kalshi order is still unfilled after 15 minutes, what if we raised it 1¢, never above fair? "
+               "Extra bets are the ones the bump would have added.")
+    _line = lambda x: f"{x['won']}-{x['lost']} · ${x['pl']:+.2f}"  # noqa: E731
+    _tbl = []
+    for _phase, _name in (("test", "Test (from Dec 27)"), ("look_back", "Look back (before)")):
+        _s = pbump.summary([r for r in _pb if r["phase"] == _phase])
+        if _s["orders"]:
+            _tbl.append({"": _name, "Orders": _s["orders"], "Real orders": _line(_s["live"]),
+                         "With the bump": _line(_s["bump"]), "Extra bets": _line(_s["extra"]),
+                         "Extra bets' CLV (pts)": "—" if _s["extra"]["clv"] is None else f"{_s['extra']['clv'] * 100:+.1f}",
+                         "Couldn't tell": _s["maybe"]})
+    st.dataframe(_tbl, hide_index=True, width="stretch")
+
 st.subheader("Paper record (every alert, 1u = $10)")
 s = sp.summary(rows)
 c1, c2, c3, c4 = st.columns(4)
