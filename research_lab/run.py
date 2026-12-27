@@ -226,6 +226,11 @@ def run_round(*, now: datetime | None = None, kalshi=None, base: Path | None = N
             out["price_bump"] = price_bump.update(now, base, kalshi=kalshi)
         except Exception as exc:
             out["price_bump"] = {"error": f"{type(exc).__name__}: {str(exc)[:160]}"}
+        try:   # Dec 27, 2026: what if the unfilled ones were bought at market when they expire? (paper)
+            from research_lab import late_market
+            out["late_market"] = late_market.update(now, base, kalshi=kalshi)
+        except Exception as exc:
+            out["late_market"] = {"error": f"{type(exc).__name__}: {str(exc)[:160]}"}
         try:   # Prop Board: Pinnacle player props, fair prices + prop steam alerts (paper + push)
             from research_lab import prop_board
             out["prop_board"] = prop_board.update(

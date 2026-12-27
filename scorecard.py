@@ -352,6 +352,10 @@ def _lanes() -> list[dict]:
     pb = _rows("research_lab/data/PRICE_BUMP/orders.csv")   # Dec 27, 2026: Kalshi orders raised 1c if unfilled
     out.append(grade("Sharp Plays +1¢ bump test", [r for r in pb if r.get("phase") == "test"], risk="cost", clv="clv",
                      note="Paper: Kalshi orders raised 1¢ after 15 min unfilled, never above fair. Orders from Dec 27 on"))
+    lm = _rows("research_lab/data/LATE_MARKET/orders.csv")   # Dec 27, 2026: unfilled orders bought at market
+    out.append(grade("Sharp Plays misses at market", [r for r in lm if r.get("status") in ("open", "won", "lost", "void")],
+                     risk="cost", clv="clv", note="Paper: Kalshi orders that never filled, bought at the real market "
+                     "price when they expire (about an hour before the game)"))
     cp = _rows("research_lab/data/COLES_PLAYS/plays.csv")   # Nov 10, 2026: Cole's elite list
     out.append(grade("Cole's Plays", cp, risk=10.0, clv="clv",
                      note="Elite list: pick'em apps beating Pinnacle's fair + the best plays from the top 3 lanes; $10 a pick, paper"))
