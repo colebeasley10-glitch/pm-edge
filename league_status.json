@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-27T07:15:43.943542Z",
+ "ran_at": "2026-12-27T07:30:47.466688Z",
  "strategies": {
   "weather": {
    "picks_found": 4,
@@ -10,16 +10,16 @@
     {
      "ticker": "KXHIGHTSFO-26DEC27-B56.5",
      "side": "NO",
-     "ask": 0.6,
+     "ask": 0.56,
      "fair": 0.7204,
-     "edge": 0.1035
+     "edge": 0.1428
     },
     {
      "ticker": "KXHIGHTLV-26DEC27-B57.5",
      "side": "NO",
-     "ask": 0.64,
+     "ask": 0.63,
      "fair": 0.7551,
-     "edge": 0.0984
+     "edge": 0.1084
     },
     {
      "ticker": "KXHIGHTSAN-26DEC27-B70.5",
@@ -31,9 +31,9 @@
     {
      "ticker": "KXHIGHTSEA-26DEC27-B53.5",
      "side": "NO",
-     "ask": 0.86,
+     "ask": 0.85,
      "fair": 0.9313,
-     "edge": 0.0622
+     "edge": 0.0722
     }
    ],
    "shadow_opened": 0,
@@ -50,7 +50,7 @@
        [
         "39\u00b0 or below",
         0.03,
-        0.02
+        0.01
        ],
        [
         "40\u00b0 to 41\u00b0",
@@ -65,17 +65,17 @@
        [
         "44\u00b0 to 45\u00b0",
         0.23,
-        0.53
+        0.54
        ],
        [
         "46\u00b0 to 47\u00b0",
         0.33,
-        0.35
+        0.34
        ],
        [
         "48\u00b0 or above",
         0.34,
-        0.07
+        0.04
        ]
       ]
      },
@@ -101,7 +101,7 @@
        [
         "39\u00b0 to 40\u00b0",
         0.27,
-        0.18
+        0.17
        ],
        [
         "41\u00b0 to 42\u00b0",
@@ -111,7 +111,7 @@
        [
         "43\u00b0 or above",
         0.15,
-        0.12
+        0.14
        ]
       ]
      },
@@ -122,12 +122,12 @@
        [
         "55\u00b0 or below",
         0.28,
-        0.35
+        0.33
        ],
        [
         "56\u00b0 to 57\u00b0",
         0.28,
-        0.43
+        0.46
        ],
        [
         "58\u00b0 to 59\u00b0",
@@ -168,12 +168,12 @@
        [
         "49\u00b0 to 50\u00b0",
         0.3,
-        0.31
+        0.28
        ],
        [
         "51\u00b0 to 52\u00b0",
         0.19,
-        0.54
+        0.59
        ],
        [
         "53\u00b0 to 54\u00b0",
@@ -235,7 +235,7 @@
        [
         "57\u00b0 to 58\u00b0",
         0.24,
-        0.37
+        0.38
        ],
        [
         "59\u00b0 to 60\u00b0",
@@ -264,29 +264,36 @@
    }
   },
   "polymarket": {
-   "picks_found": 1,
+   "picks_found": 2,
    "opened": 0,
    "skipped": {},
    "benched": true,
    "shadow": [
     {
+     "ticker": "KXALEAGUEWGAME-26DEC27ADLCCM-CCM",
+     "side": "NO",
+     "ask": 0.16,
+     "fair": 0.765,
+     "edge": 0.5955
+    },
+    {
      "ticker": "KXALEAGUEWGAME-26DEC27ADLCCM-ADL",
      "side": "YES",
-     "ask": 0.23,
-     "fair": 0.55,
-     "edge": 0.3074
+     "ask": 0.02,
+     "fair": 0.545,
+     "edge": 0.5236
     }
    ],
    "shadow_opened": 0,
    "diag": {
     "poly_events": 600,
-    "poly_games": 172,
-    "kalshi_events": 1040,
-    "matched": 125,
-    "priced": 231,
+    "poly_games": 171,
+    "kalshi_events": 1034,
+    "matched": 123,
+    "priced": 230,
     "best_gaps": [
      [
-      0.32,
+      0.525,
       "KXALEAGUEWGAME-26DEC27ADLCCM-ADL"
      ],
      [
@@ -315,7 +322,7 @@
      ],
      [
       0.005,
-      "KXBELGIANPLGAME-26DEC27YRMZUL-YRM"
+      "KXBOTOLAGAME-26DEC27WACHUSDD51-WAC"
      ]
     ]
    }
@@ -327,10 +334,13 @@
   },
   "sharp": {
    "picks_found": 4,
-   "opened": 4,
-   "skipped": {},
+   "opened": 2,
+   "skipped": {
+    "same_game": 1,
+    "wide_spread": 1
+   },
    "diag": {
-    "skipped_settles_late": 2
+    "skipped_settles_late": 0
    }
   },
   "crypto": {
@@ -343,8 +353,8 @@
    "diag": {
     "markets_priced": 0,
     "vol": {
-     "BTC-USD": 0.0048811189296961805,
-     "ETH-USD": 0.004848057216823313
+     "BTC-USD": 0.00487875174292974,
+     "ETH-USD": 0.0048470420484572835
     },
     "best": []
    }
@@ -357,12 +367,12 @@
   "0": "20261027"
  },
  "update": {
-  "marked": 13,
+  "marked": 17,
   "settled": 0
  },
  "shadow_update": {
   "marked": 6,
-  "settled": 3
+  "settled": 0
  },
  "live_sharp": {
   "enabled": false,
@@ -388,8 +398,8 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 9979,
-   "open": 17,
+   "picks": 9981,
+   "open": 19,
    "won": 5589,
    "lost": 4373,
    "pl": -3047.3299999998785,
