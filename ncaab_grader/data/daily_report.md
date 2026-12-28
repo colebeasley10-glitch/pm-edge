@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-28
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-28T19:45:51+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-28T20:00:39+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -21,11 +21,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $358.02 · 326-337-0 · logged this run 0 · open 3
+Bankroll $358.02 · 326-337-0 · logged this run 1 · open 4
 
 ## Data gaps
 
-- no line posted yet (30): College of Biblical Studies Ambassadors @ Grambling Tigers, Southern New Orleans Knights @ Southern Jaguars, Morris Hornets @ Winthrop Eagles, Columbia (SC) Fighting Koalas @ UNC Wilmington Seahawks, Lynchburg Hornets @ Longwood Lancers, Evergreen State Geoducks @ Portland Pilots, Johns Hopkins Blue Jays @ Towson Tigers, Mobile Rams @ South Alabama Jaguars, Notre Dame (MD) Gators @ James Madison Dukes, Columbia International Rams @ Presbyterian Blue Hose, Pfeiffer Falcons @ High Point Panthers, Bethel (TN) Wildcats @ Western Kentucky Hilltoppers, Benedictine Mesa Redhawks @ Northern Arizona Lumberjacks, Brescia Bearcats @ Southern Indiana Screaming Eagles, UT Southern Firehawks @ Austin Peay Governors …
+- no line posted yet (30): Columbia (SC) Fighting Koalas @ UNC Wilmington Seahawks, Lynchburg Hornets @ Longwood Lancers, Evergreen State Geoducks @ Portland Pilots, Johns Hopkins Blue Jays @ Towson Tigers, Mobile Rams @ South Alabama Jaguars, Notre Dame (MD) Gators @ James Madison Dukes, Columbia International Rams @ Presbyterian Blue Hose, Pfeiffer Falcons @ High Point Panthers, Bethel (TN) Wildcats @ Western Kentucky Hilltoppers, Benedictine Mesa Redhawks @ Northern Arizona Lumberjacks, Brescia Bearcats @ Southern Indiana Screaming Eagles, UT Southern Firehawks @ Austin Peay Governors, Northwest Indian RedHawks @ Idaho State Bengals, Pacific Union Pioneers @ UC Davis Aggies, Texas A&M-Corpus Christi Islanders @ Houston Cougars …
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
