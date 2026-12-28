@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-28
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-28T21:45:32+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-28T22:00:42+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -28,7 +28,7 @@ Bankroll $358.02 · 326-337-0 · logged this run 0 · open 7
 
 ## Data gaps
 
-- no line posted yet (30): Columbia (SC) Fighting Koalas @ UNC Wilmington Seahawks, Lynchburg Hornets @ Longwood Lancers, Evergreen State Geoducks @ Portland Pilots, Johns Hopkins Blue Jays @ Towson Tigers, Mobile Rams @ South Alabama Jaguars, Notre Dame (MD) Gators @ James Madison Dukes, Columbia International Rams @ Presbyterian Blue Hose, Pfeiffer Falcons @ High Point Panthers, Bethel (TN) Wildcats @ Western Kentucky Hilltoppers, Benedictine Mesa Redhawks @ Northern Arizona Lumberjacks, Brescia Bearcats @ Southern Indiana Screaming Eagles, UT Southern Firehawks @ Austin Peay Governors, Northwest Indian RedHawks @ Idaho State Bengals, Pacific Union Pioneers @ UC Davis Aggies, Texas A&M-Corpus Christi Islanders @ Houston Cougars …
+- no line posted yet (30): Johns Hopkins Blue Jays @ Towson Tigers, Mobile Rams @ South Alabama Jaguars, Notre Dame (MD) Gators @ James Madison Dukes, Columbia International Rams @ Presbyterian Blue Hose, Pfeiffer Falcons @ High Point Panthers, Bethel (TN) Wildcats @ Western Kentucky Hilltoppers, Benedictine Mesa Redhawks @ Northern Arizona Lumberjacks, Brescia Bearcats @ Southern Indiana Screaming Eagles, UT Southern Firehawks @ Austin Peay Governors, Northwest Indian RedHawks @ Idaho State Bengals, Pacific Union Pioneers @ UC Davis Aggies, Texas A&M-Corpus Christi Islanders @ Houston Cougars, Emerson Lions @ UMass Lowell River Hawks, Spartanburg Methodist Pioneers @ UNC Asheville Bulldogs, Georgian Court Lions @ Delaware Blue Hens …
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
