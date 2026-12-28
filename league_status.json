@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-28T08:45:46.205893Z",
+ "ran_at": "2026-12-28T09:01:04.592548Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -75,10 +75,10 @@
    "shadow_opened": 0,
    "diag": {
     "poly_events": 600,
-    "poly_games": 191,
-    "kalshi_events": 894,
-    "matched": 154,
-    "priced": 300,
+    "poly_games": 193,
+    "kalshi_events": 897,
+    "matched": 156,
+    "priced": 303,
     "best_gaps": [
      [
       0.6,
@@ -122,29 +122,61 @@
   },
   "sharp": {
    "picks_found": 4,
-   "opened": 1,
+   "opened": 2,
    "skipped": {
-    "same_game": 1,
     "already_holding": 2
    },
    "diag": {
-    "skipped_settles_late": 3
+    "skipped_settles_late": 1
    }
   },
   "crypto": {
-   "picks_found": 0,
+   "picks_found": 1,
    "opened": 0,
    "skipped": {},
    "benched": true,
-   "shadow": [],
-   "shadow_opened": 0,
+   "shadow": [
+    {
+     "ticker": "KXETHD-26DEC2805-T1524.99",
+     "side": "NO",
+     "ask": 0.14,
+     "fair": 0.2022,
+     "edge": 0.0537
+    }
+   ],
+   "shadow_opened": 1,
    "diag": {
-    "markets_priced": 0,
+    "markets_priced": 488,
     "vol": {
-     "BTC-USD": 0.004248981436043594,
-     "ETH-USD": 0.004575908591591235
+     "BTC-USD": 0.004140309107616086,
+     "ETH-USD": 0.004556855656967529
     },
-    "best": []
+    "best": [
+     [
+      -0.082,
+      "KXETHD-26DEC2805-T1524.99"
+     ],
+     [
+      0.054,
+      "KXETHD-26DEC2805-T1539.99"
+     ],
+     [
+      -0.05,
+      "KXETHD-26DEC2805-T1529.99"
+     ],
+     [
+      -0.038,
+      "KXETHD-26DEC2805-T1519.99"
+     ],
+     [
+      -0.037,
+      "KXBTCD-26DEC2805-T47999.99"
+     ],
+     [
+      0.034,
+      "KXBTCD-26DEC2805-T48399.99"
+     ]
+    ]
    }
   }
  },
@@ -186,16 +218,16 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 10101,
-   "open": 11,
-   "won": 5658,
+   "picks": 10103,
+   "open": 12,
+   "won": 5659,
    "lost": 4432,
-   "pl": -3094.389999999875,
-   "risked": 101117.97999999889,
-   "clv_sum": -4755.27,
-   "clv_n": 9964,
-   "roi": -0.03060177823963561,
-   "clv": -0.4772450822962666
+   "pl": -3078.6999999998748,
+   "risked": 101128.28999999889,
+   "clv_sum": -4708.77,
+   "clv_n": 9965,
+   "roi": -0.030443508933058284,
+   "clv": -0.4725308580030106
   },
   {
    "strategy": "weather",
@@ -240,8 +272,8 @@
  "shadow_standings": [
   {
    "strategy": "crypto",
-   "picks": 851,
-   "open": 0,
+   "picks": 852,
+   "open": 1,
    "won": 115,
    "lost": 736,
    "pl": -729.939999999995,
