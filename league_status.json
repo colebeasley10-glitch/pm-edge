@@ -1,8 +1,8 @@
 {
- "ran_at": "2026-12-28T06:15:54.974255Z",
+ "ran_at": "2026-12-28T06:30:50.848547Z",
  "strategies": {
   "weather": {
-   "picks_found": 6,
+   "picks_found": 5,
    "opened": 0,
    "skipped": {},
    "benched": true,
@@ -20,13 +20,6 @@
      "ask": 0.57,
      "fair": 0.7204,
      "edge": 0.1328
-    },
-    {
-     "ticker": "KXLOWTSEA-26DEC28-B43.5",
-     "side": "NO",
-     "ask": 0.59,
-     "fair": 0.7276,
-     "edge": 0.1201
     },
     {
      "ticker": "KXHIGHTSFO-26DEC28-B57.5",
@@ -50,11 +43,11 @@
      "edge": 0.0839
     }
    ],
-   "shadow_opened": 1,
+   "shadow_opened": 0,
    "diag": {
     "events": 84,
     "priced": 7,
-    "skipped_far_from_market": 7,
+    "skipped_far_from_market": 8,
     "skipped_same_day": 44,
     "samples": [
      {
@@ -74,12 +67,12 @@
        [
         "47\u00b0 to 48\u00b0",
         0.31,
-        0.34
+        0.43
        ],
        [
         "49\u00b0 to 50\u00b0",
         0.3,
-        0.55
+        0.52
        ],
        [
         "51\u00b0 to 52\u00b0",
@@ -115,17 +108,17 @@
        [
         "41\u00b0 to 42\u00b0",
         0.26,
-        0.28
+        0.26
        ],
        [
         "43\u00b0 to 44\u00b0",
         0.27,
-        0.49
+        0.54
        ],
        [
         "45\u00b0 or above",
         0.26,
-        0.24
+        0.31
        ]
       ]
      },
@@ -177,7 +170,7 @@
        [
         "69\u00b0 to 70\u00b0",
         0.26,
-        0.39
+        0.37
        ],
        [
         "71\u00b0 to 72\u00b0",
@@ -213,7 +206,7 @@
        [
         "72\u00b0 to 73\u00b0",
         0.26,
-        0.54
+        0.52
        ],
        [
         "74\u00b0 to 75\u00b0",
@@ -350,9 +343,9 @@
     {
      "ticker": "KXINLGAME-26DEC291200REHPET-PET",
      "side": "NO",
-     "ask": 0.78,
+     "ask": 0.77,
      "fair": 0.895,
-     "edge": 0.1025
+     "edge": 0.1125
     },
     {
      "ticker": "KXALEAGUEWGAME-26DEC31CCMMCY-MCY",
@@ -365,10 +358,10 @@
    "shadow_opened": 0,
    "diag": {
     "poly_events": 600,
-    "poly_games": 195,
-    "kalshi_events": 896,
-    "matched": 153,
-    "priced": 296,
+    "poly_games": 199,
+    "kalshi_events": 897,
+    "matched": 159,
+    "priced": 308,
     "best_gaps": [
      [
       0.585,
@@ -383,16 +376,12 @@
       "KXALEAGUEWGAME-26DEC31CCMMCY-MCY"
      ],
      [
-      0.025,
-      "KXNHLGAME-26DEC30SEAVAN-SEA"
-     ],
-     [
-      0.025,
-      "KXALEAGUEGAME-26DEC28SYDMAC-SYD"
-     ],
-     [
       0.02,
       "KXNHLGAME-26DEC31COLUTA-COL"
+     ],
+     [
+      0.015,
+      "KXNHLGAME-26DEC30SEAVAN-SEA"
      ],
      [
       0.015,
@@ -401,6 +390,10 @@
      [
       0.015,
       "KXDOTA2GAME-26DEC280900LEGNAVI-NAVI"
+     ],
+     [
+      0.005,
+      "KXNHLGAME-26DEC31STLVGK-STL"
      ]
     ]
    }
@@ -412,9 +405,11 @@
   },
   "sharp": {
    "picks_found": 4,
-   "opened": 3,
+   "opened": 1,
    "skipped": {
-    "already_holding": 1
+    "already_holding": 1,
+    "same_game": 1,
+    "wide_spread": 1
    },
    "diag": {
     "skipped_settles_late": 2
@@ -430,8 +425,8 @@
    "diag": {
     "markets_priced": 0,
     "vol": {
-     "BTC-USD": 0.004135401743255343,
-     "ETH-USD": 0.004493779731153628
+     "BTC-USD": 0.00413344294016475,
+     "ETH-USD": 0.004495546096406364
     },
     "best": []
    }
@@ -444,12 +439,12 @@
   "0": "20261027"
  },
  "update": {
-  "marked": 4,
+  "marked": 6,
   "settled": 1
  },
  "shadow_update": {
   "marked": 7,
-  "settled": 4
+  "settled": 0
  },
  "live_sharp": {
   "enabled": false,
@@ -475,16 +470,16 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 10089,
+   "picks": 10090,
    "open": 7,
-   "won": 5654,
+   "won": 5655,
    "lost": 4428,
-   "pl": -3104.319999999876,
-   "risked": 101036.9099999989,
-   "clv_sum": -4718.27,
-   "clv_n": 9956,
-   "roi": -0.030724613411078287,
-   "clv": -0.47391221374045805
+   "pl": -3093.559999999876,
+   "risked": 101047.1499999989,
+   "clv_sum": -4692.77,
+   "clv_n": 9957,
+   "roi": -0.03061501487176936,
+   "clv": -0.4713036055036658
   },
   {
    "strategy": "weather",
