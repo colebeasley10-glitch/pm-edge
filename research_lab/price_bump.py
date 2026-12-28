@@ -193,7 +193,7 @@ def update(now: datetime, base: Path | None = None, *, kalshi, orders_path: Path
         if info["added"] >= MAX_PER_ROUND:
             break
         exp, placed = parse_dt(o.get("expires_at")), parse_dt(o.get("placed_at"))
-        if (o["client_order_id"] in seen or o.get("mode") != "live" or not o.get("order_id") or not o.get("ticker")
+        if (o["client_order_id"] in seen or o.get("mode") != "live" or o.get("style") == "now" or not o.get("order_id") or not o.get("ticker")
                 or o.get("status") in {"resting", "rejected", "skipped"} or not exp or not placed
                 or now < exp + GRACE or o.get("play_id") not in plays or not _f(o.get("price"))):
             continue

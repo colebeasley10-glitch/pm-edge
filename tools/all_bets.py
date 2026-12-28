@@ -67,7 +67,8 @@ def kalshi_view(orders: list[dict]) -> dict:
     o = rows[-1]
     note = str(o.get("note") or "")
     status = "Rejected" if o.get("status") == "rejected" else ("Not on Kalshi" if "not on Kalshi" in note or
-                                                                "no Kalshi line" in note else "Skipped")
+                                                                "no Kalshi line" in note else "Price too high" if "price was too high" in note else
+                                                                "B play (no bet)" if note.startswith("B play") else "Skipped")
     return {"status": status, "note": note[:80]}
 
 
