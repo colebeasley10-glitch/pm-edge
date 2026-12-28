@@ -77,7 +77,7 @@ def update(now: datetime, base: Path | None = None, *, kalshi, orders_path: Path
     info: dict = {"snapshots": 0, "settled": 0, "errors": []}
     for o in orders.values():
         exp, start = parse_dt(o.get("expires_at")), parse_dt(o.get("starts"))
-        if (o["client_order_id"] in seen or o.get("mode") != "live" or not o.get("order_id") or not o.get("ticker")
+        if (o["client_order_id"] in seen or o.get("mode") != "live" or o.get("style") == "now" or not o.get("order_id") or not o.get("ticker")
                 or o.get("status") not in {"resting", "expired"} or (_f(o.get("filled"), 0.0) or 0) > 0
                 or not exp or not start or not (exp <= now < start)):
             continue

@@ -27,6 +27,18 @@ Each round (right after a Research Lab round, see .github/workflows/sharp-auto.y
      once to bet on Novig by hand (never while the Kalshi order could still fill). No cancel call is needed.
 5. AUTO-PAUSE: once 100 filled bets are in and their plays lose to Pinnacle's close on average,
    new orders stop (one phone alert) until Cole turns it back on.
+
+Dec 28, 2026 (Cole): BUY NOW OR NOT AT ALL. Orders left waiting got filled mostly when the line had moved
+against us (27 filled later: -2.65 points vs the close; 38 never filled: +1.65). So now:
+  * An order goes out only if Kalshi's price is there right now, AFTER its fee, at or under the max. It is
+    immediate-or-cancel: whatever doesn't fill at once is gone. One try per play, nothing ever waits.
+  * The max is the alert's max, or 2% under Pinnacle's latest fair price if the line has moved against us.
+  * B plays aren't bet anymore (losing both before and after Dec 10).
+  * Kalshi can't do it at that price -> sharp_auto/books.py checks his other exchanges and the phone buzz
+    names the book and price. Nobody has it: no buzz, no bet. Until Novig's key is set up (or if Novig can't
+    be read) the buzz says to check Novig himself. Nothing buzzes between midnight and 8 AM Eastern.
+  * The old way (waiting orders) carries on, on paper, in sharp_auto/old_way.py.
+Orders placed before this change still finish the old way.
 """
 from __future__ import annotations
 
@@ -76,7 +88,7 @@ RESTING, FILLED, EXPIRED, REJECTED, SKIPPED = "resting", "filled", "expired", "r
 FIELDS = ["client_order_id", "order_id", "placed_at", "day", "mode", "play_id", "ticker", "side", "pick",
           "kalshi_pick", "line_taken", "game", "league", "market", "starts", "expires_at", "target_prob",
           "price", "contracts", "status", "filled", "cost", "fee", "result", "pl", "settled_at", "note",
-          "fill_pushed", "novig_pushed", "novig_receipt", "novig_ack", "kalshi_done", "late_novig"]
+          "fill_pushed", "novig_pushed", "novig_receipt", "novig_ack", "kalshi_done", "late_novig", "style", "hand_book"]
 
 
 # ---------------------------------------------------------------- small helpers
@@ -174,6 +186,33 @@ def limit_price(target_prob: float) -> float | None:
         return None
     p = math.floor(target_prob * 100 + 1e-9) / 100
     return p if PRICE_LOW <= p <= PRICE_HIGH else None
+
+
+EDGE = 1.02                     # the alert's max price is Pinnacle's fair price / 1.02
+
+
+def max_prob(play: dict) -> float:
+    """Most we pay, fee included: the alert's max, or lower if Pinnacle has moved against us since."""
+    dec = f(play.get("target_decimal"), 0.0)
+    top = 1 / dec if dec else 0.0
+    latest = f(play.get("close_prob"))        # Pinnacle's latest fair price while the play is open
+    return min(top, latest / EDGE) if latest else top
+
+
+def take_price(max_cost_prob: float) -> float | None:
+    """Highest whole-cent Kalshi price whose cost WITH the taker fee is still at or under the max."""
+    if not max_cost_prob or not (0 < max_cost_prob < 1):
+        return None
+    c = math.floor(max_cost_prob * 100 + 1e-9)
+    while c > 0 and c / 100 + fee_each(c / 100) > max_cost_prob + 1e-9:
+        c -= 1
+    p = c / 100
+    return p if PRICE_LOW <= p <= PRICE_HIGH else None
+
+
+def tier_of(play: dict) -> str:
+    from research_lab.sharp_plays import tier
+    return tier(play)
 
 
 def size_for(price: float, room: float | None = None) -> int:
@@ -334,6 +373,8 @@ def order_expiry(start: datetime, now: datetime) -> datetime | None:
     return max(start - NOVIG_LEAD, now + LATE_WINDOW)
 
 
+B_PLAY = "B play: not betting these"
+PRICE_HIGH_NOTE = "Kalshi's price was too high"
 TOO_LATE = "too close to the game for Kalshi"
 
 
@@ -405,31 +446,35 @@ def plan(plays: list[dict], rows: list[dict], events_by_series: dict[str, list[d
         if series and series not in events_by_series:
             continue                       # Kalshi didn't answer for this series: try again next round
         start = parse_dt(p["game_start"])
-        expires = order_expiry(start, now)
         tries = sum(1 for r in rows if r.get("play_id") == p["play_id"] and not retry_skip(r))
         row = {"client_order_id": client_id(p["play_id"], day, tries), "placed_at": iso(now), "day": day, "mode": mode,
                "play_id": p["play_id"], "pick": p["pick"], "game": p["game"], "league": p["league"],
-               "market": p["market"], "starts": p["game_start"], "expires_at": iso(expires or start - START_BUFFER),
+               "market": p["market"], "starts": p["game_start"], "expires_at": iso(now),
                "target_prob": round(1 / f(p.get("target_decimal"), 0) if f(p.get("target_decimal")) else 0, 4),
-               "filled": 0, "cost": 0.0, "fee": 0.0}
+               "filled": 0, "cost": 0.0, "fee": 0.0, "style": "now"}
+        if tier_of(p) == "B":
+            row.update(status=SKIPPED, note=B_PLAY)
+            out.append(row)
+            continue
         mk, why = (None, "league not on Kalshi") if not series else \
             find_market(p, events_by_series.get(series, []), aliases)
-        price = limit_price(row["target_prob"])
+        price = take_price(max_prob(p))
+        if mk is not None:
+            row.update(ticker=mk["ticker"], side=mk["side"], kalshi_pick=mk["kalshi_pick"], line_taken=f"{mk['line_taken']:g}")
         n = size_for(price, room) if price else 0
         if mk is None:
             row.update(status=SKIPPED, note=why)
         elif price is None:
             row.update(status=SKIPPED, note="target price out of range")
-        elif expires is None:
-            row.update(status=SKIPPED, note=TOO_LATE)
+        elif mk.get("ask") is None or mk["ask"] > price + 1e-9:
+            offered = f"{mk['ask'] * 100:.0f}c" if mk.get("ask") else "nothing"
+            row.update(status=SKIPPED, note=f"{PRICE_HIGH_NOTE} ({offered} offered, needed {price * 100:.0f}c)")
         elif count >= max_plays():
             row.update(status=SKIPPED, note=f"daily limit of {max_plays()} plays reached")
         elif n < 1:
             row.update(status=SKIPPED, note=f"daily ${daily_budget():.0f} budget used up")
         else:
-            row.update(status=RESTING, ticker=mk["ticker"], side=mk["side"], kalshi_pick=mk["kalshi_pick"],
-                       line_taken=f"{mk['line_taken']:g}", price=price, contracts=n,
-                       note=f"ask {mk['ask'] * 100:.0f}c" if mk.get("ask") else "")
+            row.update(status=RESTING, price=price, contracts=n, note=f"ask {mk['ask'] * 100:.0f}c")
             count += 1
             room -= max_cost(row)
         out.append(row)
@@ -437,19 +482,21 @@ def plan(plays: list[dict], rows: list[dict], events_by_series: dict[str, list[d
 
 
 def place(client, row: dict) -> None:
-    """One limit order that Kalshi expires by itself just before the game starts."""
-    expires = int(parse_dt(row["expires_at"]).timestamp())
+    """One immediate-or-cancel order: it fills right now at our price or better, or it's gone."""
     try:
         resp = client.create_buy_order(ticker=row["ticker"], outcome_side=row["side"], count=int(row["contracts"]),
-                                       max_price=float(row["price"]), execution="LIMIT",
-                                       client_order_id=row["client_order_id"], expires_at=expires)
+                                       max_price=float(row["price"]), execution="TAKE",
+                                       client_order_id=row["client_order_id"])
         order = resp.get("order", resp) if isinstance(resp, dict) else {}
         row["order_id"] = order.get("order_id") or ""
         apply_order(row, order)
+        if order.get("fill_count") is not None or order.get("fill_count_fp") is not None:
+            row["kalshi_done"] = "1"          # nothing of it can still fill
+            row["status"] = FILLED if (f(row.get("filled"), 0.0) or 0) > 0 else EXPIRED
     except Exception as exc:
-        if getattr(exc, "status_code", None) not in (None, 0):   # Kalshi said no: nothing is resting
+        if getattr(exc, "status_code", None) not in (None, 0):   # Kalshi said no
             row.update(status=REJECTED, cost=0.0, fee=0.0, pl=0.0, note=f"{str(exc)[:160]}")
-        else:   # unknown outcome: keep it resting; the next reconcile finds the truth
+        else:   # unknown outcome: the next reconcile finds the truth
             row["note"] = f"unclear reply, will reconcile: {type(exc).__name__}: {str(exc)[:120]}"
 
 
@@ -545,7 +592,15 @@ def summarize(rows: list[dict], mode: str = "live") -> dict:
 
 
 HAND_NOTES = ("game not on Kalshi", "no Kalshi line at or better", "moneyline stays manual", "league not on Kalshi",
-              TOO_LATE)
+              TOO_LATE, PRICE_HIGH_NOTE)
+
+
+NOWHERE = "x"                   # every book was checked and none had the price: no buzz
+QUIET = (0, 8)                  # no buzzes from midnight to 8 AM Eastern
+
+
+def quiet(now: datetime) -> bool:
+    return QUIET[0] <= now.astimezone(EASTERN).hour < QUIET[1]
 
 
 def hand_note(r: dict) -> bool:
@@ -575,30 +630,25 @@ def needs_hand(r: dict, now: datetime) -> bool:
     start = parse_dt(r.get("starts"))
     blocked = r.get("status") == REJECTED and not low_cash(r)
     if kalshi_missed(r):       # may have been ordered the evening before, so no same-day rule here
-        return (r.get("mode") == "live" and r.get("novig_pushed") != "1"
+        return (r.get("mode") == "live" and r.get("novig_pushed") not in {"1", NOWHERE}
                 and start is not None and start - now >= MIN_LIFE)
     return (r.get("mode") == "live" and (blocked or (r.get("status") == SKIPPED and hand_note(r)))
-            and r.get("novig_pushed") != "1" and r.get("day") == et_day(now)
+            and r.get("novig_pushed") not in {"1", NOWHERE} and r.get("day") == et_day(now)
             and start is not None and start - now >= MIN_LIFE)
 
 
-def novig_alert(r: dict, play: dict) -> tuple[str, str]:
-    from research_lab.sharp_bets import pct as dec_pct
-    price = dec_pct(play.get("target_decimal")) if play.get("target_decimal") else ""
+def hand_alert(r: dict, play: dict, offer=None) -> tuple[str, str]:
+    """The buzz for a hand bet: the book and price that are there now, or 'check Novig' if it couldn't be read."""
+    from sharp_auto.books import NOVIG_FEE, shown_max
+    top = max_prob(play)
     start = parse_dt(r.get("starts"))
     when = f" · {start.astimezone(EASTERN).strftime('%-I:%M %p')}" if start else ""
-    if r.get("status") == REJECTED:
-        why = "Kalshi blocked it"
-    elif r.get("status") == FILLED:
-        why = f"Kalshi only got part, ${left_dollars(r):.2f} left"
-    elif r.get("status") == EXPIRED:
-        why = "Kalshi didn't fill"
-    elif r.get("note") == TOO_LATE:
-        why = "Starting soon"
-    else:
-        why = "Not on Kalshi"
-    return (f"✋ Novig: {r.get('pick')} · {price} or lower",
-            f"{why}. {r.get('game')}{when}\nTap Acknowledge once you get it.")
+    left = f"\n${left_dollars(r):.2f} left to bet." if r.get("status") == FILLED else ""
+    tail = f"{r.get('game')}{when}{left}\nTap Acknowledge once you get it."
+    if offer is not None:
+        return (f"✋ {offer.book}: {offer.pick} · {offer.price * 100:.1f}%",
+                f"Max {shown_max(top, offer.fee_rate) * 100:.1f}%. {tail}")
+    return (f"✋ Check Novig: {r.get('pick')} · {shown_max(top, NOVIG_FEE) * 100:.1f}% or lower", tail)
 
 
 def pct(price) -> str:

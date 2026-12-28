@@ -12,13 +12,13 @@ START = NOW + timedelta(hours=4)
 def play(**kw):
     p = {"play_id": "111-total", "alert_time": core.iso(NOW - timedelta(minutes=10)), "league": "NBA",
          "game": "Detroit Pistons at Philadelphia 76ers", "home": "Philadelphia 76ers", "away": "Detroit Pistons",
-         "game_start": core.iso(START), "market": "total", "pick": "Over 227", "side": "over", "line": "227.0",
+         "game_start": core.iso(START), "market": "total", "pick": "Over 227", "side": "over", "line": "227.0", "open_line": "225.0",
          "target_decimal": "2.04", "status": "open", "clv": ""}
     p.update(kw)
     return p
 
 
-def mkt(ticker, title, yes_ask=0.5, no_ask=0.5, status="active"):
+def mkt(ticker, title, yes_ask=0.45, no_ask=0.45, status="active"):
     return {"ticker": ticker, "title": title, "status": status, "yes_ask": yes_ask, "no_ask": no_ask}
 
 
@@ -100,8 +100,6 @@ def test_plan_limits(aliases, monkeypatch):
     assert sum(core.max_cost(r) for r in ordered) <= 100.0
     assert all(core.max_cost(r) <= 5.0 for r in ordered)
     assert rows[-1]["note"].startswith("daily limit")
-    # expires before the game
-    assert core.parse_dt(ordered[0]["expires_at"]) < START
 
 
 def test_budget_room_respected(aliases):
@@ -217,13 +215,6 @@ def test_kalshi_short_names_match(aliases):
     assert core.find_market(p, [ev], aliases)[0]["ticker"] == "T-141"
 
 
-def test_novig_alert_only_for_kalshi_misses():
-    assert core.hand_note({"note": "game not on Kalshi"})
-    assert core.hand_note({"note": "no Kalshi line at or better than the alert"})
-    assert not core.hand_note({"note": "daily limit of 20 plays reached"})
-    title, msg = core.novig_alert({"pick": "Over 140.5", "game": "SIUE at UMKC", "starts": core.iso(START)},
-                                  {"target_decimal": "2.0688"})
-    assert title == "✋ Novig: Over 140.5 · 48.3% or lower" and "Not on Kalshi" in msg and "Acknowledge" in msg
 
 
 def test_size_risk_5_on_plus_win_5_on_minus():
@@ -237,29 +228,6 @@ def test_size_risk_5_on_plus_win_5_on_minus():
     assert core.size_for(0.70, room=6.0) * 0.70 <= 6.0
 
 
-def test_every_blocked_play_buzzes_once(monkeypatch):
-    import alert_gate
-    from sharp_auto import run
-    now = START - timedelta(hours=3)
-    base = {"mode": "live", "day": core.et_day(now), "starts": core.iso(START), "game": "A at B", "pick": "Over 1"}
-    rows = [dict(base, play_id="a", status="rejected", note="Trading_is_not_currently_allowed_in_Washington"),
-            dict(base, play_id="b", status="rejected", note="Trading_is_not_currently_allowed_in_Washington"),
-            dict(base, play_id="c", status="skipped", note="game not on Kalshi", novig_pushed="0"),
-            dict(base, play_id="d", status="rejected", note="insufficient_balance"),
-            dict(base, play_id="e", status="skipped", note="daily limit of 20 plays reached"),
-            dict(base, play_id="f", status="filled", note=""),
-            dict(base, play_id="g", status="rejected", note="blocked")]
-    sent = []
-    monkeypatch.setattr(alert_gate, "send_ack", lambda s, t, m: sent.append(m) or "rcpt")
-    assert run.buzz_hand_bets(rows, [], {"g"}, now) == 3
-    assert "Kalshi blocked it" in sent[0] and "Not on Kalshi" in sent[2]
-    assert run.buzz_hand_bets(rows, [], {"g"}, now) == 0          # never twice
-    rows[0]["novig_pushed"] = ""
-    assert run.buzz_hand_bets(rows, [], set(), START) == 0         # game started
-    # button alert refused -> plain buzz instead
-    monkeypatch.setattr(alert_gate, "send_ack", lambda *a: None)
-    monkeypatch.setattr(run, "push", lambda *a, **k: True)
-    assert run.buzz_hand_bets(rows, [], {"g"}, now) == 1 and rows[0]["novig_pushed"] == "1"
 
 
 def test_ack_buzz_fits_pushover_limits(monkeypatch):
@@ -290,14 +258,6 @@ def _kalshi(status, filled="0"):
     return [{"client_order_id": "c1", "status": status, "fill_count_fp": filled}]
 
 
-def test_order_expires_an_hour_before_or_ten_minutes_if_late(aliases):
-    ev = {"KXNBATOTAL": [TOTALS]}
-    exp = lambda now: core.plan([play(alert_time=core.iso(now))], [], ev, aliases, now, "dry")[0]
-    assert core.parse_dt(exp(NOW)["expires_at"]) == START - timedelta(hours=1)
-    late = START - timedelta(minutes=45)
-    assert core.parse_dt(exp(late)["expires_at"]) == late + timedelta(minutes=10)
-    r = exp(START - timedelta(minutes=20))
-    assert r["status"] == core.SKIPPED and core.needs_hand(dict(r, mode="live"), START - timedelta(minutes=20))
 
 
 def test_unfilled_goes_to_novig_only_after_kalshi_confirms():
@@ -309,7 +269,6 @@ def test_unfilled_goes_to_novig_only_after_kalshi_confirms():
     assert r["status"] == core.RESTING and not core.needs_hand(r, t)
     core.reconcile([r], _kalshi("canceled"), t)
     assert r["status"] == core.EXPIRED and core.needs_hand(r, t)      # ordered the day before: still buzzes
-    assert "didn't fill" in core.novig_alert(r, {"target_decimal": "2.04"})[1]
     assert not core.needs_hand(dict(r, novig_pushed="1"), t)
     assert not core.needs_hand(r, START)
 
@@ -321,20 +280,206 @@ def test_filled_never_buzzes_and_partial_says_whats_left():
     core.reconcile([part], _kalshi("canceled", "4"), t)
     core.reconcile([crumb], _kalshi("canceled", "9"), t)
     assert not core.needs_hand(full, t) and not core.needs_hand(crumb, t) and core.needs_hand(part, t)
-    assert "$2.88 left" in core.novig_alert(part, {"target_decimal": "2.04"})[1]
+    assert "$2.88 left" in core.hand_alert(part, play())[1]
 
 
-def test_late_novig_buzz_is_tagged_and_scored(monkeypatch, tmp_path):
+# ------------------------------------------------- Dec 28, 2026: buy now or not at all, then shop his other books
+from sharp_auto import books, old_way, run  # noqa: E402
+
+
+def one(aliases, p=None, **ask):
+    ev = event([mkt("T-226", "Detroit vs Philadelphia: Total: Over 226.5 points scored", **ask)])
+    return core.plan([p or play()], [], {"KXNBATOTAL": [ev]}, aliases, NOW, "live", room=100.0)[0]
+
+
+def test_price_must_be_there_after_the_fee(aliases):
+    p = core.take_price(1 / 2.04)                       # max 49.02% all-in
+    assert p == 0.47 and p + core.fee_each(p) <= 1 / 2.04 < p + .01 + core.fee_each(p + .01)
+    ok, high = one(aliases, yes_ask=0.47), one(aliases, yes_ask=0.48)
+    assert ok["status"] == core.RESTING and ok["price"] == 0.47 and ok["style"] == "now"
+    assert high["status"] == core.SKIPPED and high["note"].startswith(core.PRICE_HIGH_NOTE) and core.needs_hand(high, NOW)
+    assert one(aliases, yes_ask=None)["status"] == core.SKIPPED
+    assert core.new_plays([play()], [high], NOW) == []  # one try only
+
+
+def test_line_moved_against_us_lowers_the_max(aliases):
+    assert core.max_prob(play(close_prob="0.46")) == pytest.approx(0.46 / 1.02)
+    assert core.max_prob(play(close_prob="0.55")) == pytest.approx(1 / 2.04)
+    assert one(aliases, play(close_prob="0.46"), yes_ask=0.47)["status"] == core.SKIPPED
+
+
+def test_b_plays_not_bet_or_buzzed(aliases, monkeypatch):
+    b = play(open_line="220.0")
+    r = one(aliases, b, yes_ask=0.40)
+    assert r["status"] == core.SKIPPED and r["note"] == core.B_PLAY and not core.needs_hand(r, NOW)
     import alert_gate
-    from sharp_auto import run
-    t = START - timedelta(minutes=50)
-    r = _order()
-    core.reconcile([r], _kalshi("canceled"), t)
-    monkeypatch.setattr(alert_gate, "send_ack", lambda *a: "rcpt")
-    assert run.buzz_hand_bets([r], [], set(), t) == 1 and r["late_novig"] == "1"
-    core.save([r], tmp_path / "o.csv")
-    back = core.load(tmp_path / "o.csv")
-    assert run.buzz_hand_bets(back, [], set(), t) == 0   # one buzz, even after a save/reload
-    s = core.late_novig_summary(back, [{"play_id": "111-total", "action": "took", "bet_id": "b"}],
-                                {"b": {"status": "won", "pl": 10.4}})
-    assert s == {"buzzed": 1, "got": 1, "won": 1, "lost": 0, "pl": 10.4}
+    monkeypatch.setattr(alert_gate, "send_ack", lambda *a: 1 / 0)
+    old = _order(status="rejected", note="blocked", day=core.et_day(NOW))
+    assert run.buzz_hand_bets([old], [b], set(), NOW) == 0
+
+
+def test_immediate_or_cancel(aliases):
+    sent = {}
+
+    class C:
+        def __init__(self, n):
+            self.n = n
+
+        def create_buy_order(self, **kw):
+            sent.update(kw)
+            return {"order_id": "o", "fill_count": self.n, "remaining_count": "0"}
+    r = one(aliases, yes_ask=0.47)
+    core.place(C("0.00"), r)
+    assert sent["execution"] == "TAKE" and sent["max_price"] == 0.47
+    assert r["status"] == core.EXPIRED and r["kalshi_done"] == "1" and core.needs_hand(r, NOW)
+    full = one(aliases, yes_ask=0.47)
+    core.place(C(str(full["contracts"])), full)
+    assert full["status"] == core.FILLED and full["cost"] + full["fee"] <= 5.0 and not core.needs_hand(full, NOW)
+
+
+class FakeShop:
+    def __init__(self, offer=None, novig=True):
+        self.offer, self.novig = offer, novig
+
+    def best(self, *a):
+        return self.offer
+
+    def novig_ok(self):
+        return self.novig
+
+
+def test_buzz_names_the_book_or_stays_quiet(monkeypatch):
+    import alert_gate
+    sent = []
+    monkeypatch.setattr(alert_gate, "send_ack", lambda s, t, m: sent.append((t, m)) or "rcpt")
+    row = lambda: _order(status="skipped", note=core.PRICE_HIGH_NOTE, day=core.et_day(NOW))
+    good = books.Offer("Novig", "Over 226.5", 0.48, books.all_in(0.48, 0.03), 0.03)
+    dear = books.Offer("Polymarket", "Over 226.5", 0.48, books.all_in(0.48, 0.11), 0.11)
+    r = row()
+    assert run.buzz_hand_bets([r], [play()], set(), NOW, FakeShop(good)) == 1
+    assert sent[-1][0] == "✋ Novig: Over 226.5 · 48.0%" and "Max 48.2%" in sent[-1][1] and r["hand_book"] == "Novig"
+    assert run.buzz_hand_bets([r], [play()], set(), NOW, FakeShop(good)) == 0            # once
+    r = row()                                                                          # too dear after its fee
+    assert run.buzz_hand_bets([r], [play()], set(), NOW, FakeShop(dear)) == 0 and r["novig_pushed"] == core.NOWHERE
+    assert not core.needs_hand(r, NOW) and len(sent) == 1
+    r = row()                                                                          # Novig unreadable: he checks
+    assert run.buzz_hand_bets([r], [play()], set(), NOW, FakeShop(None, novig=False)) == 1
+    assert sent[-1][0] == "✋ Check Novig: Over 227 · 48.2% or lower"
+    night = datetime(2026, 12, 21, 9, 0, tzinfo=timezone.utc)                            # 4 AM Eastern
+    assert run.buzz_hand_bets([row()], [play()], set(), night, FakeShop(good)) == 0
+
+
+class Resp:
+    status_code = 200
+
+    def __init__(self, d):
+        self.d = d
+
+    def json(self):
+        return self.d
+
+
+def poly(teams, start, markets):
+    ev = {"slug": "s", "startTime": start, "teams": [{"name": t, "id": i} for i, t in enumerate(teams, 1)]}
+    return books.Polymarket(lambda url, **k: Resp({"event": {"markets": markets}} if "/slug/" in url else {"events": [ev]}))
+
+
+def side(desc, price, team=None):
+    return {"description": desc, "teamId": team, "quote": {"value": str(price)}, "tradable": True}
+
+
+def test_polymarket_real_shapes(aliases):
+    spread = lambda ln, a, b: {"sportsMarketType": "basketball_team_full_game_spread", "status": "MARKET_STATUS_OPEN",
+                               "line": ln, "feeCoefficient": 0.11, "marketSides": [side(f"+{ln:.2f}", a, 1), side(f"-{ln:.2f}", b, 2)]}
+    p = dict(play_id="n", league="NBA", market="spread", side="away", line="-4.5", open_line="-5.5", pick="New Orleans Pelicans +4.5",
+             game="New Orleans Pelicans at Toronto Raptors", home="Toronto Raptors", away="New Orleans Pelicans",
+             game_start="2026-12-29T00:40:00Z", target_decimal="2.04")
+    b = poly(["New Orleans Pelicans", "Toronto Raptors"], "2026-12-29T00:30:00Z", [spread(3.5, .47, .54), spread(4.5, .52, .49), spread(5.5, .54, .47)])
+    o = b.offer(p, aliases)
+    assert (o.pick, o.price) == ("New Orleans Pelicans +4.5", .52) and o.all_in == pytest.approx(.5475, abs=1e-3)   # never the worse +3.5
+    fav = b.offer(dict(p, side="home"), aliases)
+    assert (fav.pick, fav.price) == ("Toronto Raptors -4.5", .49)
+    tot = [{"sportsMarketType": "hockey_team_full_game_total", "status": "MARKET_STATUS_OPEN", "line": 6.5, "feeCoefficient": 0.11,
+            "marketSides": [side("Over", .45), side("Under", .56)]}]
+    h = dict(p, league="NHL", market="total", side="under", line="6.0", home="Minnesota Wild", away="Vegas Golden Knights",
+             game_start="2026-12-28T19:07:00Z")
+    assert poly(["Golden Knights", "Wild"], "2026-12-28T19:00:00Z", tot).offer(h, aliases).pick == "Under 6.5"
+    assert poly(["Golden Knights", "Wild"], "2026-12-30T19:00:00Z", tot).offer(h, aliases) is None     # other date
+    assert poly(["Golden Knights", "Stars"], "2026-12-28T19:00:00Z", tot).offer(h, aliases) is None    # other game
+
+
+def test_college_names(aliases):
+    p = {"league": "NCAA", "home": "Virginia Tech", "away": "Army"}
+    assert books.sides_of("Army", "Va. Tech", p, aliases) == {"home": 1, "away": 0}
+    for a, b, away, home in (("Charleston Southern", "Old Dominion", "Charleston Southern", "Old Dominion"),
+                             ("West Florida", "Tarleton State", "West Florida", "Tarleton St"), ("Cornell", "Washington", "Cornell", "Washington")):
+        assert books.sides_of(a, b, {"league": "NCAAB", "home": home, "away": away}, aliases)
+    assert not books.same_team("Carolina", "South Carolina", "NCAAB", aliases)
+    assert books.sides_of("Cornell", "Washington State", {"league": "NCAAB", "home": "Washington", "away": "Cornell"}, aliases) is None
+
+
+def novig(calls):
+    from cryptography.hazmat.primitives import serialization as sz
+    from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
+    k = Ed25519PrivateKey.generate()
+    pem = k.private_bytes(sz.Encoding.PEM, sz.PrivateFormat.PKCS8, sz.NoEncryption()).decode()
+
+    def get(url, headers, timeout):
+        calls.append((url, headers))
+        if "/events" in url:
+            return Resp({"items": [{"eventId": "E", "description": "Detroit Pistons at Philadelphia 76ers", "status": "OPEN_PREGAME"}]})
+        out = lambda s, bid: {"side": s, "bid": {"price": bid, "qty": 100}}
+        return Resp({"items": [
+            {"status": "OPEN", "marketType": "TOTAL", "strike": "226.5", "outcomes": [out("OVER", "0.47"), out("UNDER", "0.52")],
+             "fee": {"preGame": {"coefficient": "0.03"}}},
+            {"status": "OPEN", "marketType": "TOTAL", "strike": "228.5", "outcomes": [out("OVER", "0.40"), out("UNDER", "0.60")],
+             "fee": {"preGame": {"coefficient": "0.03"}}}]})
+    return books.Novig(get, "kid", pem.replace("\n", "\\n")), k
+
+
+def test_novig_signed_reads_only(aliases):
+    import base64
+    calls = []
+    n, k = novig(calls)
+    o = n.offer(play(), aliases)
+    assert (o.pick, o.price) == ("Over 226.5", 0.48) and o.all_in == pytest.approx(0.4875, abs=1e-4)
+    url, h = calls[-1]
+    path, q = url.split("novig.com")[1].split("?")
+    text = "\n".join(["NOVIG-V3", h["Novig-Timestamp"], "GET", path, q,
+                      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"])
+    k.public_key().verify(base64.b64decode(h["Novig-Signature"]), text.encode())
+    assert "." not in q or "%2C" not in q
+    assert "requests.post" not in open(books.__file__).read()
+
+
+def test_one_broken_book_does_not_stop_the_other(aliases):
+    class Bad:
+        name = "Novig"
+
+        def offer(self, *a):
+            raise books.BookError("Novig 451 GEOLOCATION_NOT_FOUND")
+
+    class Good:
+        name = "Polymarket"
+
+        def offer(self, *a):
+            return books.Offer("Polymarket", "x", .4, .43, .11)
+    s = books.Shop([Bad(), Good()])
+    assert s.best(play(), aliases).book == "Polymarket" and not s.novig_ok()
+
+
+def test_old_way_on_paper(aliases):
+    rows = []
+    r = one(aliases, yes_ask=0.55)                       # too dear to buy now, but the old way would have waited
+    assert old_way.record(rows, [r], NOW) == 1 and old_way.record(rows, [r], NOW) == 0
+    assert rows[0]["price"] == 0.49
+
+    class K:
+        def _get(self, path, params):
+            return {"trades": [{"created_time": core.iso(NOW + timedelta(hours=1)), "yes_price": 47, "no_price": 53,
+                                "count": 100, "taker_side": "no"}]}
+
+        def markets(self, t):
+            return {"T-226": {"result": "yes"}}
+    old_way.update(rows, K(), START + timedelta(hours=4))
+    assert rows[0]["status"] == "won" and old_way.summary(rows)["won"] == 1

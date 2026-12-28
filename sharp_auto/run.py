@@ -56,9 +56,9 @@ def check_acks(rows: list[dict], plays: list[dict], status: dict) -> set[str]:
             try:
                 price = sharp_bets.pct(play.get("target_decimal")) or "50%"
                 sharp_bets.append_remote(sharp_bets.make_bet(
-                    play, action="took", book="Novig",
+                    play, action="took", book=r.get("hand_book") or "Novig",
                     stake=core.left_dollars(r) if (core.f(r.get("filled"), 0) or 0) > 0 else 10.0, odds=price,
-                    note="one tap (Acknowledge) on Novig buzz; exact price from screenshot"
+                    note="one tap (Acknowledge) on hand-bet buzz; exact price from screenshot"
                          + (" (late: Kalshi didn't fill)" if r.get("late_novig") == "1" else "")))
                 r["novig_ack"] = "yes"
                 done.add(r["play_id"])
@@ -68,19 +68,30 @@ def check_acks(rows: list[dict], plays: list[dict], status: dict) -> set[str]:
     return done
 
 
-def buzz_hand_bets(rows: list[dict], plays: list[dict], answered: set, now: datetime) -> int:
-    """One buzz for EVERY play he has to bet by hand (not on Kalshi, or Kalshi turned it down).
-    A buzz that fails to send is tried again next round."""
+def buzz_hand_bets(rows: list[dict], plays: list[dict], answered: set, now: datetime, shop=None,
+                   aliases: dict | None = None) -> int:
+    """For every play Kalshi couldn't take at the max price: find who has it and buzz once with the book
+    and price. Nobody has it -> no buzz. A buzz that fails to send is tried again next round."""
     import alert_gate
     by_id, sent = {p["play_id"]: p for p in plays}, 0
+    if core.quiet(now):
+        return 0
     for r in rows:
-        if r.get("play_id") in answered or not core.needs_hand(r, now):
+        play = by_id.get(r.get("play_id"))
+        if r.get("play_id") in answered or play is None or not core.needs_hand(r, now) or core.tier_of(play) == "B":
             continue
-        title, msg = core.novig_alert(r, by_id.get(r["play_id"], {}))
+        offer = shop.best(play, aliases or {}) if shop else None
+        if offer is not None and offer.all_in > core.max_prob(play) + 1e-9:
+            offer = None
+        if offer is None and shop is not None and shop.novig_ok():
+            r["novig_pushed"] = core.NOWHERE
+            continue
+        title, msg = core.hand_alert(r, play, offer)
         receipt = alert_gate.send_ack("sharp_plays", title, msg)
         ok = bool(receipt) or push(title, msg.replace("\nTap Acknowledge once you get it.", ""))
         r["novig_receipt"], r["novig_pushed"] = receipt or "", "1" if ok else "0"
-        if ok and core.kalshi_missed(r):
+        r["hand_book"] = offer.book if offer else "Novig"
+        if ok and r.get("style") != "now" and core.kalshi_missed(r):
             r["late_novig"] = "1"
         sent += ok
     return sent
@@ -167,6 +178,8 @@ def main() -> dict:
         answered |= {b["play_id"] for b in sharp_bets.load_bets()}
     except Exception:
         pass
+    from sharp_auto import old_way
+    old = old_way.load()
     todo = core.new_plays(plays, rows, now, hand)
     status["new_plays"] = len(todo)
     if todo and stop:
@@ -189,7 +202,8 @@ def main() -> dict:
             status["spent_today"] = spent
             room = core.daily_budget() - spent
         new = core.plan(todo, rows, events, lab_aliases(), now, mode, room=room, hand_bets=hand)
-        pushed = {x["play_id"]: x for x in rows if x.get("novig_receipt") or x.get("novig_pushed") == "1"}
+        old_way.record(old, new, now)
+        pushed = {x["play_id"]: x for x in rows if x.get("novig_receipt") or x.get("novig_pushed") in {"1", core.NOWHERE}}
         retried = {r["play_id"] for r in new}   # one row per play: a fresh try replaces a "not on Kalshi" skip
         rows[:] = [x for x in rows if not (core.retry_skip(x) and x.get("play_id") in retried)]
         for r in new:
@@ -197,7 +211,7 @@ def main() -> dict:
             # round. Carry the earlier buzz over instead of sending it again.
             old = pushed.get(r["play_id"])
             if old is not None:
-                for k in ("novig_pushed", "novig_receipt", "novig_ack"):
+                for k in ("novig_pushed", "novig_receipt", "novig_ack", "hand_book"):
                     if old.get(k):
                         r[k] = old[k]
             if live and r["status"] == core.RESTING:
@@ -213,7 +227,19 @@ def main() -> dict:
                             + (f" {r['contracts']} @ {core.pct(r['price'])}" if r.get("contracts") else "")
                             + (f" ({r['note']})" if r.get("note") else "") for r in new]
     if live:
-        status["hand_alerts"] = buzz_hand_bets(rows, plays, answered, now)
+        from research_lab.pinnacle import lab_aliases
+        from sharp_auto.books import Shop
+        shop = Shop()
+        status["hand_alerts"] = buzz_hand_bets(rows, plays, answered, now, shop, lab_aliases())
+        status["books"] = shop.status           # connected or not, never prices
+    try:
+        from research_lab.public_data import PublicKalshi
+        old_way.update(old, PublicKalshi(), now)
+    except Exception as exc:
+        status["old_way_error"] = f"{type(exc).__name__}: {str(exc)[:120]}"
+    if old:
+        old_way.save(old)
+    status["old_way_paper"] = old_way.summary(old)
     status["summary"] = core.summarize(rows, mode)
     try:
         from research_lab import sharp_bets

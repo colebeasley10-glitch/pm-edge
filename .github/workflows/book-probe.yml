@@ -7,9 +7,25 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 6
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: {python-version: "3.12"}
-      - run: pip install -q requests && python tools/book_probe.py
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -q -r requirements.txt
+      - run: |
+          cat > /tmp/p.py <<'P'
+          import sys; sys.path.insert(0, ".")
+          from datetime import datetime, timezone, timedelta
+          from sharp_auto import core, books, run
+          from research_lab.pinnacle import lab_aliases
+          al = lab_aliases(); now = datetime.now(timezone.utc); b = books.Polymarket()
+          ps = [p for p in core.load_plays() if p["status"] == "open" and core.parse_dt(p["game_start"]) > now]
+          ev, err = run.fetch_events({core.SERIES[p["league"]][p["market"]] for p in ps if p["league"] in core.SERIES and p["market"] != "ml"})
+          print("kalshi errors", err)
+          for p in ps:
+              o = b.offer(p, al); mk, why = core.find_market(p, ev.get(core.SERIES.get(p["league"], {}).get(p["market"]), []), al)
+              print("RESULT", p["league"], p["game"], "|", p["pick"], core.tier_of(p), "max %.3f need kalshi %s" % (core.max_prob(p), core.take_price(core.max_prob(p))), "| kalshi", (mk or {}).get("kalshi_pick"), (mk or {}).get("ask"), why, "| poly", o)
+          print("RESULT shop", books.Shop().status)
+          P
+          python /tmp/p.py
