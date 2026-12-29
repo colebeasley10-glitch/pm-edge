@@ -152,7 +152,12 @@ def main() -> dict:
             status["cash_total"] = round(sum(pools.values()), 2) if pools else None
         except Exception as exc:
             status["cash_error"] = f"{type(exc).__name__}: {str(exc)[:120]}"
-        first = core.reconcile(rows, client.get_all_orders(lookback_hours=72), now)
+        history = client.get_all_orders(lookback_hours=72)
+        lost = core.recover(rows, plays, history, now)   # orders from a round that crashed before saving
+        if lost:
+            status["recovered_orders"] = [f"{r['pick']} {r['status']}" for r in lost]
+            rows.extend(lost)
+        first = core.reconcile(rows, history, now)
         for r in first:
             title, msg = core.fill_alert(r)
             r["fill_pushed"] = "1" if push(title, msg) else "0"
@@ -179,7 +184,7 @@ def main() -> dict:
     except Exception:
         pass
     from sharp_auto import old_way
-    old = old_way.load()
+    paper = old_way.load()
     todo = core.new_plays(plays, rows, now, hand)
     status["new_plays"] = len(todo)
     if todo and stop:
@@ -202,18 +207,20 @@ def main() -> dict:
             status["spent_today"] = spent
             room = core.daily_budget() - spent
         new = core.plan(todo, rows, events, lab_aliases(), now, mode, room=room, hand_bets=hand)
-        old_way.record(old, new, now)
+        old_way.record(paper, new, now)
         pushed = {x["play_id"]: x for x in rows if x.get("novig_receipt") or x.get("novig_pushed") in {"1", core.NOWHERE}}
         retried = {r["play_id"] for r in new}   # one row per play: a fresh try replaces a "not on Kalshi" skip
         rows[:] = [x for x in rows if not (core.retry_skip(x) and x.get("play_id") in retried)]
         for r in new:
             # Dec 21, 2026 fix: the old skip row was dropped above, so the same buzz went out every
             # round. Carry the earlier buzz over instead of sending it again.
-            old = pushed.get(r["play_id"])
-            if old is not None:
+            earlier = pushed.get(r["play_id"])
+            if earlier is not None:
                 for k in ("novig_pushed", "novig_receipt", "novig_ack", "hand_book"):
-                    if old.get(k):
-                        r[k] = old[k]
+                    if earlier.get(k):
+                        r[k] = earlier[k]
+            elif r["play_id"] in core.ALREADY_BUZZED:
+                r["novig_pushed"] = "1"
             if live and r["status"] == core.RESTING:
                 core.place(client, r)
                 if (core.f(r.get("filled"), 0) or 0) > 0:
@@ -226,20 +233,28 @@ def main() -> dict:
         status["orders"] = [f"{r['pick']} -> {r.get('kalshi_pick') or '-'} {r['status']}"
                             + (f" {r['contracts']} @ {core.pct(r['price'])}" if r.get("contracts") else "")
                             + (f" ({r['note']})" if r.get("note") else "") for r in new]
+    # Dec 29, 2026 fix: save before and right after the buzzes. A crash further down used to lose the
+    # round, so the same buzzes went out again every 15 minutes.
+    core.save(rows)
     if live:
         from research_lab.pinnacle import lab_aliases
         from sharp_auto.books import Shop
         shop = Shop()
-        status["hand_alerts"] = buzz_hand_bets(rows, plays, answered, now, shop, lab_aliases())
+        try:
+            status["hand_alerts"] = buzz_hand_bets(rows, plays, answered, now, shop, lab_aliases())
+        finally:
+            core.save(rows)
         status["books"] = shop.status           # connected or not, never prices
-    try:
+    try:   # paper only: must never break the live round
         from research_lab.public_data import PublicKalshi
-        old_way.update(old, PublicKalshi(), now)
+        try:
+            old_way.update(paper, PublicKalshi(), now)
+        finally:
+            if paper:
+                old_way.save(paper)
+        status["old_way_paper"] = old_way.summary(paper)
     except Exception as exc:
         status["old_way_error"] = f"{type(exc).__name__}: {str(exc)[:120]}"
-    if old:
-        old_way.save(old)
-    status["old_way_paper"] = old_way.summary(old)
     status["summary"] = core.summarize(rows, mode)
     try:
         from research_lab import sharp_bets

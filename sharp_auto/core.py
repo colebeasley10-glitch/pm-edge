@@ -83,6 +83,9 @@ SERIES = {                      # Sharp Plays league -> Kalshi series for spread
 GO_LIVE = datetime(2026, 12, 21, 16, 0, tzinfo=timezone.utc)   # alerts before this stay manual
 # Dec 21, 2026: earlier A+ alerts Cole asked to try on Kalshi anyway (exempt from GO_LIVE and MAX_PLAY_AGE)
 FORCE_PLAYS = {"1642231961-total", "1642228338-total", "1642231962-total"}
+# Dec 29, 2026: buzzed over and over that morning by rounds that crashed before saving; don't buzz again
+ALREADY_BUZZED = {"1641849828-spread", "1642528384-total", "1642531935-spread", "1642528376-total",
+                  "1642528375-spread", "1642530048-total", "1642531929-total"}
 SKIP_LEAGUES = {"NFL"}          # Sharp Plays never alerts NFL (loses on paper)
 RESTING, FILLED, EXPIRED, REJECTED, SKIPPED = "resting", "filled", "expired", "rejected", "skipped"
 FIELDS = ["client_order_id", "order_id", "placed_at", "day", "mode", "play_id", "ticker", "side", "pick",
@@ -494,7 +497,9 @@ def place(client, row: dict) -> None:
             row["kalshi_done"] = "1"          # nothing of it can still fill
             row["status"] = FILLED if (f(row.get("filled"), 0.0) or 0) > 0 else EXPIRED
     except Exception as exc:
-        if getattr(exc, "status_code", None) not in (None, 0):   # Kalshi said no
+        if getattr(exc, "status_code", None) == 409 and "exist" in str(exc).lower():
+            row["note"] = "already sent to Kalshi, will reconcile"    # never buzz: it may have filled
+        elif getattr(exc, "status_code", None) not in (None, 0):   # Kalshi said no
             row.update(status=REJECTED, cost=0.0, fee=0.0, pl=0.0, note=f"{str(exc)[:160]}")
         else:   # unknown outcome: the next reconcile finds the truth
             row["note"] = f"unclear reply, will reconcile: {type(exc).__name__}: {str(exc)[:120]}"
@@ -524,6 +529,42 @@ def apply_order(row: dict, order: dict) -> None:
     row["filled"] = round(filled, 2)
     row["cost"] = round(cost if cost > 0 else filled * price, 2)
     row["fee"] = round(fee if fee > 0 else taker_fee(price, int(round(filled))), 2)
+
+
+def recover(rows: list[dict], plays: list[dict], orders: list[dict], now: datetime) -> list[dict]:
+    """Dec 29, 2026: ledger rows for our Kalshi orders that a crashed round never saved, so they are
+    settled, count toward the day, and aren't sent to him to bet again by hand."""
+    known = {str(r.get("client_order_id") or "") for r in rows}
+    by_hash = {client_id(p["play_id"], "").removeprefix(f"{PREFIX}-"): p for p in plays}
+    groups: dict[str, list[dict]] = {}
+    for o in orders:
+        cid = str(o.get("client_order_id") or "")
+        if cid.startswith(PREFIX) and cid not in known:
+            groups.setdefault(cid, []).append(o)
+    out = []
+    for cid, group in groups.items():
+        parts = cid[len(PREFIX):].split("-")
+        play = by_hash.get(parts[1]) if len(parts) > 1 else None
+        if play is None:
+            continue
+        o = max(group, key=_order_fill)
+        side = str(o.get("outcome_side") or o.get("side") or "").upper()
+        if side not in {"YES", "NO"}:
+            continue
+        day = f"{parts[0][:4]}-{parts[0][4:6]}-{parts[0][6:8]}"
+        row = {"client_order_id": cid, "order_id": o.get("order_id") or "", "placed_at": o.get("created_time") or iso(now),
+               "day": day, "mode": "live", "play_id": play["play_id"], "ticker": o.get("ticker") or "", "side": side,
+               "pick": play["pick"], "kalshi_pick": play["pick"], "game": play["game"], "league": play["league"],
+               "market": play["market"], "starts": play["game_start"], "expires_at": iso(now),
+               "target_prob": round(1 / f(play.get("target_decimal")), 4) if f(play.get("target_decimal")) else 0,
+               "price": f(o.get(f"{side.lower()}_price_dollars"), 0.0),
+               "contracts": int(f(o.get("initial_count_fp") or o.get("initial_count") or o.get("count"), 0) or 0),
+               "filled": 0, "cost": 0.0, "fee": 0.0, "style": "now", "status": RESTING,
+               "note": "recovered from Kalshi after a crashed round", "fill_pushed": "1"}
+        if play["play_id"] in ALREADY_BUZZED:
+            row["novig_pushed"] = "1"
+        out.append(row)
+    return out
 
 
 def reconcile(rows: list[dict], orders: list[dict], now: datetime) -> list[dict]:

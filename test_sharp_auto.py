@@ -483,3 +483,66 @@ def test_old_way_on_paper(aliases):
             return {"T-226": {"result": "yes"}}
     old_way.update(rows, K(), START + timedelta(hours=4))
     assert rows[0]["status"] == "won" and old_way.summary(rows)["won"] == 1
+
+
+def _round(monkeypatch, tmp_path, aliases, history=(), ask=0.60):
+    """One full live main() round with fake Kalshi and phone; returns (buzzes, orders sent)."""
+    import alert_gate
+    import kalshi_submit
+    from research_lab import pinnacle, public_data, sharp_bets
+    now = core.datetime.now(core.timezone.utc)
+    p = play(alert_time=core.iso(now - timedelta(minutes=5)), game_start=core.iso(now + timedelta(hours=6)))
+    buzz, sent = [], []
+
+    class Client:
+        def get_pool_balances(self): return {}
+        def get_all_orders(self, **k): return [dict(o, client_order_id=core.client_id(p["play_id"], core.et_day(now))) for o in history]
+        def committed_cost_for_prefix(self, x): return 0.0
+        def create_buy_order(self, **k):
+            sent.append(k)
+            return {"order_id": "o", "fill_count": "0"}
+    monkeypatch.setattr(core, "LEDGER", tmp_path / "orders.csv")
+    monkeypatch.setattr(core, "STATUS", tmp_path / "status.json")
+    monkeypatch.setattr(old_way, "LEDGER", tmp_path / "old.csv")
+    monkeypatch.setattr(core, "load_plays", lambda: [p])
+    monkeypatch.setattr(core, "live_enabled", lambda: True)
+    monkeypatch.setattr(core, "quiet", lambda n: False)
+    monkeypatch.setattr(core, "tier_of", lambda x: "A")
+    monkeypatch.setattr(kalshi_submit.KalshiSubmitClient, "from_env", classmethod(lambda c: Client()))
+    monkeypatch.setattr(pinnacle, "lab_aliases", lambda: aliases)
+    monkeypatch.setattr(run, "fetch_events", lambda s: ({x: [event([mkt("T-226", "Detroit vs Philadelphia: Total: Over 226.5 points scored", yes_ask=ask)])] for x in s}, []))
+    monkeypatch.setattr(core, "same_game", lambda *a: True)
+    monkeypatch.setattr(sharp_bets, "load_bets", lambda: [])
+    monkeypatch.setattr(sharp_bets, "load_results", lambda: {})
+    monkeypatch.setattr(alert_gate, "send_ack", lambda *a, **k: buzz.append(a[1]) or "receipt")
+    monkeypatch.setattr(alert_gate, "acked", lambda *a: "")
+    monkeypatch.setattr(alert_gate, "send", lambda *a, **k: True)
+    monkeypatch.setattr(books, "Shop", lambda: type("S", (), {"best": lambda *a: None, "novig_ok": lambda s: False, "status": {}})())
+    monkeypatch.setattr(public_data, "PublicKalshi", lambda: type("K", (), {"markets": lambda s, t: {}})())
+    return buzz, sent
+
+
+def test_full_rounds_buzz_once(aliases, monkeypatch, tmp_path):
+    buzz, _ = _round(monkeypatch, tmp_path, aliases)
+    for _ in range(3):
+        run.main()
+    assert len(buzz) == 1
+
+
+def test_crash_after_buzz_does_not_repeat_it(aliases, monkeypatch, tmp_path):
+    buzz, _ = _round(monkeypatch, tmp_path, aliases)
+    monkeypatch.setattr(core, "summarize", lambda *a: 1 / 0)
+    for _ in range(2):
+        with pytest.raises(ZeroDivisionError):
+            run.main()
+    assert len(buzz) == 1
+
+
+def test_lost_filled_order_is_recovered_not_buzzed(aliases, monkeypatch, tmp_path):
+    o = {"order_id": "k", "ticker": "T-226", "outcome_side": "yes", "yes_price_dollars": "0.47", "initial_count_fp": "10",
+         "fill_count_fp": "10", "status": "executed", "taker_fill_cost_dollars": "4.70"}
+    buzz, sent = _round(monkeypatch, tmp_path, aliases, [o])
+    run.main()
+    rows = core.load()
+    assert not buzz and not sent and len(rows) == 1
+    assert rows[0]["status"] == core.FILLED and float(rows[0]["cost"]) == 4.70
