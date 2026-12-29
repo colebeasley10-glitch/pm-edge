@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-29
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-29T20:15:32+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-29T20:30:43+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -32,7 +32,7 @@ Bankroll $357.61 · 327-338-0 · logged this run 0 · open 20
 
 ## Data gaps
 
-- no line posted yet (30): Michigan Dearborn Wolves @ Central Michigan Chippewas, Texas A&M-San Antonio Jaguars @ Texas Southern Tigers, Marywood Pacers @ Binghamton Bearcats, Aquinas Saints @ Bowling Green Falcons, College of Biblical Studies Ambassadors @ Nicholls Colonels, Union Commonwealth (KY) Bulldogs @ Miami (OH) RedHawks, Molloy Lions @ Hofstra Pride, Elms Blazers @ Central Connecticut Blue Devils, Westminster (UT) Griffins @ UNLV Rebels, Western New England Golden Bears @ Vermont Catamounts, SUNY ESF Mighty Oaks @ Le Moyne Dolphins, East West Phantoms @ Ball State Cardinals, Lincoln (CA) Oaklanders @ San José State Spartans, Dominican (CA) Penguins @ Santa Clara Broncos, Justice Lions @ Grand Canyon Lopes …
+- no line posted yet (30): Texas A&M-San Antonio Jaguars @ Texas Southern Tigers, Marywood Pacers @ Binghamton Bearcats, Aquinas Saints @ Bowling Green Falcons, College of Biblical Studies Ambassadors @ Nicholls Colonels, Union Commonwealth (KY) Bulldogs @ Miami (OH) RedHawks, Molloy Lions @ Hofstra Pride, Elms Blazers @ Central Connecticut Blue Devils, Westminster (UT) Griffins @ UNLV Rebels, Western New England Golden Bears @ Vermont Catamounts, SUNY ESF Mighty Oaks @ Le Moyne Dolphins, East West Phantoms @ Ball State Cardinals, Lincoln (CA) Oaklanders @ San José State Spartans, Dominican (CA) Penguins @ Santa Clara Broncos, Justice Lions @ Grand Canyon Lopes, Northern New Mexico Eagles @ New Mexico Lobos …
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
