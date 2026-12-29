@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-29T11:00:54.605815Z",
+ "ran_at": "2026-12-29T11:15:55.831369Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -51,6 +51,20 @@
      "edge": 0.5261
     },
     {
+     "ticker": "KXNCAAWBGAME-26DEC30BUCKCOLG-COLG",
+     "side": "YES",
+     "ask": 0.18,
+     "fair": 0.655,
+     "edge": 0.4646
+    },
+    {
+     "ticker": "KXNCAAWBGAME-26DEC30BUCKCOLG-BUCK",
+     "side": "NO",
+     "ask": 0.2,
+     "fair": 0.655,
+     "edge": 0.4438
+    },
+    {
      "ticker": "KXNCAAWBGAME-26DEC29MSMMRST-MRST",
      "side": "NO",
      "ask": 0.15,
@@ -74,32 +88,18 @@
     {
      "ticker": "KXALEAGUEWGAME-26DEC30BRIPER-PER",
      "side": "NO",
-     "ask": 0.52,
+     "ask": 0.51,
      "fair": 0.755,
-     "edge": 0.2171
-    },
-    {
-     "ticker": "KXINLGAME-26DEC291200REHPET-PET",
-     "side": "NO",
-     "ask": 0.73,
-     "fair": 0.895,
-     "edge": 0.1512
-    },
-    {
-     "ticker": "KXALEAGUEWGAME-26DEC31CCMMCY-MCY",
-     "side": "YES",
-     "ask": 0.5,
-     "fair": 0.585,
-     "edge": 0.0675
+     "edge": 0.2271
     }
    ],
    "shadow_opened": 0,
    "diag": {
     "poly_events": 600,
-    "poly_games": 198,
+    "poly_games": 201,
     "kalshi_events": 951,
-    "matched": 149,
-    "priced": 295,
+    "matched": 151,
+    "priced": 299,
     "best_gaps": [
      [
       0.575,
@@ -108,6 +108,10 @@
      [
       0.544,
       "KXNCAAMBGAME-26DEC29SIEFAIR-FAIR"
+     ],
+     [
+      0.475,
+      "KXNCAAWBGAME-26DEC30BUCKCOLG-COLG"
      ],
      [
       0.295,
@@ -127,10 +131,6 @@
      ],
      [
       0.015,
-      "KXKHLGAME-26DEC290900HCDHCB-HCB"
-     ],
-     [
-      0.015,
       "KXEPLGAME-26DEC29HULLEE-LEE"
      ]
     ]
@@ -143,13 +143,13 @@
   },
   "sharp": {
    "picks_found": 4,
-   "opened": 1,
+   "opened": 0,
    "skipped": {
-    "same_game": 2,
-    "already_holding": 1
+    "already_holding": 3,
+    "same_game": 1
    },
    "diag": {
-    "skipped_settles_late": 1
+    "skipped_settles_late": 2
    }
   },
   "crypto": {
@@ -160,37 +160,12 @@
    "shadow": [],
    "shadow_opened": 0,
    "diag": {
-    "markets_priced": 488,
+    "markets_priced": 0,
     "vol": {
-     "BTC-USD": 0.003608408644429182,
-     "ETH-USD": 0.004110895766691046
+     "BTC-USD": 0.0036121751049447075,
+     "ETH-USD": 0.004115335800892134
     },
-    "best": [
-     [
-      0.048,
-      "KXBTCD-26DEC2907-T48399.99"
-     ],
-     [
-      -0.045,
-      "KXETHD-26DEC2907-T1539.99"
-     ],
-     [
-      0.042,
-      "KXETHD-26DEC2907-T1549.99"
-     ],
-     [
-      -0.038,
-      "KXBTCD-26DEC2907-T48099.99"
-     ],
-     [
-      0.036,
-      "KXBTCD-26DEC2907-T48299.99"
-     ],
-     [
-      -0.027,
-      "KXBTCD-26DEC2907-T47999.99"
-     ]
-    ]
+    "best": []
    }
   }
  },
@@ -201,12 +176,12 @@
   "0": "20261027"
  },
  "update": {
-  "marked": 17,
+  "marked": 16,
   "settled": 0
  },
  "shadow_update": {
   "marked": 6,
-  "settled": 0
+  "settled": 2
  },
  "live_sharp": {
   "enabled": false,
@@ -233,15 +208,15 @@
   {
    "strategy": "sharp",
    "picks": 10248,
-   "open": 19,
-   "won": 5727,
+   "open": 17,
+   "won": 5729,
    "lost": 4502,
-   "pl": -3305.389999999873,
-   "risked": 102513.97999999879,
-   "clv_sum": -5487.97,
-   "clv_n": 10099,
-   "roi": -0.03224330964420572,
-   "clv": -0.5434171700168334
+   "pl": -3299.9499999998734,
+   "risked": 102533.53999999879,
+   "clv_sum": -5442.97,
+   "clv_n": 10101,
+   "roi": -0.032184102879895815,
+   "clv": -0.5388545688545688
   },
   {
    "strategy": "weather",
@@ -287,15 +262,15 @@
   {
    "strategy": "crypto",
    "picks": 864,
-   "open": 2,
-   "won": 118,
-   "lost": 744,
-   "pl": -707.2099999999949,
-   "risked": 9065.21000000003,
-   "clv_sum": 997.0,
-   "clv_n": 862,
-   "roi": -0.07801363674972699,
-   "clv": 1.1566125290023201
+   "open": 0,
+   "won": 119,
+   "lost": 745,
+   "pl": -629.2999999999948,
+   "risked": 9086.30000000003,
+   "clv_sum": 1046.5,
+   "clv_n": 864,
+   "roi": -0.06925811386372811,
+   "clv": 1.2112268518518519
   },
   {
    "strategy": "polymarket",
