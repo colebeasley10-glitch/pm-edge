@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-29
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-29T16:45:31+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-29T17:00:40+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,12 +11,11 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (16) — positive EV but not a qualified bet
+## Watch list (15) — positive EV but not a qualified bet
 
 - Maine Black Bears ML +430 (+430) · Maine Black Bears at Brown Bears · Tue 6:00 PM ET · EV +4.0% · min +425
 - Marist Red Foxes ML -117 (-117) · Marist Red Foxes at Mount St. Mary's Mountaineers · Tue 7:00 PM ET · EV +2.8% · min -116
 - Syracuse Orange ML -120 (-120) · Syracuse Orange at Florida State Seminoles · Tue 6:00 PM ET · EV +1.8% · min -117
-- Clemson Tigers ML +485 (+485) · Virginia Cavaliers at Clemson Tigers · Tue 12:00 PM ET · EV +1.7% · min +493
 - OVER 138.5 (-105) · Texas A&M-Corpus Christi Islanders at Houston Cougars · Tue 2:00 PM ET · EV +1.7% · min -102
 - OVER 134.5 (-105) · Harvard Crimson at Bryant Bulldogs · Tue 2:00 PM ET · EV +1.6% · min -102
 - OVER 136.5 (-105) · Coppin State Eagles at UMBC Retrievers · Tue 6:00 PM ET · EV +1.6% · min -102
@@ -25,6 +24,7 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 - Georgia Bulldogs ML -6400 (-6400) · North Florida Ospreys at Georgia Bulldogs · Tue 7:00 PM ET · EV +0.4% · min -2397
 - Air Force Falcons ML +565 (+565) · Air Force Falcons at Utah Utes · Tue 10:00 PM ET · EV +0.4% · min +582
 - Rutgers Scarlet Knights ML -10000 (-10000) · Delaware State Hornets at Rutgers Scarlet Knights · Tue 6:00 PM ET · EV +0.3% · min -2704
+- Illinois Fighting Illini ML -10000 (-10000) · Seattle U Redhawks at Illinois Fighting Illini · Tue 7:00 PM ET · EV +0.3% · min -2691
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
