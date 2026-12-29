@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-28
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-28T23:45:30+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-29T00:00:42+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -29,7 +29,7 @@ Bankroll $358.02 · 326-337-0 · logged this run 0 · open 9
 
 ## Data gaps
 
-- no line posted yet (30): Mobile Rams @ South Alabama Jaguars, Notre Dame (MD) Gators @ James Madison Dukes, Columbia International Rams @ Presbyterian Blue Hose, Pfeiffer Falcons @ High Point Panthers, Bethel (TN) Wildcats @ Western Kentucky Hilltoppers, Benedictine Mesa Redhawks @ Northern Arizona Lumberjacks, Brescia Bearcats @ Southern Indiana Screaming Eagles, UT Southern Firehawks @ Austin Peay Governors, Northwest Indian RedHawks @ Idaho State Bengals, Pacific Union Pioneers @ UC Davis Aggies, Emerson Lions @ UMass Lowell River Hawks, Spartanburg Methodist Pioneers @ UNC Asheville Bulldogs, Georgian Court Lions @ Delaware Blue Hens, Saint Elizabeth Eagles @ NJIT Highlanders, Bryant & Stratton (OH) Bobcats @ Ohio Bobcats …
+- no line posted yet (30): Bethel (TN) Wildcats @ Western Kentucky Hilltoppers, Benedictine Mesa Redhawks @ Northern Arizona Lumberjacks, Brescia Bearcats @ Southern Indiana Screaming Eagles, UT Southern Firehawks @ Austin Peay Governors, Northwest Indian RedHawks @ Idaho State Bengals, Pacific Union Pioneers @ UC Davis Aggies, Emerson Lions @ UMass Lowell River Hawks, Spartanburg Methodist Pioneers @ UNC Asheville Bulldogs, Georgian Court Lions @ Delaware Blue Hens, Saint Elizabeth Eagles @ NJIT Highlanders, Bryant & Stratton (OH) Bobcats @ Ohio Bobcats, Michigan Dearborn Wolves @ Central Michigan Chippewas, Texas A&M-San Antonio Jaguars @ Texas Southern Tigers, Delaware State Hornets @ Rutgers Scarlet Knights, Coppin State Eagles @ UMBC Retrievers …
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
