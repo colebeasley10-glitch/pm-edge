@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-28
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-29T04:15:28+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-29T04:30:32+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -33,6 +33,6 @@ Bankroll $357.61 · 327-338-0 · logged this run 0 · open 14
 ## Data gaps
 
 - no line posted yet (22): Emerson Lions @ UMass Lowell River Hawks, Spartanburg Methodist Pioneers @ UNC Asheville Bulldogs, Georgian Court Lions @ Delaware Blue Hens, Saint Elizabeth Eagles @ NJIT Highlanders, Bryant & Stratton (OH) Bobcats @ Ohio Bobcats, Michigan Dearborn Wolves @ Central Michigan Chippewas, Texas A&M-San Antonio Jaguars @ Texas Southern Tigers, Marywood Pacers @ Binghamton Bearcats, Aquinas Saints @ Bowling Green Falcons, College of Biblical Studies Ambassadors @ Nicholls Colonels, Union Commonwealth (KY) Bulldogs @ Miami (OH) RedHawks, Molloy Lions @ Hofstra Pride, Elms Blazers @ Central Connecticut Blue Devils, Westminster (UT) Griffins @ UNLV Rebels, Western New England Golden Bears @ Vermont Catamounts …
-- possession data coverage: 0.987
+- possession data coverage: 0.988
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
