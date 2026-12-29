@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-29
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-29T23:15:32+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-29T23:30:35+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,7 +11,7 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (23) — positive EV but not a qualified bet
+## Watch list (22) — positive EV but not a qualified bet
 
 - Navy Midshipmen ML -113 (-113) · Lafayette Leopards at Navy Midshipmen · Wed 4:00 PM ET · EV +4.3% · min -116
 - Army Black Knights ML -144 (-144) · Army Black Knights at Holy Cross Crusaders · Wed 2:00 PM ET · EV +4.1% · min -148
@@ -32,7 +32,7 @@ Bankroll $357.81 · 328-339-0 · logged this run 0 · open 23
 
 ## Data gaps
 
-- no line posted yet (22): College of Biblical Studies Ambassadors @ Nicholls Colonels, Union Commonwealth (KY) Bulldogs @ Miami (OH) RedHawks, Molloy Lions @ Hofstra Pride, Elms Blazers @ Central Connecticut Blue Devils, Westminster (UT) Griffins @ UNLV Rebels, Western New England Golden Bears @ Vermont Catamounts, SUNY ESF Mighty Oaks @ Le Moyne Dolphins, East West Phantoms @ Ball State Cardinals, Lincoln (CA) Oaklanders @ San José State Spartans, Dominican (CA) Penguins @ Santa Clara Broncos, Justice Lions @ Grand Canyon Lopes, Northern New Mexico Eagles @ New Mexico Lobos, New Mexico Highlands Cowboys @ UTEP Miners, Culver Stockton Wildcats @ Western Illinois Leathernecks, East Tennessee State Buccaneers @ Mercer Bears …
+- no line posted yet (21): Union Commonwealth (KY) Bulldogs @ Miami (OH) RedHawks, Molloy Lions @ Hofstra Pride, Elms Blazers @ Central Connecticut Blue Devils, Westminster (UT) Griffins @ UNLV Rebels, Western New England Golden Bears @ Vermont Catamounts, SUNY ESF Mighty Oaks @ Le Moyne Dolphins, East West Phantoms @ Ball State Cardinals, Lincoln (CA) Oaklanders @ San José State Spartans, Dominican (CA) Penguins @ Santa Clara Broncos, Justice Lions @ Grand Canyon Lopes, Northern New Mexico Eagles @ New Mexico Lobos, New Mexico Highlands Cowboys @ UTEP Miners, Culver Stockton Wildcats @ Western Illinois Leathernecks, East Tennessee State Buccaneers @ Mercer Bears, Thomas Night Hawks @ Florida A&M Rattlers …
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
