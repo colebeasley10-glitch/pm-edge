@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-28
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-29T01:45:30+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-29T02:00:38+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -22,11 +22,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $358.02 · 326-337-0 · logged this run 0 · open 9
+Bankroll $358.02 · 326-337-0 · logged this run 1 · open 10
 
 ## Data gaps
 
-- no line posted yet (30): Northwest Indian RedHawks @ Idaho State Bengals, Pacific Union Pioneers @ UC Davis Aggies, Emerson Lions @ UMass Lowell River Hawks, Spartanburg Methodist Pioneers @ UNC Asheville Bulldogs, Georgian Court Lions @ Delaware Blue Hens, Saint Elizabeth Eagles @ NJIT Highlanders, Bryant & Stratton (OH) Bobcats @ Ohio Bobcats, Michigan Dearborn Wolves @ Central Michigan Chippewas, Texas A&M-San Antonio Jaguars @ Texas Southern Tigers, Delaware State Hornets @ Rutgers Scarlet Knights, Coppin State Eagles @ UMBC Retrievers, Maine Black Bears @ Brown Bears, Marywood Pacers @ Binghamton Bearcats, Aquinas Saints @ Bowling Green Falcons, College of Biblical Studies Ambassadors @ Nicholls Colonels …
-- possession data coverage: 0.99
+- no line posted yet (30): Emerson Lions @ UMass Lowell River Hawks, Spartanburg Methodist Pioneers @ UNC Asheville Bulldogs, Georgian Court Lions @ Delaware Blue Hens, Saint Elizabeth Eagles @ NJIT Highlanders, Bryant & Stratton (OH) Bobcats @ Ohio Bobcats, Michigan Dearborn Wolves @ Central Michigan Chippewas, Texas A&M-San Antonio Jaguars @ Texas Southern Tigers, Coppin State Eagles @ UMBC Retrievers, Marywood Pacers @ Binghamton Bearcats, Aquinas Saints @ Bowling Green Falcons, College of Biblical Studies Ambassadors @ Nicholls Colonels, Columbia Lions @ UAlbany Great Danes, Radford Highlanders @ Maryland Terrapins, Norfolk State Spartans @ Tennessee Volunteers, Union Commonwealth (KY) Bulldogs @ Miami (OH) RedHawks …
+- possession data coverage: 0.989
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
