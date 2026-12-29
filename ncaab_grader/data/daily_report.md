@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-29
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-29T21:15:49+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-29T21:30:38+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,28 +11,28 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (13) — positive EV but not a qualified bet
+## Watch list (22) — positive EV but not a qualified bet
 
+- Navy Midshipmen ML -113 (-113) · Lafayette Leopards at Navy Midshipmen · Wed 4:00 PM ET · EV +4.3% · min -116
+- Army Black Knights ML -144 (-144) · Army Black Knights at Holy Cross Crusaders · Wed 2:00 PM ET · EV +4.1% · min -148
 - Maine Black Bears ML +430 (+430) · Maine Black Bears at Brown Bears · Tue 6:00 PM ET · EV +4.0% · min +425
+- Northern Kentucky Norse ML -132 (-132) · IU Indianapolis Jaguars at Northern Kentucky Norse · Wed 7:00 PM ET · EV +3.5% · min -133
 - Marist Red Foxes ML -117 (-117) · Marist Red Foxes at Mount St. Mary's Mountaineers · Tue 7:00 PM ET · EV +2.8% · min -116
 - Purdue Boilermakers ML -133 (-133) · USC Trojans at Purdue Boilermakers · Wed 6:00 PM ET · EV +2.7% · min -132
+- Western Carolina Catamounts ML -156 (-156) · Chattanooga Mocs at Western Carolina Catamounts · Wed 1:00 PM ET · EV +2.4% · min -154
+- Milwaukee Panthers ML -175 (-175) · Milwaukee Panthers at Detroit Mercy Titans · Wed 7:00 PM ET · EV +2.3% · min -172
+- American University Eagles ML -155 (-155) · American University Eagles at Lehigh Mountain Hawks · Wed 4:30 PM ET · EV +2.2% · min -152
 - Syracuse Orange ML -120 (-120) · Syracuse Orange at Florida State Seminoles · Tue 6:00 PM ET · EV +1.8% · min -117
-- OVER 136.5 (-105) · Coppin State Eagles at UMBC Retrievers · Tue 6:00 PM ET · EV +1.6% · min -102
-- OVER 134.5 (-105) · New Hampshire Wildcats at Iowa State Cyclones · Tue 8:00 PM ET · EV +1.6% · min -102
-- Fresno State Bulldogs ML +561 (+561) · Fresno State Bulldogs at UC Irvine Anteaters · Tue 9:00 PM ET · EV +0.5% · min +578
-- Georgia Bulldogs ML -6400 (-6400) · North Florida Ospreys at Georgia Bulldogs · Tue 7:00 PM ET · EV +0.4% · min -2397
-- Air Force Falcons ML +565 (+565) · Air Force Falcons at Utah Utes · Tue 10:00 PM ET · EV +0.4% · min +582
-- Rutgers Scarlet Knights ML -10000 (-10000) · Delaware State Hornets at Rutgers Scarlet Knights · Tue 6:00 PM ET · EV +0.3% · min -2704
-- Illinois Fighting Illini ML -10000 (-10000) · Seattle U Redhawks at Illinois Fighting Illini · Tue 7:00 PM ET · EV +0.3% · min -2691
-- Columbia Lions ML -262 (-262) · Columbia Lions at UAlbany Great Danes · Tue 6:30 PM ET · EV +0.2% · min -238
+- OVER 174.5 (-105) · Tennessee Tech Golden Eagles at Wofford Terriers · Wed 6:00 PM ET · EV +1.7% · min -102
+- UNC Greensboro Spartans ML -282 (-282) · The Citadel Bulldogs at UNC Greensboro Spartans · Wed 7:00 PM ET · EV +1.7% · min -268
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $362.81 · 328-338-0 · logged this run 0 · open 19
+Bankroll $357.81 · 328-339-0 · logged this run 5 · open 23
 
 ## Data gaps
 
 - no line posted yet (30): Texas A&M-San Antonio Jaguars @ Texas Southern Tigers, Marywood Pacers @ Binghamton Bearcats, Aquinas Saints @ Bowling Green Falcons, College of Biblical Studies Ambassadors @ Nicholls Colonels, Union Commonwealth (KY) Bulldogs @ Miami (OH) RedHawks, Molloy Lions @ Hofstra Pride, Elms Blazers @ Central Connecticut Blue Devils, Westminster (UT) Griffins @ UNLV Rebels, Western New England Golden Bears @ Vermont Catamounts, SUNY ESF Mighty Oaks @ Le Moyne Dolphins, East West Phantoms @ Ball State Cardinals, Lincoln (CA) Oaklanders @ San José State Spartans, Dominican (CA) Penguins @ Santa Clara Broncos, Justice Lions @ Grand Canyon Lopes, Northern New Mexico Eagles @ New Mexico Lobos …
-- possession data coverage: 0.99
+- possession data coverage: 0.988
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
