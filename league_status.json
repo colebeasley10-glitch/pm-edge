@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-30T09:00:55.408096Z",
+ "ran_at": "2026-12-30T09:16:02.192419Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -26,15 +26,15 @@
      "ticker": "KXNCAAWBGAME-26DEC30AMERLEH-LEH",
      "side": "NO",
      "ask": 0.07,
-     "fair": 0.575,
-     "edge": 0.5004
+     "fair": 0.57,
+     "edge": 0.4954
     },
     {
      "ticker": "KXNCAAWBGAME-26DEC30AMERLEH-AMER",
      "side": "YES",
      "ask": 0.07,
-     "fair": 0.575,
-     "edge": 0.5004
+     "fair": 0.57,
+     "edge": 0.4954
     },
     {
      "ticker": "KXNCAAWBGAME-26DEC30BUCKCOLG-COLG",
@@ -46,9 +46,9 @@
     {
      "ticker": "KXNCAAWBGAME-26DEC30BUCKCOLG-BUCK",
      "side": "NO",
-     "ask": 0.2,
+     "ask": 0.19,
      "fair": 0.6,
-     "edge": 0.3888
+     "edge": 0.399
     },
     {
      "ticker": "KXABLGAME-27JAN020200BRISYD-BRI",
@@ -86,8 +86,8 @@
      "edge": 0.2429
     },
     {
-     "ticker": "KXNCAAWBGAME-26DEC30HCARMY-ARMY",
-     "side": "NO",
+     "ticker": "KXNCAAWBGAME-26DEC30HCARMY-HC",
+     "side": "YES",
      "ask": 0.16,
      "fair": 0.41,
      "edge": 0.2405
@@ -97,12 +97,12 @@
    "diag": {
     "poly_events": 600,
     "poly_games": 194,
-    "kalshi_events": 902,
+    "kalshi_events": 901,
     "matched": 157,
-    "priced": 308,
+    "priced": 306,
     "best_gaps": [
      [
-      0.505,
+      0.5,
       "KXNCAAWBGAME-26DEC30AMERLEH-AMER"
      ],
      [
@@ -145,81 +145,27 @@
    "picks_found": 4,
    "opened": 1,
    "skipped": {
-    "already_holding": 2,
-    "same_game": 1
+    "same_game": 1,
+    "already_holding": 2
    },
    "diag": {
-    "skipped_settles_late": 1
+    "skipped_settles_late": 2
    }
   },
   "crypto": {
-   "picks_found": 4,
+   "picks_found": 0,
    "opened": 0,
    "skipped": {},
    "benched": true,
-   "shadow": [
-    {
-     "ticker": "KXETHD-26DEC3005-T1569.99",
-     "side": "NO",
-     "ask": 0.19,
-     "fair": 0.2732,
-     "edge": 0.0722
-    },
-    {
-     "ticker": "KXBTCD-26DEC3005-T48599.99",
-     "side": "NO",
-     "ask": 0.18,
-     "fair": 0.2533,
-     "edge": 0.0629
-    },
-    {
-     "ticker": "KXBTCD-26DEC3005-T48499.99",
-     "side": "NO",
-     "ask": 0.08,
-     "fair": 0.1412,
-     "edge": 0.056
-    },
-    {
-     "ticker": "KXETHD-26DEC3005-T1564.99",
-     "side": "NO",
-     "ask": 0.07,
-     "fair": 0.127,
-     "edge": 0.0524
-    }
-   ],
-   "shadow_opened": 2,
+   "shadow": [],
+   "shadow_opened": 0,
    "diag": {
-    "markets_priced": 488,
+    "markets_priced": 0,
     "vol": {
-     "BTC-USD": 0.004042233583106368,
-     "ETH-USD": 0.004785728008074723
+     "BTC-USD": 0.004065700715764393,
+     "ETH-USD": 0.004809447545301735
     },
-    "best": [
-     [
-      -0.093,
-      "KXETHD-26DEC3005-T1569.99"
-     ],
-     [
-      -0.083,
-      "KXBTCD-26DEC3005-T48599.99"
-     ],
-     [
-      -0.071,
-      "KXBTCD-26DEC3005-T48499.99"
-     ],
-     [
-      -0.067,
-      "KXETHD-26DEC3005-T1564.99"
-     ],
-     [
-      0.056,
-      "KXBTCD-26DEC3005-T48999.99"
-     ],
-     [
-      -0.053,
-      "KXETHD-26DEC3005-T1574.99"
-     ]
-    ]
+    "best": []
    }
   }
  },
@@ -230,12 +176,12 @@
   "0": "20261027"
  },
  "update": {
-  "marked": 13,
+  "marked": 14,
   "settled": 0
  },
  "shadow_update": {
-  "marked": 7,
-  "settled": 0
+  "marked": 9,
+  "settled": 3
  },
  "live_sharp": {
   "enabled": false,
@@ -261,8 +207,8 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 10367,
-   "open": 14,
+   "picks": 10368,
+   "open": 15,
    "won": 5798,
    "lost": 4555,
    "pl": -3351.4199999998696,
@@ -316,15 +262,15 @@
   {
    "strategy": "crypto",
    "picks": 876,
-   "open": 5,
+   "open": 2,
    "won": 119,
-   "lost": 752,
-   "pl": -702.2099999999949,
-   "risked": 9159.210000000032,
-   "clv_sum": 953.5,
-   "clv_n": 871,
-   "roi": -0.076667092467581,
-   "clv": 1.0947187141216992
+   "lost": 755,
+   "pl": -733.5899999999949,
+   "risked": 9190.590000000033,
+   "clv_sum": 908.5,
+   "clv_n": 874,
+   "roi": -0.07981968513446822,
+   "clv": 1.0394736842105263
   },
   {
    "strategy": "polymarket",
