@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-30
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-30T17:45:29+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-30T18:00:35+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,7 +11,7 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (16) — positive EV but not a qualified bet
+## Watch list (15) — positive EV but not a qualified bet
 
 - East Tennessee State Buccaneers ML -110 (-110) · East Tennessee State Buccaneers at Mercer Bears · Wed 6:00 PM ET · EV +4.9% · min -114
 - Navy Midshipmen ML -113 (-113) · Lafayette Leopards at Navy Midshipmen · Wed 4:00 PM ET · EV +4.3% · min -116
@@ -20,11 +20,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 - Northern Kentucky Norse ML -132 (-132) · IU Indianapolis Jaguars at Northern Kentucky Norse · Wed 7:00 PM ET · EV +3.5% · min -133
 - Colgate Raiders ML -155 (-155) · Colgate Raiders at Bucknell Bison · Wed 7:00 PM ET · EV +2.8% · min -154
 - Purdue Boilermakers ML -133 (-133) · USC Trojans at Purdue Boilermakers · Wed 6:00 PM ET · EV +2.7% · min -132
-- Western Carolina Catamounts ML -156 (-156) · Chattanooga Mocs at Western Carolina Catamounts · Wed 1:00 PM ET · EV +2.4% · min -154
 - Milwaukee Panthers ML -175 (-175) · Milwaukee Panthers at Detroit Mercy Titans · Wed 7:00 PM ET · EV +2.3% · min -172
 - American University Eagles ML -155 (-155) · American University Eagles at Lehigh Mountain Hawks · Wed 4:30 PM ET · EV +2.2% · min -152
 - OVER 174.5 (-105) · Tennessee Tech Golden Eagles at Wofford Terriers · Wed 6:00 PM ET · EV +1.7% · min -102
 - UNC Greensboro Spartans ML -282 (-282) · The Citadel Bulldogs at UNC Greensboro Spartans · Wed 7:00 PM ET · EV +1.7% · min -268
+- OVER 157.5 (-105) · South Florida Bulls at Tulsa Golden Hurricane · Wed 8:00 PM ET · EV +1.6% · min -102
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
