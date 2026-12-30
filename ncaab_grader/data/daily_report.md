@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-30
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-30T16:45:41+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-30T17:00:46+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,7 +11,7 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (17) — positive EV but not a qualified bet
+## Watch list (16) — positive EV but not a qualified bet
 
 - East Tennessee State Buccaneers ML -110 (-110) · East Tennessee State Buccaneers at Mercer Bears · Wed 6:00 PM ET · EV +4.9% · min -114
 - Navy Midshipmen ML -113 (-113) · Lafayette Leopards at Navy Midshipmen · Wed 4:00 PM ET · EV +4.3% · min -116
