@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-30
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-30T20:45:30+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-30T21:00:39+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,10 +11,9 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (15) — positive EV but not a qualified bet
+## Watch list (14) — positive EV but not a qualified bet
 
 - East Tennessee State Buccaneers ML -110 (-110) · East Tennessee State Buccaneers at Mercer Bears · Wed 6:00 PM ET · EV +4.9% · min -114
-- Navy Midshipmen ML -113 (-113) · Lafayette Leopards at Navy Midshipmen · Wed 4:00 PM ET · EV +4.3% · min -116
 - Tulsa Golden Hurricane ML -174 (-174) · South Florida Bulls at Tulsa Golden Hurricane · Wed 8:00 PM ET · EV +3.5% · min -176
 - Northern Kentucky Norse ML -132 (-132) · IU Indianapolis Jaguars at Northern Kentucky Norse · Wed 7:00 PM ET · EV +3.5% · min -133
 - Colgate Raiders ML -155 (-155) · Colgate Raiders at Bucknell Bison · Wed 7:00 PM ET · EV +2.8% · min -154
@@ -25,6 +24,7 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 - UNC Greensboro Spartans ML -282 (-282) · The Citadel Bulldogs at UNC Greensboro Spartans · Wed 7:00 PM ET · EV +1.7% · min -268
 - OVER 148.5 (-105) · UConn Huskies at Butler Bulldogs · Thu 7:00 PM ET · EV +1.6% · min -102
 - OVER 157.5 (-105) · South Florida Bulls at Tulsa Golden Hurricane · Wed 8:00 PM ET · EV +1.6% · min -102
+- VMI Keydets ML +262 (+262) · Furman Paladins at VMI Keydets · Wed 6:00 PM ET · EV +1.3% · min +268
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
