@@ -70,8 +70,8 @@ def check_acks(rows: list[dict], plays: list[dict], status: dict) -> set[str]:
 
 def buzz_hand_bets(rows: list[dict], plays: list[dict], answered: set, now: datetime, shop=None,
                    aliases: dict | None = None) -> int:
-    """For every play Kalshi couldn't take at the max price: find who has it and buzz once with the book
-    and price. Nobody has it -> no buzz. A buzz that fails to send is tried again next round."""
+    """For every play Kalshi couldn't take: buzz once, with the best book and price if one was found
+    (Dec 30, 2026: always, at any price). A buzz that fails to send is tried again next round."""
     import alert_gate
     by_id, sent = {p["play_id"]: p for p in plays}, 0
     if core.quiet(now):
@@ -81,11 +81,6 @@ def buzz_hand_bets(rows: list[dict], plays: list[dict], answered: set, now: date
         if r.get("play_id") in answered or play is None or not core.needs_hand(r, now) or core.tier_of(play) == "B":
             continue
         offer = shop.best(play, aliases or {}) if shop else None
-        if offer is not None and offer.all_in > core.max_prob(play) + 1e-9:
-            offer = None
-        if offer is None and shop is not None and shop.novig_ok():
-            r["novig_pushed"] = core.NOWHERE
-            continue
         title, msg = core.hand_alert(r, play, offer)
         receipt = alert_gate.send_ack("sharp_plays", title, msg)
         ok = bool(receipt) or push(title, msg.replace("\nTap Acknowledge once you get it.", ""))

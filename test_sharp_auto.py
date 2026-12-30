@@ -292,20 +292,24 @@ def one(aliases, p=None, **ask):
     return core.plan([p or play()], [], {"KXNBATOTAL": [ev]}, aliases, NOW, "live", room=100.0)[0]
 
 
-def test_price_must_be_there_after_the_fee(aliases):
-    p = core.take_price(1 / 2.04)                       # max 49.02% all-in
-    assert p == 0.47 and p + core.fee_each(p) <= 1 / 2.04 < p + .01 + core.fee_each(p + .01)
-    ok, high = one(aliases, yes_ask=0.47), one(aliases, yes_ask=0.48)
-    assert ok["status"] == core.RESTING and ok["price"] == 0.47 and ok["style"] == "now"
-    assert high["status"] == core.SKIPPED and high["note"].startswith(core.PRICE_HIGH_NOTE) and core.needs_hand(high, NOW)
-    assert one(aliases, yes_ask=None)["status"] == core.SKIPPED
-    assert core.new_plays([play()], [high], NOW) == []  # one try only
+def test_takes_the_market_price(aliases):
+    """Dec 30, 2026: bought at whatever Kalshi asks, unless the ask is far off fair (a broken/empty market)."""
+    for ask in (0.45, 0.49, 0.55, 0.59):                 # fair is 50%, the alert's max was 49%
+        r = one(aliases, yes_ask=ask)
+        assert r["status"] == core.RESTING and ask <= r["price"] <= min(ask + core.SLIP, 0.60) + 1e-9, ask
+    n = one(aliases, yes_ask=0.55)["contracts"]
+    assert n * 0.45 - core.taker_fee(0.55, n) >= 5.0                                   # still bets to win $5
+    for ask in (0.61, 0.90, None):
+        r = one(aliases, yes_ask=ask)
+        assert r["status"] == core.SKIPPED and core.needs_hand(r, NOW), ask
+        assert core.new_plays([play()], [r], NOW) == []                                # one try only
+    assert one(aliases, play(close_prob="0.46"), yes_ask=0.52)["status"] == core.RESTING   # line moved: still taken
 
 
-def test_line_moved_against_us_lowers_the_max(aliases):
-    assert core.max_prob(play(close_prob="0.46")) == pytest.approx(0.46 / 1.02)
-    assert core.max_prob(play(close_prob="0.55")) == pytest.approx(1 / 2.04)
-    assert one(aliases, play(close_prob="0.46"), yes_ask=0.47)["status"] == core.SKIPPED
+def test_buzzed_play_is_never_auto_bet_later():
+    skip = {"play_id": "111-total", "status": core.SKIPPED, "note": "game not on Kalshi"}
+    assert core.new_plays([play()], [skip], NOW)
+    assert core.new_plays([play()], [dict(skip, novig_pushed="1")], NOW) == []
 
 
 def test_b_plays_not_bet_or_buzzed(aliases, monkeypatch):
@@ -330,11 +334,16 @@ def test_immediate_or_cancel(aliases):
             return {"order_id": "o", "fill_count": self.n, "remaining_count": "0"}
     r = one(aliases, yes_ask=0.47)
     core.place(C("0.00"), r)
-    assert sent["execution"] == "TAKE" and sent["max_price"] == 0.47
+    assert sent["execution"] == "TAKE" and sent["max_price"] == 0.49
     assert r["status"] == core.EXPIRED and r["kalshi_done"] == "1" and core.needs_hand(r, NOW)
     full = one(aliases, yes_ask=0.47)
     core.place(C(str(full["contracts"])), full)
-    assert full["status"] == core.FILLED and full["cost"] + full["fee"] <= 5.0 and not core.needs_hand(full, NOW)
+    assert full["cost"] + full["fee"] <= 5.0 and not core.needs_hand(full, NOW)
+    n = full["contracts"]                                # next round: Kalshi's exact numbers, no second buzz
+    o = {"client_order_id": full["client_order_id"], "status": "executed", "fill_count_fp": str(n),
+         "taker_fill_cost_dollars": f"{n * .48:.2f}", "taker_fees_dollars": "0.17"}
+    assert core.reconcile([full], [o], NOW) == [] or not full.get("fill_pushed")
+    assert full["status"] == core.FILLED and full["cost"] == round(n * .48, 2) and full["fee"] == 0.17
 
 
 class FakeShop:
@@ -348,7 +357,7 @@ class FakeShop:
         return self.novig
 
 
-def test_buzz_names_the_book_or_stays_quiet(monkeypatch):
+def test_buzz_always_goes_out_and_names_the_book(monkeypatch):
     import alert_gate
     sent = []
     monkeypatch.setattr(alert_gate, "send_ack", lambda s, t, m: sent.append((t, m)) or "rcpt")
@@ -357,14 +366,13 @@ def test_buzz_names_the_book_or_stays_quiet(monkeypatch):
     dear = books.Offer("Polymarket", "Over 226.5", 0.48, books.all_in(0.48, 0.11), 0.11)
     r = row()
     assert run.buzz_hand_bets([r], [play()], set(), NOW, FakeShop(good)) == 1
-    assert sent[-1][0] == "✋ Novig: Over 226.5 · 48.0%" and "Max 48.2%" in sent[-1][1] and r["hand_book"] == "Novig"
+    assert sent[-1][0] == "✋ Novig: Over 226.5 · 48.0%" and "48.2% or lower" in sent[-1][1] and r["hand_book"] == "Novig"
     assert run.buzz_hand_bets([r], [play()], set(), NOW, FakeShop(good)) == 0            # once
-    r = row()                                                                          # too dear after its fee
-    assert run.buzz_hand_bets([r], [play()], set(), NOW, FakeShop(dear)) == 0 and r["novig_pushed"] == core.NOWHERE
-    assert not core.needs_hand(r, NOW) and len(sent) == 1
-    r = row()                                                                          # Novig unreadable: he checks
-    assert run.buzz_hand_bets([r], [play()], set(), NOW, FakeShop(None, novig=False)) == 1
-    assert sent[-1][0] == "✋ Check Novig: Over 227 · 48.2% or lower"
+    r = row()                                                                          # dear: still told
+    assert run.buzz_hand_bets([r], [play()], set(), NOW, FakeShop(dear)) == 1 and sent[-1][0].startswith("✋ Polymarket")
+    r = dict(row(), note="game not on Kalshi")                                         # no book found: still told
+    assert run.buzz_hand_bets([r], [play()], set(), NOW, FakeShop(None)) == 1
+    assert sent[-1][0] == "✋ Bet by hand: Over 227" and sent[-1][1].startswith("Not on Kalshi.")
     night = datetime(2026, 12, 21, 9, 0, tzinfo=timezone.utc)                            # 4 AM Eastern
     assert run.buzz_hand_bets([row()], [play()], set(), night, FakeShop(good)) == 0
 

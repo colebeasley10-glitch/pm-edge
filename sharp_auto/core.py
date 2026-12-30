@@ -39,6 +39,16 @@ against us (27 filled later: -2.65 points vs the close; 38 never filled: +1.65).
     be read) the buzz says to check Novig himself. Nothing buzzes between midnight and 8 AM Eastern.
   * The old way (waiting orders) carries on, on paper, in sharp_auto/old_way.py.
 Orders placed before this change still finish the old way.
+
+Dec 30, 2026 (Cole): TAKE THE MARKET PRICE. Every new A/A+ play on Kalshi (same line or better) is bought at
+whatever Kalshi is asking; the alert's max price no longer stops it.
+  * One guard, against broken or empty markets only: an ask more than MARKET_GUARD over the alert's fair price
+    is not taken and goes to his phone instead (the worst real ask Dec 21-29 was 7 cents over).
+  * SLIP: the immediate-or-cancel order may pay up to 2 cents over the ask, so the whole bet fills when the
+    first offer is small.
+  * Not on Kalshi (or not filled) -> his phone ALWAYS buzzes, once, whatever the other books' prices are.
+    After that buzz the play is his: it is never auto-bet later, so it can't be bet twice.
+Undo: git revert this commit.
 """
 from __future__ import annotations
 
@@ -191,6 +201,8 @@ def limit_price(target_prob: float) -> float | None:
     return p if PRICE_LOW <= p <= PRICE_HIGH else None
 
 
+MARKET_GUARD = 0.10             # Dec 30, 2026: an ask this far over the alert's fair price isn't a real market
+SLIP = 0.02                     # may pay this much over the ask so the whole bet fills
 EDGE = 1.02                     # the alert's max price is Pinnacle's fair price / 1.02
 
 
@@ -211,6 +223,14 @@ def take_price(max_cost_prob: float) -> float | None:
         c -= 1
     p = c / 100
     return p if PRICE_LOW <= p <= PRICE_HIGH else None
+
+
+def guard_price(play: dict) -> float | None:
+    """The most a market-price order may ever pay: the alert's fair price + MARKET_GUARD, whole cent."""
+    dec = f(play.get("target_decimal"), 0.0)
+    if not dec or dec <= 1:
+        return None
+    return min(math.floor((EDGE / dec + MARKET_GUARD) * 100 + 1e-9) / 100, PRICE_HIGH)
 
 
 def tier_of(play: dict) -> str:
@@ -423,7 +443,9 @@ def paused(rows: list[dict], plays: list[dict]) -> tuple[bool, float | None]:
 def new_plays(plays: list[dict], rows: list[dict], now: datetime, hand_bets: set | frozenset = frozenset()) -> list[dict]:
     """Fresh open plays not yet handled here and not already bet by hand (hand_bets: play_ids)."""
     # a play turned down only for low cash is tried again next round (after a deposit)
-    seen = {r.get("play_id") for r in rows if not (low_cash(r) or retry_skip(r))} | set(hand_bets)
+    # Dec 30, 2026: once his phone buzzed to bet it by hand it's his, even if Kalshi lists it later
+    seen = {r.get("play_id") for r in rows
+            if not (low_cash(r) or retry_skip(r)) or r.get("novig_pushed") == "1"} | set(hand_bets)
     out = []
     for p in plays:
         start, alerted = parse_dt(p.get("game_start")), parse_dt(p.get("alert_time"))
@@ -461,23 +483,24 @@ def plan(plays: list[dict], rows: list[dict], events_by_series: dict[str, list[d
             continue
         mk, why = (None, "league not on Kalshi") if not series else \
             find_market(p, events_by_series.get(series, []), aliases)
-        price = take_price(max_prob(p))
+        top, ask = guard_price(p), (mk or {}).get("ask")
         if mk is not None:
             row.update(ticker=mk["ticker"], side=mk["side"], kalshi_pick=mk["kalshi_pick"], line_taken=f"{mk['line_taken']:g}")
-        n = size_for(price, room) if price else 0
+        ok = bool(top and ask and PRICE_LOW <= ask <= top + 1e-9)
+        price = round(min(ask + SLIP, top), 4) if ok else None     # the limit; Kalshi fills at the ask or better
+        n = min(size_for(ask, room), contracts_for(price, room)) if ok else 0
         if mk is None:
             row.update(status=SKIPPED, note=why)
-        elif price is None:
-            row.update(status=SKIPPED, note="target price out of range")
-        elif mk.get("ask") is None or mk["ask"] > price + 1e-9:
-            offered = f"{mk['ask'] * 100:.0f}c" if mk.get("ask") else "nothing"
-            row.update(status=SKIPPED, note=f"{PRICE_HIGH_NOTE} ({offered} offered, needed {price * 100:.0f}c)")
+        elif not ok:
+            offered = f"{ask * 100:.0f}c" if ask else "nothing"
+            row.update(status=SKIPPED, note=f"{PRICE_HIGH_NOTE} ({offered} offered, fair is about "
+                                            f"{EDGE * row['target_prob'] * 100:.0f}c)")
         elif count >= max_plays():
             row.update(status=SKIPPED, note=f"daily limit of {max_plays()} plays reached")
         elif n < 1:
             row.update(status=SKIPPED, note=f"daily ${daily_budget():.0f} budget used up")
         else:
-            row.update(status=RESTING, price=price, contracts=n, note=f"ask {mk['ask'] * 100:.0f}c")
+            row.update(status=RESTING, price=price, contracts=n, ask=ask, note=f"ask {ask * 100:.0f}c")
             count += 1
             room -= max_cost(row)
         out.append(row)
@@ -485,7 +508,7 @@ def plan(plays: list[dict], rows: list[dict], events_by_series: dict[str, list[d
 
 
 def place(client, row: dict) -> None:
-    """One immediate-or-cancel order: it fills right now at our price or better, or it's gone."""
+    """One immediate-or-cancel order: it fills right now at the market price, or it's gone."""
     try:
         resp = client.create_buy_order(ticker=row["ticker"], outcome_side=row["side"], count=int(row["contracts"]),
                                        max_price=float(row["price"]), execution="TAKE",
@@ -495,7 +518,15 @@ def place(client, row: dict) -> None:
         apply_order(row, order)
         if order.get("fill_count") is not None or order.get("fill_count_fp") is not None:
             row["kalshi_done"] = "1"          # nothing of it can still fill
-            row["status"] = FILLED if (f(row.get("filled"), 0.0) or 0) > 0 else EXPIRED
+            if (f(row.get("filled"), 0.0) or 0) <= 0:
+                row["status"] = EXPIRED
+            elif row.get("ask") and not _dollars(order, "taker_fill_cost"):
+                # Estimate from the ask, not the limit. Stays RESTING so the next round's reconcile
+                # writes Kalshi's exact cost and fee, then marks it filled.
+                got = f(row["filled"], 0.0)
+                row.update(cost=round(got * row["ask"], 2), fee=taker_fee(row["ask"], int(round(got))))
+            else:
+                row["status"] = FILLED
     except Exception as exc:
         if getattr(exc, "status_code", None) == 409 and "exist" in str(exc).lower():
             row["note"] = "already sent to Kalshi, will reconcile"    # never buzz: it may have filled
@@ -679,17 +710,19 @@ def needs_hand(r: dict, now: datetime) -> bool:
 
 
 def hand_alert(r: dict, play: dict, offer=None) -> tuple[str, str]:
-    """The buzz for a hand bet: the book and price that are there now, or 'check Novig' if it couldn't be read."""
+    """The buzz for a hand bet: the best book and price right now, or just the bet if no book was found."""
     from sharp_auto.books import NOVIG_FEE, shown_max
     top = max_prob(play)
     start = parse_dt(r.get("starts"))
     when = f" · {start.astimezone(EASTERN).strftime('%-I:%M %p')}" if start else ""
     left = f"\n${left_dollars(r):.2f} left to bet." if r.get("status") == FILLED else ""
+    why = "Not on Kalshi." if str(r.get("note") or "").startswith(RETRY_SKIPS) else "Kalshi couldn't take it."
     tail = f"{r.get('game')}{when}{left}\nTap Acknowledge once you get it."
     if offer is not None:
         return (f"✋ {offer.book}: {offer.pick} · {offer.price * 100:.1f}%",
-                f"Max {shown_max(top, offer.fee_rate) * 100:.1f}%. {tail}")
-    return (f"✋ Check Novig: {r.get('pick')} · {shown_max(top, NOVIG_FEE) * 100:.1f}% or lower", tail)
+                f"{why} Good price: {shown_max(top, offer.fee_rate) * 100:.1f}% or lower. {tail}")
+    return (f"✋ Bet by hand: {r.get('pick')}",
+            f"{why} Good price: {shown_max(top, NOVIG_FEE) * 100:.1f}% or lower. {tail}")
 
 
 def pct(price) -> str:

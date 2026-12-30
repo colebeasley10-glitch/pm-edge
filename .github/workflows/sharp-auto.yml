@@ -2,9 +2,9 @@ name: Sharp Plays Auto-Bet
 
 # REAL MONEY when SHARP_AUTO_ENABLED is "1" (Cole approved Dec 21, 2026); otherwise a dry run that only
 # logs what it would have posted. Runs right after each Research Lab round, so new Sharp Plays alerts
-# are minutes old. Dec 28: each A/A+ play is bought on Kalshi right away if the price is there AFTER the fee
-# (immediate-or-cancel, nothing waits); otherwise Novig and Polymarket are checked and his phone gets the
-# book and price. $5 risk on plus-money, bet-to-win $5 on minus-money, same line or better only.
+# are minutes old. Dec 30: each A/A+ play on Kalshi is bought right away at the market price
+# (immediate-or-cancel, nothing waits); anything not on Kalshi always goes to his phone to bet by hand.
+# $5 risk on plus-money, bet-to-win $5 on minus-money, same line or better only.
 # Limits in sharp_auto/core.py: $5 a play, 20 plays and $150 a day (Eastern), checked against Kalshi.
 # Set SHARP_AUTO_ENABLED to '0' below to turn it off.
 on:
