@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-29
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-30T00:45:28+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-30T01:00:35+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,7 +11,7 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (19) — positive EV but not a qualified bet
+## Watch list (18) — positive EV but not a qualified bet
 
 - Navy Midshipmen ML -113 (-113) · Lafayette Leopards at Navy Midshipmen · Wed 4:00 PM ET · EV +4.3% · min -116
 - Army Black Knights ML -144 (-144) · Army Black Knights at Holy Cross Crusaders · Wed 2:00 PM ET · EV +4.1% · min -148
@@ -32,7 +32,7 @@ Bankroll $357.81 · 328-339-0 · logged this run 0 · open 24
 
 ## Data gaps
 
-- no line posted yet (13): Dominican (CA) Penguins @ Santa Clara Broncos, Justice Lions @ Grand Canyon Lopes, Northern New Mexico Eagles @ New Mexico Lobos, New Mexico Highlands Cowboys @ UTEP Miners, Culver Stockton Wildcats @ Western Illinois Leathernecks, East Tennessee State Buccaneers @ Mercer Bears, Thomas Night Hawks @ Florida A&M Rattlers, Talladega Tornadoes @ Alabama State Hornets, Covenant Fighting Scots @ Samford Bulldogs, William Carey Crusaders @ Alabama A&M Bulldogs, Lincoln (MO) Blue Tigers @ Kansas City Roos, Minnesota Morris Cougars @ North Dakota Fighting Hawks, Western Oregon Wolves @ Oregon State Beavers
+- no line posted yet (11): Northern New Mexico Eagles @ New Mexico Lobos, New Mexico Highlands Cowboys @ UTEP Miners, Culver Stockton Wildcats @ Western Illinois Leathernecks, East Tennessee State Buccaneers @ Mercer Bears, Thomas Night Hawks @ Florida A&M Rattlers, Talladega Tornadoes @ Alabama State Hornets, Covenant Fighting Scots @ Samford Bulldogs, William Carey Crusaders @ Alabama A&M Bulldogs, Lincoln (MO) Blue Tigers @ Kansas City Roos, Minnesota Morris Cougars @ North Dakota Fighting Hawks, Western Oregon Wolves @ Oregon State Beavers
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
