@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-30
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-30T05:30:35+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-30T05:45:31+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -28,11 +28,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $369.03 · 337-345-0 · logged this run 0 · open 9
+Bankroll $368.84 · 338-346-0 · logged this run 0 · open 7
 
 ## Data gaps
 
 - no line posted yet (8): Culver Stockton Wildcats @ Western Illinois Leathernecks, Thomas Night Hawks @ Florida A&M Rattlers, Talladega Tornadoes @ Alabama State Hornets, Covenant Fighting Scots @ Samford Bulldogs, William Carey Crusaders @ Alabama A&M Bulldogs, Lincoln (MO) Blue Tigers @ Kansas City Roos, Minnesota Morris Cougars @ North Dakota Fighting Hawks, Western Oregon Wolves @ Oregon State Beavers
-- possession data coverage: 0.987
+- possession data coverage: 0.986
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
