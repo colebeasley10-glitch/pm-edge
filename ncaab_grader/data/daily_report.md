@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-30
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-31T02:15:31+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-31T02:30:36+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,7 +11,7 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (11) — positive EV but not a qualified bet
+## Watch list (10) — positive EV but not a qualified bet
 
 - Middle Tennessee Blue Raiders ML -107 (-107) · Middle Tennessee Blue Raiders at Jacksonville State Gamecocks · Thu 5:00 PM ET · EV +6.5% · min -115
 - Louisiana Tech Bulldogs ML -112 (-112) · Louisiana Tech Bulldogs at Coastal Carolina Chanticleers · Thu 3:00 PM ET · EV +3.6% · min -113
@@ -22,7 +22,6 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 - OVER 162.5 (-105) · Cal Poly Mustangs at UC Riverside Highlanders · Thu 5:00 PM ET · EV +1.6% · min -102
 - OVER 136.5 (-105) · Louisiana Tech Bulldogs at Coastal Carolina Chanticleers · Thu 3:00 PM ET · EV +1.6% · min -102
 - William & Mary Tribe ML -387 (-387) · Drexel Dragons at William & Mary Tribe · Thu 2:00 PM ET · EV +0.9% · min -352
-- Memphis Tigers ML -2300 (-2300) · East Carolina Pirates at Memphis Tigers · Wed 9:30 PM ET · EV +0.2% · min -1383
 - Monmouth Hawks ML +300 (+300) · Monmouth Hawks at Stony Brook Seawolves · Thu 1:00 PM ET · EV +0.1% · min +312
 
 ## Home-court spread TEST (paper, own $500 — not bets)
