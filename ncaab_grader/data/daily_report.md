@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-31
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-31T23:30:31+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-31T23:45:26+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -20,11 +20,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $338.51 · 339-353-0 · logged this run 0 · open 4
+Bankroll $333.51 · 339-354-0 · logged this run 0 · open 3
 
 ## Data gaps
 
 - no line posted yet (5): UNC Asheville Bulldogs @ South Carolina Upstate Spartans, Gardner-Webb Runnin' Bulldogs @ Winthrop Eagles, Westminster (UT) Griffins @ Utah State Aggies, Presbyterian Blue Hose @ Radford Highlanders, Charleston Southern Buccaneers @ Longwood Lancers
-- possession data coverage: 0.988
+- possession data coverage: 0.985
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
