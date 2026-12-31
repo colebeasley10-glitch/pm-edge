@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-31
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-31T17:45:26+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-31T18:00:39+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,7 +11,7 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (14) — positive EV but not a qualified bet
+## Watch list (13) — positive EV but not a qualified bet
 
 - Middle Tennessee Blue Raiders ML -107 (-107) · Middle Tennessee Blue Raiders at Jacksonville State Gamecocks · Thu 5:00 PM ET · EV +6.5% · min -115
 - West Florida Argonauts ML -111 (-111) · Eastern Kentucky Colonels at West Florida Argonauts · Thu 4:00 PM ET · EV +4.3% · min -114
@@ -32,7 +32,7 @@ Bankroll $343.51 · 339-352-0 · logged this run 0 · open 3
 
 ## Data gaps
 
-- no line posted yet (18): Bowie State Bulldogs @ Howard Bison, Regent Regent Royals @ Hampton Pirates, Sarah Lawrence Gryphons @ Columbia Lions, Park University Gilbert Buccaneers @ Omaha Mavericks, Concordia (NE) Clippers @ North Dakota State Bison, Life Pacific Warriors @ San Diego State Aztecs, Saint Peter's Peacocks @ Quinnipiac Bobcats, Niagara Purple Eagles @ Sacred Heart Pioneers, Merrimack Warriors @ Manhattan Jaspers, UNC Asheville Bulldogs @ South Carolina Upstate Spartans, Gardner-Webb Runnin' Bulldogs @ Winthrop Eagles, Canisius Golden Griffins @ Marist Red Foxes, Iona Gaels @ Siena Saints, Westminster (UT) Griffins @ Utah State Aggies, Presbyterian Blue Hose @ Radford Highlanders …
+- no line posted yet (16): Park University Gilbert Buccaneers @ Omaha Mavericks, Concordia (NE) Clippers @ North Dakota State Bison, Life Pacific Warriors @ San Diego State Aztecs, Saint Peter's Peacocks @ Quinnipiac Bobcats, Niagara Purple Eagles @ Sacred Heart Pioneers, Merrimack Warriors @ Manhattan Jaspers, UNC Asheville Bulldogs @ South Carolina Upstate Spartans, Gardner-Webb Runnin' Bulldogs @ Winthrop Eagles, Canisius Golden Griffins @ Marist Red Foxes, Iona Gaels @ Siena Saints, Westminster (UT) Griffins @ Utah State Aggies, Presbyterian Blue Hose @ Radford Highlanders, Drake Bulldogs @ Murray State Racers, Charleston Southern Buccaneers @ Longwood Lancers, UIC Flames @ Belmont Bruins …
 - possession data coverage: 0.991
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
