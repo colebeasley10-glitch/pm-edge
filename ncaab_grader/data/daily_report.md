@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-31
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-31T20:45:26+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-31T21:00:34+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,10 +11,9 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (8) — positive EV but not a qualified bet
+## Watch list (7) — positive EV but not a qualified bet
 
 - Middle Tennessee Blue Raiders ML -107 (-107) · Middle Tennessee Blue Raiders at Jacksonville State Gamecocks · Thu 5:00 PM ET · EV +6.5% · min -115
-- West Florida Argonauts ML -111 (-111) · Eastern Kentucky Colonels at West Florida Argonauts · Thu 4:00 PM ET · EV +4.3% · min -114
 - Tennessee State Tigers ML -309 (-309) · Tennessee State Tigers at Southern Indiana Screaming Eagles · Thu 8:30 PM ET · EV +2.4% · min -302
 - OVER 145.5 (-105) · UC Irvine Anteaters at Long Beach State Beach · Thu 6:00 PM ET · EV +1.7% · min -102
 - OVER 148.5 (-105) · UConn Huskies at Butler Bulldogs · Thu 7:00 PM ET · EV +1.6% · min -102
