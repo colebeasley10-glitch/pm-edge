@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-30
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-31T03:15:32+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-31T03:30:34+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,9 +11,10 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (13) — positive EV but not a qualified bet
+## Watch list (14) — positive EV but not a qualified bet
 
 - Middle Tennessee Blue Raiders ML -107 (-107) · Middle Tennessee Blue Raiders at Jacksonville State Gamecocks · Thu 5:00 PM ET · EV +6.5% · min -115
+- West Florida Argonauts ML -111 (-111) · Eastern Kentucky Colonels at West Florida Argonauts · Thu 4:00 PM ET · EV +4.3% · min -114
 - Louisiana Tech Bulldogs ML -112 (-112) · Louisiana Tech Bulldogs at Coastal Carolina Chanticleers · Thu 3:00 PM ET · EV +3.6% · min -113
 - Tennessee State Tigers ML -309 (-309) · Tennessee State Tigers at Southern Indiana Screaming Eagles · Thu 8:30 PM ET · EV +2.4% · min -302
 - UT Arlington Mavericks ML -207 (-207) · Jacksonville Dolphins at UT Arlington Mavericks · Thu 3:00 PM ET · EV +2.0% · min -201
@@ -24,15 +25,14 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 - OVER 162.5 (-105) · Cal Poly Mustangs at UC Riverside Highlanders · Thu 5:00 PM ET · EV +1.6% · min -102
 - OVER 136.5 (-105) · Louisiana Tech Bulldogs at Coastal Carolina Chanticleers · Thu 3:00 PM ET · EV +1.6% · min -102
 - Central Arkansas Bears ML -284 (-284) · Florida Gulf Coast Eagles at Central Arkansas Bears · Thu 2:00 PM ET · EV +1.4% · min -268
-- William & Mary Tribe ML -387 (-387) · Drexel Dragons at William & Mary Tribe · Thu 2:00 PM ET · EV +0.9% · min -352
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $338.84 · 338-352-0 · logged this run 0 · open 3
+Bankroll $343.51 · 339-352-0 · logged this run 0 · open 2
 
 ## Data gaps
 
 - no line posted yet (6): Bowie State Bulldogs @ Howard Bison, Regent Regent Royals @ Hampton Pirates, Sarah Lawrence Gryphons @ Columbia Lions, Park University Gilbert Buccaneers @ Omaha Mavericks, Concordia (NE) Clippers @ North Dakota State Bison, Life Pacific Warriors @ San Diego State Aztecs
-- possession data coverage: 0.985
+- possession data coverage: 0.982
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
