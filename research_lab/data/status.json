@@ -12,7 +12,7 @@
    "Today's Plays: 213-140, \u2212$103.58, ROI -2.9%",
    "Today's Plays (-200 to +150): 177-144, +$90.09, ROI +2.8%",
    "Structural: 0 quote-level opportunities, 0 fully executable today",
-   "New paper trades today: 10 \u00b7 fees $0.00 \u00b7 open exposure $380.00",
+   "New paper trades today: 10 \u00b7 fees $0.00 \u00b7 open exposure $390.00",
    "Top rejections: already_holding_market 46, suspicious_ev_review 39, already_holding_event 18",
    "Data: 0 failed fetches today; sportsbook snapshot stale",
    "Records reconciled: yes"
@@ -20,7 +20,7 @@
   "title": "\ud83e\uddea Research Lab (PAPER) 12/30"
  },
  "last_run": {
-  "at": "2026-12-31T08:03:04.769364Z",
+  "at": "2026-12-31T08:18:15.231335Z",
   "best_price": {
    "compared": 0,
    "new_picks": 0,
@@ -35,14 +35,14 @@
   },
   "book_errors": 0,
   "coles_plays": {
-   "app_props": 10533,
+   "app_props": 10702,
    "apps": {
     "PrizePicks": {
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.prizepicks.com/projections?per_page=2000&single_stat=true&game_mode=pickem",
      "props": null,
      "skipped": {
-      "event_type": 1056,
-      "not_standard": 33373
+      "event_type": 1070,
+      "not_standard": 33577
      },
      "tried": [
       "partner-api.prizepicks.com/projections: 200 but 0 usable",
@@ -52,13 +52,13 @@
     },
     "Sleeper": {
      "error": null,
-     "props": 2912,
+     "props": 3085,
      "tried": null,
      "url": null
     },
     "Underdog": {
      "error": null,
-     "props": 7621,
+     "props": 7617,
      "tried": [
       "api.underdogfantasy.com/beta/v7/over_under_lines: 404",
       "api.underdogfantasy.com/beta/v6/over_under_lines: 426"
@@ -82,7 +82,7 @@
     "Sleeper Derrick Henry Over 1.5 Receptions -103 vs fair +112 (-7.0%)",
     "Underdog Jacoby Brissett Under 7.5 Rushing Yards -137 vs fair -115 (-7.2%)",
     "Sleeper Zay Flowers Under 5.5 Receptions -104 vs fair +111 (-7.3%)",
-    "Sleeper Jacoby Brissett Over 20.5 Pass Completions -123 vs fair -105 (-7.5%)"
+    "Sleeper Mike Gesicki Over 1.5 Receptions -208 vs fair -165 (-7.9%)"
    ],
    "clv_tracked": 0,
    "edges": 0,
@@ -94,6 +94,7 @@
   },
   "data_failures": [],
   "ev": {
+   "book_offers": 0,
    "books": {
     "credits_today": 0,
     "daily_credits": 6,
@@ -104,8 +105,10 @@
     "taken_at": "2026-12-23T05:02:23.048546Z"
    },
    "errors": [],
-   "games": 0,
-   "picks": 0
+   "games": 454,
+   "kalshi_offers": 166,
+   "picks": 982,
+   "polymarket_offers": 54
   },
   "late_market": {
    "errors": [],
@@ -121,7 +124,7 @@
    }
   },
   "maker_candidates": {
-   "candidates": 0,
+   "candidates": 90,
    "sharp_agrees": 0
   },
   "my_bets": {
@@ -132,36 +135,49 @@
   "odds_fam": {
    "bets_settled": 0,
    "pushed": 0,
-   "sent": 0,
+   "sent": 1,
    "settled": 0
   },
   "odds_fam_board": {
-   "arbs_possible": 0,
+   "arbs_possible": 278,
    "bets_graded": 0,
    "clv_scored": 0,
    "props": 124,
-   "rows": 124
+   "rows": 1106
   },
   "paper_only": true,
   "pinnacle": {
    "budget": 90,
    "errors": [],
-   "fetched": [],
-   "kalshi_markets": 0,
-   "matched": 0,
-   "note": "no Pinnacle fetch due this round",
-   "pinnacle_games": 0,
-   "requests_today": 13,
-   "samples": [],
-   "skipped": [
-    "football: next in 30 min",
-    "basketball: next in 14 min",
-    "hockey: next in 74 min",
-    "baseball: next in 89 min",
-    "soccer: next in 14 min",
-    "tennis: next in 194 min"
+   "fetched": [
+    "basketball",
+    "soccer"
    ],
-   "unmatched": {}
+   "kalshi_markets": 917,
+   "matched": 203,
+   "pinnacle_games": 459,
+   "requests_today": 15,
+   "samples": [
+    "no_pinnacle_match: Brooklyn vs Sacramento: Brooklyn wins",
+    "no_pinnacle_match: Brooklyn vs Sacramento: Sacramento wins",
+    "no_pinnacle_match: New York vs Phoenix: New York wins",
+    "no_pinnacle_match: New York vs Phoenix: Phoenix wins",
+    "no_pinnacle_match: San Antonio vs Washington: San Antonio wins",
+    "no_pinnacle_match: San Antonio vs Washington: Washington wins",
+    "no_pinnacle_match: Los Angeles C vs Toronto: Los Angeles C wins",
+    "no_pinnacle_match: Los Angeles C vs Toronto: Toronto wins"
+   ],
+   "skipped": [
+    "football: next in 14 min",
+    "hockey: next in 59 min",
+    "baseball: next in 74 min",
+    "tennis: next in 179 min"
+   ],
+   "unmatched": {
+    "no_pinnacle_match": 444,
+    "pinnacle_line_not_offered": 194,
+    "selection_not_matched": 76
+   }
   },
   "price_bump": {
    "added": 0,
@@ -233,7 +249,7 @@
   "reconciled": true,
   "sharp_bets": 0,
   "sharp_plays": {
-   "games": 0,
+   "games": 35,
    "new_plays": 0,
    "pushed": 0,
    "settled": 0
@@ -241,7 +257,7 @@
   "sleeper": {
    "edges": 0,
    "errors": [],
-   "lines": 2174,
+   "lines": 2361,
    "matched_props": 42,
    "unmatched_stats": [
     "anytime_touchdowns",
@@ -252,6 +268,7 @@
     "extra_point_made",
     "fantasy_points",
     "field_goal_made",
+    "first_qtr_assists",
     "first_qtr_points",
     "first_qtr_rebounds",
     "first_touchdown",
@@ -296,14 +313,14 @@
   },
   "strategies": {
    "EV_FINDER_v2": {
-    "filled": 0,
-    "no_fill": 0,
+    "filled": 1,
+    "no_fill": 2,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 3,
     "reconcile_problems": [],
     "rejected": 0,
-    "scanned": 0,
+    "scanned": 982,
     "settle": {
      "marked": 22,
      "pending": 23,
@@ -312,13 +329,13 @@
    },
    "EV_FINDER_v3": {
     "filled": 0,
-    "no_fill": 0,
+    "no_fill": 2,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 2,
     "reconcile_problems": [],
     "rejected": 0,
-    "scanned": 0,
+    "scanned": 982,
     "settle": {
      "marked": 15,
      "pending": 15,
@@ -327,6 +344,6 @@
    }
   }
  },
- "last_success": "2026-12-31T08:03:04.769364Z",
+ "last_success": "2026-12-31T08:18:15.231335Z",
  "report_sent": "20261031"
 }
