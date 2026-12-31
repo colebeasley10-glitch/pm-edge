@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-31
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-31T05:45:45+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-31T06:00:57+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -33,6 +33,6 @@ Bankroll $343.51 · 339-352-0 · logged this run 0 · open 2
 ## Data gaps
 
 - no line posted yet (6): Bowie State Bulldogs @ Howard Bison, Regent Regent Royals @ Hampton Pirates, Sarah Lawrence Gryphons @ Columbia Lions, Park University Gilbert Buccaneers @ Omaha Mavericks, Concordia (NE) Clippers @ North Dakota State Bison, Life Pacific Warriors @ San Diego State Aztecs
-- possession data coverage: 0.989
+- possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
