@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-30
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-31T00:15:30+00:00
+Model ncaab_v1 · PAPER ONLY · run 2026-12-31T00:30:51+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -32,7 +32,7 @@ Bankroll $358.84 · 338-348-0 · logged this run 0 · open 7
 
 ## Data gaps
 
-- no line posted yet (18): Covenant Fighting Scots @ Samford Bulldogs, William Carey Crusaders @ Alabama A&M Bulldogs, Lincoln (MO) Blue Tigers @ Kansas City Roos, Minnesota Morris Cougars @ North Dakota Fighting Hawks, Western Oregon Wolves @ Oregon State Beavers, Bowie State Bulldogs @ Howard Bison, Regent Regent Royals @ Hampton Pirates, Sarah Lawrence Gryphons @ Columbia Lions, Park University Gilbert Buccaneers @ Omaha Mavericks, Concordia (NE) Clippers @ North Dakota State Bison, North Alabama Lions @ Bellarmine Knights, Austin Peay Governors @ Queens University Royals, Florida Gulf Coast Eagles @ Central Arkansas Bears, Jacksonville Dolphins @ UT Arlington Mavericks, West Georgia Wolves @ Lipscomb Bisons …
+- no line posted yet (17): William Carey Crusaders @ Alabama A&M Bulldogs, Lincoln (MO) Blue Tigers @ Kansas City Roos, Minnesota Morris Cougars @ North Dakota Fighting Hawks, Western Oregon Wolves @ Oregon State Beavers, Bowie State Bulldogs @ Howard Bison, Regent Regent Royals @ Hampton Pirates, Sarah Lawrence Gryphons @ Columbia Lions, Park University Gilbert Buccaneers @ Omaha Mavericks, Concordia (NE) Clippers @ North Dakota State Bison, North Alabama Lions @ Bellarmine Knights, Austin Peay Governors @ Queens University Royals, Florida Gulf Coast Eagles @ Central Arkansas Bears, Jacksonville Dolphins @ UT Arlington Mavericks, West Georgia Wolves @ Lipscomb Bisons, Eastern Kentucky Colonels @ West Florida Argonauts …
 - possession data coverage: 0.988
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
