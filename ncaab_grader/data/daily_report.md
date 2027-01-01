@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-31
 
-Model ncaab_v1 · PAPER ONLY · run 2026-12-31T23:45:26+00:00
+Model ncaab_v1 · PAPER ONLY · run 2027-01-01T00:00:36+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,10 +11,9 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (4) — positive EV but not a qualified bet
+## Watch list (3) — positive EV but not a qualified bet
 
 - Tennessee State Tigers ML -309 (-309) · Tennessee State Tigers at Southern Indiana Screaming Eagles · Thu 8:30 PM ET · EV +2.4% · min -302
-- OVER 148.5 (-105) · UConn Huskies at Butler Bulldogs · Thu 7:00 PM ET · EV +1.6% · min -102
 - UIC Flames ML -118 (-118) · UIC Flames at Belmont Bruins · Fri 5:00 PM ET · EV +1.6% · min -115
 - Siena Saints ML -332 (-332) · Iona Gaels at Siena Saints · Fri 3:00 PM ET · EV +1.0% · min -306
 
@@ -25,6 +24,6 @@ Bankroll $333.51 · 339-354-0 · logged this run 0 · open 3
 ## Data gaps
 
 - no line posted yet (5): UNC Asheville Bulldogs @ South Carolina Upstate Spartans, Gardner-Webb Runnin' Bulldogs @ Winthrop Eagles, Westminster (UT) Griffins @ Utah State Aggies, Presbyterian Blue Hose @ Radford Highlanders, Charleston Southern Buccaneers @ Longwood Lancers
-- possession data coverage: 0.985
+- possession data coverage: 0.986
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
