@@ -1,19 +1,510 @@
 {
- "ran_at": "2027-01-01T18:19:13.714602Z",
+ "ran_at": "2027-01-01T18:30:46.203941Z",
  "strategies": {
   "weather": {
-   "picks_found": 0,
+   "picks_found": 8,
    "opened": 0,
    "skipped": {},
    "benched": true,
-   "shadow": [],
+   "shadow": [
+    {
+     "ticker": "KXHIGHTDAL-27JAN02-B76.5",
+     "side": "NO",
+     "ask": 0.68,
+     "fair": 0.8342,
+     "edge": 0.1385
+    },
+    {
+     "ticker": "KXLOWTDC-27JAN02-B35.5",
+     "side": "NO",
+     "ask": 0.67,
+     "fair": 0.8229,
+     "edge": 0.1372
+    },
+    {
+     "ticker": "KXHIGHAUS-27JAN02-B77.5",
+     "side": "NO",
+     "ask": 0.6,
+     "fair": 0.7497,
+     "edge": 0.1328
+    },
+    {
+     "ticker": "KXLOWTSATX-27JAN02-B65.5",
+     "side": "NO",
+     "ask": 0.61,
+     "fair": 0.7388,
+     "edge": 0.1119
+    },
+    {
+     "ticker": "KXLOWTPHIL-27JAN02-T34",
+     "side": "NO",
+     "ask": 0.75,
+     "fair": 0.8758,
+     "edge": 0.1119
+    },
+    {
+     "ticker": "KXHIGHTSAN-27JAN02-B65.5",
+     "side": "NO",
+     "ask": 0.83,
+     "fair": 0.9494,
+     "edge": 0.1094
+    },
+    {
+     "ticker": "KXLOWTDEN-27JAN02-T33",
+     "side": "YES",
+     "ask": 0.12,
+     "fair": 0.2355,
+     "edge": 0.108
+    },
+    {
+     "ticker": "KXLOWTMIA-27JAN02-B56.5",
+     "side": "NO",
+     "ask": 0.65,
+     "fair": 0.7648,
+     "edge": 0.0988
+    }
+   ],
    "shadow_opened": 0,
    "diag": {
-    "events": 98,
-    "priced": 0,
-    "skipped_far_from_market": 0,
+    "events": 142,
+    "priced": 36,
+    "skipped_far_from_market": 41,
     "skipped_same_day": 44,
-    "samples": []
+    "samples": [
+     {
+      "event": "KXLOWTSFO-27JAN02",
+      "note": "KSFO low forecast 47.9\u00b0F \u00b12.7",
+      "model_vs_ask": [
+       [
+        "42\u00b0 or below",
+        0.03,
+        0.02
+       ],
+       [
+        "43\u00b0 to 44\u00b0",
+        0.08,
+        0.02
+       ],
+       [
+        "45\u00b0 to 46\u00b0",
+        0.2,
+        0.15
+       ],
+       [
+        "47\u00b0 to 48\u00b0",
+        0.29,
+        0.43
+       ],
+       [
+        "49\u00b0 to 50\u00b0",
+        0.24,
+        0.49
+       ],
+       [
+        "51\u00b0 or above",
+        0.16,
+        0.16
+       ]
+      ]
+     },
+     {
+      "event": "KXLOWTSEA-27JAN02",
+      "note": "KSEA low forecast 34.4\u00b0F \u00b12.6",
+      "model_vs_ask": [
+       [
+        "29\u00b0 or below",
+        0.03,
+        0.02
+       ],
+       [
+        "30\u00b0 to 31\u00b0",
+        0.1,
+        0.1
+       ],
+       [
+        "32\u00b0 to 33\u00b0",
+        0.24,
+        0.22
+       ],
+       [
+        "34\u00b0 to 35\u00b0",
+        0.3,
+        0.5
+       ],
+       [
+        "36\u00b0 to 37\u00b0",
+        0.22,
+        0.47
+       ],
+       [
+        "38\u00b0 or above",
+        0.11,
+        0.07
+       ]
+      ]
+     },
+     {
+      "event": "KXLOWTSATX-27JAN02",
+      "note": "KSAT low forecast 63.8\u00b0F \u00b12.3",
+      "model_vs_ask": [
+       [
+        "58\u00b0 or below",
+        0.03,
+        0.02
+       ],
+       [
+        "59\u00b0 to 60\u00b0",
+        0.07,
+        0.11
+       ],
+       [
+        "61\u00b0 to 62\u00b0",
+        0.21,
+        0.15
+       ],
+       [
+        "63\u00b0 to 64\u00b0",
+        0.33,
+        0.3
+       ],
+       [
+        "65\u00b0 to 66\u00b0",
+        0.26,
+        0.47
+       ],
+       [
+        "67\u00b0 or above",
+        0.13,
+        0.35
+       ]
+      ]
+     },
+     {
+      "event": "KXLOWTSAN-27JAN02",
+      "note": "KSAN low forecast 52.3\u00b0F \u00b12.9",
+      "model_vs_ask": [
+       [
+        "44\u00b0 or below",
+        0.03,
+        0.02
+       ],
+       [
+        "45\u00b0 to 46\u00b0",
+        0.03,
+        0.1
+       ],
+       [
+        "47\u00b0 to 48\u00b0",
+        0.07,
+        0.06
+       ],
+       [
+        "49\u00b0 to 50\u00b0",
+        0.17,
+        0.1
+       ],
+       [
+        "51\u00b0 to 52\u00b0",
+        0.26,
+        0.14
+       ],
+       [
+        "53\u00b0 or above",
+        0.47,
+        0.91
+       ]
+      ]
+     },
+     {
+      "event": "KXLOWTPHIL-27JAN02",
+      "note": "KPHL low forecast 31.8\u00b0F \u00b12.3",
+      "model_vs_ask": [
+       [
+        "26\u00b0 or below",
+        0.03,
+        0.02
+       ],
+       [
+        "27\u00b0 to 28\u00b0",
+        0.07,
+        0.02
+       ],
+       [
+        "29\u00b0 to 30\u00b0",
+        0.21,
+        0.13
+       ],
+       [
+        "31\u00b0 to 32\u00b0",
+        0.33,
+        0.23
+       ],
+       [
+        "33\u00b0 to 34\u00b0",
+        0.26,
+        0.5
+       ],
+       [
+        "35\u00b0 or above",
+        0.12,
+        0.33
+       ]
+      ]
+     },
+     {
+      "event": "KXLOWTOKC-27JAN02",
+      "note": "KOKC low forecast 39.8\u00b0F \u00b12.8",
+      "model_vs_ask": [
+       [
+        "39\u00b0 or below",
+        0.46,
+        0.7
+       ],
+       [
+        "40\u00b0 to 41\u00b0",
+        0.27,
+        0.23
+       ],
+       [
+        "42\u00b0 to 43\u00b0",
+        0.18,
+        0.11
+       ],
+       [
+        "44\u00b0 to 45\u00b0",
+        0.07,
+        0.05
+       ],
+       [
+        "46\u00b0 to 47\u00b0",
+        0.03,
+        0.01
+       ],
+       [
+        "48\u00b0 or above",
+        0.03,
+        0.01
+       ]
+      ]
+     },
+     {
+      "event": "KXLOWTNYC-27JAN02",
+      "note": "KNYC low forecast 28.6\u00b0F \u00b12.5",
+      "model_vs_ask": [
+       [
+        "27\u00b0 or below",
+        0.33,
+        0.05
+       ],
+       [
+        "28\u00b0 to 29\u00b0",
+        0.31,
+        0.07
+       ],
+       [
+        "30\u00b0 to 31\u00b0",
+        0.23,
+        0.34
+       ],
+       [
+        "32\u00b0 to 33\u00b0",
+        0.1,
+        0.4
+       ],
+       [
+        "34\u00b0 to 35\u00b0",
+        0.03,
+        0.13
+       ],
+       [
+        "36\u00b0 or above",
+        0.03,
+        0.07
+       ]
+      ]
+     },
+     {
+      "event": "KXLOWTNOLA-27JAN02",
+      "note": "KMSY low forecast 52.1\u00b0F \u00b12.6",
+      "model_vs_ask": [
+       [
+        "46\u00b0 or below",
+        0.03,
+        0.02
+       ],
+       [
+        "47\u00b0 to 48\u00b0",
+        0.07,
+        0.05
+       ],
+       [
+        "49\u00b0 to 50\u00b0",
+        0.19,
+        0.3
+       ],
+       [
+        "51\u00b0 to 52\u00b0",
+        0.29,
+        0.42
+       ],
+       [
+        "53\u00b0 to 54\u00b0",
+        0.26,
+        0.35
+       ],
+       [
+        "55\u00b0 or above",
+        0.18,
+        0.13
+       ]
+      ]
+     },
+     {
+      "event": "KXLOWTMIN-27JAN02",
+      "note": "KMSP low forecast 29.8\u00b0F \u00b12.7",
+      "model_vs_ask": [
+       [
+        "22\u00b0 or below",
+        0.03,
+        0.01
+       ],
+       [
+        "23\u00b0 to 24\u00b0",
+        0.03,
+        0.01
+       ],
+       [
+        "25\u00b0 to 26\u00b0",
+        0.08,
+        0.08
+       ],
+       [
+        "27\u00b0 to 28\u00b0",
+        0.2,
+        0.22
+       ],
+       [
+        "29\u00b0 to 30\u00b0",
+        0.29,
+        0.44
+       ],
+       [
+        "31\u00b0 or above",
+        0.4,
+        0.48
+       ]
+      ]
+     },
+     {
+      "event": "KXLOWTMIA-27JAN02",
+      "note": "KMIA low forecast 54.6\u00b0F \u00b12.5",
+      "model_vs_ask": [
+       [
+        "49\u00b0 or below",
+        0.03,
+        0.02
+       ],
+       [
+        "50\u00b0 to 51\u00b0",
+        0.09,
+        0.02
+       ],
+       [
+        "52\u00b0 to 53\u00b0",
+        0.22,
+        0.05
+       ],
+       [
+        "54\u00b0 to 55\u00b0",
+        0.31,
+        0.22
+       ],
+       [
+        "56\u00b0 to 57\u00b0",
+        0.24,
+        0.46
+       ],
+       [
+        "58\u00b0 or above",
+        0.12,
+        0.31
+       ]
+      ]
+     },
+     {
+      "event": "KXLOWTHOU-27JAN02",
+      "note": "KHOU low forecast 61.4\u00b0F \u00b12.6",
+      "model_vs_ask": [
+       [
+        "57\u00b0 or below",
+        0.06,
+        0.11
+       ],
+       [
+        "58\u00b0 to 59\u00b0",
+        0.16,
+        0.1
+       ],
+       [
+        "60\u00b0 to 61\u00b0",
+        0.28,
+        0.25
+       ],
+       [
+        "62\u00b0 to 63\u00b0",
+        0.28,
+        0.47
+       ],
+       [
+        "64\u00b0 to 65\u00b0",
+        0.15,
+        0.27
+       ],
+       [
+        "66\u00b0 or above",
+        0.06,
+        0.14
+       ]
+      ]
+     },
+     {
+      "event": "KXLOWTEWR-27JAN02",
+      "note": "KEWR low forecast 29.1\u00b0F \u00b12.7",
+      "model_vs_ask": [
+       [
+        "26\u00b0 or below",
+        0.17,
+        0.1
+       ],
+       [
+        "27\u00b0 to 28\u00b0",
+        0.24,
+        0.13
+       ],
+       [
+        "29\u00b0 to 30\u00b0",
+        0.28,
+        0.33
+       ],
+       [
+        "31\u00b0 to 32\u00b0",
+        0.2,
+        0.47
+       ],
+       [
+        "33\u00b0 to 34\u00b0",
+        0.08,
+        0.32
+       ],
+       [
+        "35\u00b0 or above",
+        0.03,
+        0.15
+       ]
+      ]
+     }
+    ],
+    "skipped_yes_bracket": 144
    }
   },
   "polymarket": {
@@ -39,16 +530,16 @@
     {
      "ticker": "KXNCAAWBGAME-27JAN01SIEIONA-IONA",
      "side": "NO",
-     "ask": 0.05,
+     "ask": 0.12,
      "fair": 0.755,
-     "edge": 0.7016
+     "edge": 0.6275
     },
     {
      "ticker": "KXNCAAWBGAME-27JAN01SIEIONA-SIE",
      "side": "YES",
-     "ask": 0.05,
+     "ask": 0.12,
      "fair": 0.755,
-     "edge": 0.7016
+     "edge": 0.6275
     },
     {
      "ticker": "KXNCAAWBGAME-27JAN02BELLUWGA-BELL",
@@ -65,18 +556,18 @@
      "edge": 0.5098
     },
     {
-     "ticker": "KXNCAAWBGAME-27JAN01MANMRMK-MRMK",
-     "side": "YES",
-     "ask": 0.25,
-     "fair": 0.635,
-     "edge": 0.3718
+     "ticker": "KXNCAAWBGAME-27JAN01MRSTCAN-CAN",
+     "side": "NO",
+     "ask": 0.51,
+     "fair": 0.895,
+     "edge": 0.3671
     },
     {
-     "ticker": "KXNCAAWBGAME-27JAN01MANMRMK-MAN",
-     "side": "NO",
-     "ask": 0.25,
-     "fair": 0.635,
-     "edge": 0.3718
+     "ticker": "KXNCAAWBGAME-27JAN01MRSTCAN-MRST",
+     "side": "YES",
+     "ask": 0.51,
+     "fair": 0.895,
+     "edge": 0.3671
     },
     {
      "ticker": "KXABLGAME-27JAN020200BRISYD-BRI",
@@ -86,17 +577,17 @@
      "edge": 0.3174
     },
     {
-     "ticker": "KXNCAAWBGAME-27JAN01SHUNIAG-NIAG",
+     "ticker": "KXNCAAWBGAME-27JAN01MANMRMK-MRMK",
      "side": "YES",
-     "ask": 0.07,
-     "fair": 0.295,
-     "edge": 0.2204
+     "ask": 0.32,
+     "fair": 0.635,
+     "edge": 0.2995
     }
    ],
    "shadow_opened": 0,
    "diag": {
     "poly_events": 600,
-    "poly_games": 248,
+    "poly_games": 250,
     "kalshi_events": 1006,
     "matched": 175,
     "priced": 335,
@@ -106,7 +597,7 @@
       "KXNCAAWBGAME-27JAN02AMERHC-AMER"
      ],
      [
-      0.705,
+      0.635,
       "KXNCAAWBGAME-27JAN01SIEIONA-SIE"
      ],
      [
@@ -115,18 +606,18 @@
      ],
      [
       0.385,
-      "KXNCAAWBGAME-27JAN01MANMRMK-MRMK"
-     ],
-     [
-      0.225,
-      "KXNCAAWBGAME-27JAN01SHUNIAG-NIAG"
-     ],
-     [
-      0.175,
       "KXNCAAWBGAME-27JAN01MRSTCAN-MRST"
      ],
      [
-      0.169,
+      0.315,
+      "KXNCAAWBGAME-27JAN01MANMRMK-MRMK"
+     ],
+     [
+      0.235,
+      "KXNCAAWBGAME-27JAN01SHUNIAG-NIAG"
+     ],
+     [
+      0.168,
       "KXNCAAMBGAME-27JAN01FAIRRID-FAIR"
      ],
      [
@@ -143,12 +634,13 @@
   },
   "sharp": {
    "picks_found": 4,
-   "opened": 0,
+   "opened": 1,
    "skipped": {
-    "same_game": 4
+    "same_game": 2,
+    "already_holding": 1
    },
    "diag": {
-    "skipped_settles_late": 0
+    "skipped_settles_late": 1
    }
   },
   "crypto": {
@@ -158,31 +650,31 @@
    "benched": true,
    "shadow": [
     {
-     "ticker": "KXBTCD-27JAN0117-T49499.99",
-     "side": "YES",
-     "ask": 0.1,
-     "fair": 0.2381,
-     "edge": 0.1317
-    },
-    {
      "ticker": "KXBTCD-27JAN0117-T48499.99",
      "side": "NO",
-     "ask": 0.1,
-     "fair": 0.2312,
-     "edge": 0.1249
+     "ask": 0.08,
+     "fair": 0.2139,
+     "edge": 0.1287
+    },
+    {
+     "ticker": "KXBTCD-27JAN0117-T49499.99",
+     "side": "YES",
+     "ask": 0.11,
+     "fair": 0.2436,
+     "edge": 0.1267
     },
     {
      "ticker": "KXETHD-27JAN0117-T1629.99",
      "side": "YES",
-     "ask": 0.16,
-     "fair": 0.2398,
-     "edge": 0.0703
+     "ask": 0.14,
+     "fair": 0.2389,
+     "edge": 0.0904
     },
     {
      "ticker": "KXETHD-27JAN0117-T1589.99",
      "side": "NO",
-     "ask": 0.09,
-     "fair": 0.1529,
+     "ask": 0.08,
+     "fair": 0.1424,
      "edge": 0.0572
     }
    ],
@@ -190,33 +682,33 @@
    "diag": {
     "markets_priced": 100,
     "vol": {
-     "BTC-USD": 0.0058811944993894015,
-     "ETH-USD": 0.005986913147185997
+     "BTC-USD": 0.005876501956498844,
+     "ETH-USD": 0.00598151439031709
     },
     "best": [
      [
-      -0.141,
+      -0.144,
       "KXBTCD-27JAN0117-T48499.99"
      ],
      [
-      0.138,
+      0.134,
       "KXBTCD-27JAN0117-T49499.99"
      ],
      [
-      0.08,
+      0.099,
       "KXETHD-27JAN0117-T1629.99"
      ],
      [
-      -0.073,
+      -0.072,
       "KXETHD-27JAN0117-T1589.99"
-     ],
-     [
-      -0.061,
-      "KXBTCD-27JAN0117-T47999.99"
      ],
      [
       0.057,
       "KXBTCD-27JAN0117-T49999.99"
+     ],
+     [
+      -0.052,
+      "KXBTCD-27JAN0117-T48999.99"
      ]
     ]
    }
@@ -229,7 +721,7 @@
   "0": "20261027"
  },
  "update": {
-  "marked": 18,
+  "marked": 16,
   "settled": 0
  },
  "shadow_update": {
@@ -260,16 +752,16 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 10654,
-   "open": 18,
+   "picks": 10655,
+   "open": 17,
    "won": 5948,
-   "lost": 4688,
-   "pl": -3612.409999999865,
-   "risked": 106598.99999999878,
-   "clv_sum": -5809.6,
-   "clv_n": 10492,
-   "roi": -0.033887841349355116,
-   "clv": -0.5537171178040412
+   "lost": 4690,
+   "pl": -3632.3799999998646,
+   "risked": 106618.96999999878,
+   "clv_sum": -5886.1,
+   "clv_n": 10494,
+   "roi": -0.03406879657531775,
+   "clv": -0.5609014675052412
   },
   {
    "strategy": "weather",
