@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2027-01-01
 
-Model ncaab_v1 · PAPER ONLY · run 2027-01-01T19:45:28+00:00
+Model ncaab_v1 · PAPER ONLY · run 2027-01-01T20:00:31+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,14 +11,13 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (8) — positive EV but not a qualified bet
+## Watch list (7) — positive EV but not a qualified bet
 
 - Iowa State Cyclones ML -118 (-118) · Arizona Wildcats at Iowa State Cyclones · Sat 12:00 PM ET · EV +3.2% · min -118
 - Texas Longhorns ML -135 (-135) · Florida Gators at Texas Longhorns · Sat 6:00 PM ET · EV +1.9% · min -132
 - OVER 145.5 (-105) · Vanderbilt Commodores at Tennessee Volunteers · Sat 8:00 PM ET · EV +1.7% · min -102
 - OVER 152.5 (-105) · Kansas State Wildcats at Baylor Bears · Sat 12:00 PM ET · EV +1.6% · min -102
 - UIC Flames ML -118 (-118) · UIC Flames at Belmont Bruins · Fri 5:00 PM ET · EV +1.6% · min -115
-- Siena Saints ML -332 (-332) · Iona Gaels at Siena Saints · Fri 3:00 PM ET · EV +1.0% · min -306
 - Arkansas Razorbacks ML -283 (-283) · Missouri Tigers at Arkansas Razorbacks · Sat 4:00 PM ET · EV +0.9% · min -262
 - Kansas Jayhawks ML -334 (-334) · West Virginia Mountaineers at Kansas Jayhawks · Sat 1:30 PM ET · EV +0.3% · min -299
 
