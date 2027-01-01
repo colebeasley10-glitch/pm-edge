@@ -1,5 +1,5 @@
 {
- "ran_at": "2027-01-01T08:15:41.334445Z",
+ "ran_at": "2027-01-01T08:30:43.767849Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -51,18 +51,11 @@
      "edge": 0.4227
     },
     {
-     "ticker": "KXUAEPLGAME-27JAN02WASAND-AND",
-     "side": "YES",
-     "ask": 0.19,
-     "fair": 0.61,
-     "edge": 0.409
-    },
-    {
      "ticker": "KXABLGAME-27JAN020200BRISYD-BRI",
      "side": "NO",
      "ask": 0.47,
-     "fair": 0.8,
-     "edge": 0.3124
+     "fair": 0.795,
+     "edge": 0.3074
     },
     {
      "ticker": "KXNCAAWBGAME-27JAN01SHUNIAG-NIAG",
@@ -91,15 +84,22 @@
      "ask": 0.41,
      "fair": 0.62,
      "edge": 0.1929
+    },
+    {
+     "ticker": "KXNCAAMBGAME-27JAN02BULEH-BU",
+     "side": "NO",
+     "ask": 0.39,
+     "fair": 0.59,
+     "edge": 0.1832
     }
    ],
    "shadow_opened": 0,
    "diag": {
     "poly_events": 600,
-    "poly_games": 192,
+    "poly_games": 200,
     "kalshi_events": 1026,
-    "matched": 148,
-    "priced": 285,
+    "matched": 156,
+    "priced": 300,
     "best_gaps": [
      [
       0.585,
@@ -108,10 +108,6 @@
      [
       0.44,
       "KXNCAAWBGAME-27JAN01MRSTCAN-MRST"
-     ],
-     [
-      0.42,
-      "KXUAEPLGAME-27JAN02WASAND-AND"
      ],
      [
       0.235,
@@ -132,6 +128,10 @@
      [
       0.09,
       "KXABLGAME-27JAN020200BRISYD-SYD"
+     ],
+     [
+      0.055,
+      "KXNCAAWBGAME-27JAN01QUINSPC-SPC"
      ]
     ]
    }
@@ -145,11 +145,11 @@
    "picks_found": 4,
    "opened": 1,
    "skipped": {
-    "same_game": 2,
-    "already_holding": 1
+    "already_holding": 2,
+    "same_game": 1
    },
    "diag": {
-    "skipped_settles_late": 2
+    "skipped_settles_late": 1
    }
   },
   "crypto": {
@@ -162,8 +162,8 @@
    "diag": {
     "markets_priced": 0,
     "vol": {
-     "BTC-USD": 0.00576934632153524,
-     "ETH-USD": 0.00589110731046192
+     "BTC-USD": 0.0057694494905729,
+     "ETH-USD": 0.005886543792951691
     },
     "best": []
    }
@@ -176,12 +176,12 @@
   "0": "20261027"
  },
  "update": {
-  "marked": 13,
+  "marked": 14,
   "settled": 0
  },
  "shadow_update": {
   "marked": 8,
-  "settled": 4
+  "settled": 0
  },
  "live_sharp": {
   "enabled": false,
@@ -207,8 +207,8 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 10602,
-   "open": 14,
+   "picks": 10603,
+   "open": 15,
    "won": 5927,
    "lost": 4661,
    "pl": -3457.359999999866,
