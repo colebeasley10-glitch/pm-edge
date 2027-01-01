@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2027-01-01
 
-Model ncaab_v1 · PAPER ONLY · run 2027-01-01T16:00:31+00:00
+Model ncaab_v1 · PAPER ONLY · run 2027-01-01T16:15:38+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -26,7 +26,7 @@ Bankroll $323.51 · 339-356-0 · logged this run 0 · open 1
 
 ## Data gaps
 
-- no line posted yet (30): Westminster (UT) Griffins @ Utah State Aggies, Texas Tech Red Raiders @ Cincinnati Bearcats, Kansas State Wildcats @ Baylor Bears, Rutgers Scarlet Knights @ Purdue Boilermakers, Ohio State Buckeyes @ Iowa Hawkeyes, Seton Hall Pirates @ Xavier Musketeers, Georgia Tech Yellow Jackets @ Syracuse Orange, New Hampshire Wildcats @ UMass Lowell River Hawks, Towson Tigers @ Campbell Fighting Camels, Duquesne Dukes @ VCU Rams, Georgia Bulldogs @ Ole Miss Rebels, Colgate Raiders @ Lafayette Leopards, Mercyhurst Lakers @ New Haven Chargers, Clemson Tigers @ NC State Wolfpack, NJIT Highlanders @ UMBC Retrievers …
+- no line posted yet (30): Westminster (UT) Griffins @ Utah State Aggies, Kansas State Wildcats @ Baylor Bears, Rutgers Scarlet Knights @ Purdue Boilermakers, Ohio State Buckeyes @ Iowa Hawkeyes, Seton Hall Pirates @ Xavier Musketeers, Georgia Tech Yellow Jackets @ Syracuse Orange, New Hampshire Wildcats @ UMass Lowell River Hawks, Towson Tigers @ Campbell Fighting Camels, Duquesne Dukes @ VCU Rams, Colgate Raiders @ Lafayette Leopards, Mercyhurst Lakers @ New Haven Chargers, Clemson Tigers @ NC State Wolfpack, NJIT Highlanders @ UMBC Retrievers, Louisiana Ragin' Cajuns @ Georgia State Panthers, UL Monroe Warhawks @ Coastal Carolina Chanticleers …
 - possession data coverage: 0.991
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
