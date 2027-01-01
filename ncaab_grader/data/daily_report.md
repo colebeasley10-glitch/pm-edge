@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2027-01-01
 
-Model ncaab_v1 · PAPER ONLY · run 2027-01-01T15:15:23+00:00
+Model ncaab_v1 · PAPER ONLY · run 2027-01-01T15:30:34+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,12 +11,14 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (4) — positive EV but not a qualified bet
+## Watch list (6) — positive EV but not a qualified bet
 
+- Iowa State Cyclones ML -118 (-118) · Arizona Wildcats at Iowa State Cyclones · Sat 12:00 PM ET · EV +3.2% · min -118
 - South Carolina Upstate Spartans ML -116 (-116) · UNC Asheville Bulldogs at South Carolina Upstate Spartans · Fri 2:00 PM ET · EV +2.6% · min -115
 - Winthrop Eagles ML -213 (-213) · Gardner-Webb Runnin' Bulldogs at Winthrop Eagles · Fri 2:00 PM ET · EV +1.8% · min -205
 - UIC Flames ML -118 (-118) · UIC Flames at Belmont Bruins · Fri 5:00 PM ET · EV +1.6% · min -115
 - Siena Saints ML -332 (-332) · Iona Gaels at Siena Saints · Fri 3:00 PM ET · EV +1.0% · min -306
+- Kansas Jayhawks ML -334 (-334) · West Virginia Mountaineers at Kansas Jayhawks · Sat 1:30 PM ET · EV +0.3% · min -299
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
@@ -24,7 +26,7 @@ Bankroll $323.51 · 339-356-0 · logged this run 0 · open 1
 
 ## Data gaps
 
-- no line posted yet (30): Westminster (UT) Griffins @ Utah State Aggies, Arizona Wildcats @ Iowa State Cyclones, Texas Tech Red Raiders @ Cincinnati Bearcats, Kansas State Wildcats @ Baylor Bears, Rutgers Scarlet Knights @ Purdue Boilermakers, Ohio State Buckeyes @ Iowa Hawkeyes, Seton Hall Pirates @ Xavier Musketeers, Georgia Tech Yellow Jackets @ Syracuse Orange, New Hampshire Wildcats @ UMass Lowell River Hawks, Towson Tigers @ Campbell Fighting Camels, Duquesne Dukes @ VCU Rams, Georgia Bulldogs @ Ole Miss Rebels, Colgate Raiders @ Lafayette Leopards, Mercyhurst Lakers @ New Haven Chargers, Clemson Tigers @ NC State Wolfpack …
+- no line posted yet (30): Westminster (UT) Griffins @ Utah State Aggies, Texas Tech Red Raiders @ Cincinnati Bearcats, Kansas State Wildcats @ Baylor Bears, Rutgers Scarlet Knights @ Purdue Boilermakers, Ohio State Buckeyes @ Iowa Hawkeyes, Seton Hall Pirates @ Xavier Musketeers, Georgia Tech Yellow Jackets @ Syracuse Orange, New Hampshire Wildcats @ UMass Lowell River Hawks, Towson Tigers @ Campbell Fighting Camels, Duquesne Dukes @ VCU Rams, Georgia Bulldogs @ Ole Miss Rebels, Colgate Raiders @ Lafayette Leopards, Mercyhurst Lakers @ New Haven Chargers, Clemson Tigers @ NC State Wolfpack, NJIT Highlanders @ UMBC Retrievers …
 - possession data coverage: 0.991
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
