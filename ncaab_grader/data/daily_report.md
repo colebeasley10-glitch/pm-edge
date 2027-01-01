@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-31
 
-Model ncaab_v1 · PAPER ONLY · run 2027-01-01T01:15:26+00:00
+Model ncaab_v1 · PAPER ONLY · run 2027-01-01T01:30:32+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,9 +11,8 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (3) — positive EV but not a qualified bet
+## Watch list (2) — positive EV but not a qualified bet
 
-- Tennessee State Tigers ML -309 (-309) · Tennessee State Tigers at Southern Indiana Screaming Eagles · Thu 8:30 PM ET · EV +2.4% · min -302
 - UIC Flames ML -118 (-118) · UIC Flames at Belmont Bruins · Fri 5:00 PM ET · EV +1.6% · min -115
 - Siena Saints ML -332 (-332) · Iona Gaels at Siena Saints · Fri 3:00 PM ET · EV +1.0% · min -306
 
