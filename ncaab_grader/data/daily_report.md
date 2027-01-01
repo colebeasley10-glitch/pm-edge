@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2027-01-01
 
-Model ncaab_v1 · PAPER ONLY · run 2027-01-01T21:45:28+00:00
+Model ncaab_v1 · PAPER ONLY · run 2027-01-01T22:00:35+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,7 +11,7 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (13) — positive EV but not a qualified bet
+## Watch list (12) — positive EV but not a qualified bet
 
 - Campbell Fighting Camels ML -113 (-113) · Towson Tigers at Campbell Fighting Camels · Sat 12:00 PM ET · EV +4.2% · min -116
 - Providence Friars ML -112 (-112) · Providence Friars at DePaul Blue Demons · Sat 2:00 PM ET · EV +3.5% · min -113
@@ -23,8 +23,8 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 - OVER 151.5 (-105) · BYU Cougars at Arizona State Sun Devils · Sat 10:00 PM ET · EV +1.6% · min -102
 - OVER 151.5 (-105) · Georgia Tech Yellow Jackets at Syracuse Orange · Sat 12:00 PM ET · EV +1.6% · min -102
 - OVER 152.5 (-105) · Kansas State Wildcats at Baylor Bears · Sat 12:00 PM ET · EV +1.6% · min -102
-- UIC Flames ML -118 (-118) · UIC Flames at Belmont Bruins · Fri 5:00 PM ET · EV +1.6% · min -115
 - Arkansas Razorbacks ML -283 (-283) · Missouri Tigers at Arkansas Razorbacks · Sat 4:00 PM ET · EV +0.9% · min -262
+- Kansas Jayhawks ML -334 (-334) · West Virginia Mountaineers at Kansas Jayhawks · Sat 1:30 PM ET · EV +0.3% · min -299
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
