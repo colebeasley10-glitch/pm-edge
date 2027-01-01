@@ -20,7 +20,7 @@
   "title": "\ud83e\uddea Research Lab (PAPER) 12/31"
  },
  "last_run": {
-  "at": "2027-01-01T12:47:34.940811Z",
+  "at": "2027-01-01T13:02:50.422070Z",
   "best_price": {
    "compared": 0,
    "new_picks": 0,
@@ -35,14 +35,14 @@
   },
   "book_errors": 0,
   "coles_plays": {
-   "app_props": 10123,
+   "app_props": 10127,
    "apps": {
     "PrizePicks": {
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.prizepicks.com/projections?per_page=2000&single_stat=true&game_mode=pickem",
      "props": null,
      "skipped": {
-      "event_type": 1237,
-      "not_standard": 35338
+      "event_type": 1234,
+      "not_standard": 35283
      },
      "tried": [
       "partner-api.prizepicks.com/projections: 200 but 0 usable",
@@ -52,13 +52,13 @@
     },
     "Sleeper": {
      "error": null,
-     "props": 2507,
+     "props": 2519,
      "tried": null,
      "url": null
     },
     "Underdog": {
      "error": null,
-     "props": 7616,
+     "props": 7608,
      "tried": [
       "api.underdogfantasy.com/beta/v7/over_under_lines: 404",
       "api.underdogfantasy.com/beta/v6/over_under_lines: 426"
@@ -77,16 +77,16 @@
    "closest": [
     "Sleeper Will Smith Under 0.5 Goals -312 vs fair -270 (-3.7%)",
     "Sleeper Arseny Gritsyuk Under 0.5 Goals -333 vs fair -286 (-3.7%)",
+    "Underdog Ladd McConkey Over 4.5 Receptions -137 vs fair -125 (-3.7%)",
     "Sleeper Macklin Celebrini Over 0.5 Assists -175 vs fair -157 (-4.0%)",
     "Sleeper Roman Kantserov Under 0.5 Goals -385 vs fair -315 (-4.4%)",
     "Sleeper Carter Verhaeghe Under 0.5 Goals -385 vs fair -315 (-4.4%)",
     "Sleeper Frank Nazar Under 0.5 Goals -345 vs fair -286 (-4.4%)",
-    "Sleeper Beckett Sennecke Under 0.5 Goals -270 vs fair -230 (-4.5%)",
-    "Sleeper Paul George Under 4.5 Assists -143 vs fair -128 (-4.7%)"
+    "Sleeper Beckett Sennecke Under 0.5 Goals -270 vs fair -230 (-4.5%)"
    ],
    "clv_tracked": 0,
    "edges": 0,
-   "matched": 343,
+   "matched": 427,
    "new_plays": 0,
    "pushed": 0,
    "settled": 0,
@@ -94,6 +94,7 @@
   },
   "data_failures": [],
   "ev": {
+   "book_offers": 280,
    "books": {
     "credits_today": 6,
     "daily_credits": 6,
@@ -104,8 +105,10 @@
     "taken_at": "2027-01-01T09:18:08.413617Z"
    },
    "errors": [],
-   "games": 0,
-   "picks": 0
+   "games": 36,
+   "kalshi_offers": 54,
+   "picks": 374,
+   "polymarket_offers": 70
   },
   "late_market": {
    "errors": [],
@@ -121,7 +124,7 @@
    }
   },
   "maker_candidates": {
-   "candidates": 0,
+   "candidates": 160,
    "sharp_agrees": 0
   },
   "my_bets": {
@@ -131,37 +134,51 @@
   "notes": [],
   "odds_fam": {
    "bets_settled": 0,
+   "digest": 0,
    "pushed": 0,
    "sent": 0,
    "settled": 0
   },
   "odds_fam_board": {
-   "arbs_possible": 0,
+   "arbs_possible": 370,
    "bets_graded": 0,
    "clv_scored": 0,
-   "props": 434,
-   "rows": 434
+   "props": 518,
+   "rows": 892
   },
   "paper_only": true,
   "pinnacle": {
    "budget": 90,
    "errors": [],
-   "fetched": [],
-   "kalshi_markets": 0,
-   "matched": 0,
-   "note": "no Pinnacle fetch due this round",
-   "pinnacle_games": 0,
-   "requests_today": 29,
-   "samples": [],
-   "skipped": [
-    "football: next in 14 min",
-    "basketball: next in 15 min",
-    "hockey: next in 45 min",
-    "baseball: next in 55 min",
-    "soccer: next in 115 min",
-    "tennis: next in 285 min"
+   "fetched": [
+    "football",
+    "basketball"
    ],
-   "unmatched": {}
+   "kalshi_markets": 1496,
+   "matched": 205,
+   "ncaaf_lines_saved": 7,
+   "pinnacle_games": 36,
+   "requests_today": 31,
+   "samples": [
+    "no_pinnacle_match: South Dakota St. vs Montana St.: Montana St. wins",
+    "no_pinnacle_match: South Dakota St. vs Montana St.: South Dakota St. wins",
+    "pinnacle_line_not_offered: Iowa vs Notre Dame: Spread: Notre Dame wins by over 30.5 points",
+    "pinnacle_line_not_offered: Iowa vs Notre Dame: Spread: Notre Dame wins by over 27.5 points",
+    "pinnacle_line_not_offered: Iowa vs Notre Dame: Spread: Notre Dame wins by over 24.5 points",
+    "pinnacle_line_not_offered: Iowa vs Notre Dame: Spread: Notre Dame wins by over 23.5 points",
+    "pinnacle_line_not_offered: Iowa vs Notre Dame: Spread: Notre Dame wins by over 21.5 points",
+    "pinnacle_line_not_offered: Iowa vs Notre Dame: Spread: Notre Dame wins by over 20.5 points"
+   ],
+   "skipped": [
+    "hockey: next in 29 min",
+    "baseball: next in 40 min",
+    "soccer: next in 100 min",
+    "tennis: next in 269 min"
+   ],
+   "unmatched": {
+    "no_pinnacle_match": 681,
+    "pinnacle_line_not_offered": 610
+   }
   },
   "price_bump": {
    "added": 0,
@@ -226,14 +243,14 @@
   },
   "prop_board": {
    "new_plays": 0,
-   "props": 0,
+   "props": 155,
    "pushed": 0,
    "settled": 0
   },
   "reconciled": true,
   "sharp_bets": 0,
   "sharp_plays": {
-   "games": 0,
+   "games": 23,
    "new_plays": 0,
    "pushed": 0,
    "settled": 0
@@ -241,8 +258,8 @@
   "sleeper": {
    "edges": 0,
    "errors": [],
-   "lines": 2054,
-   "matched_props": 73,
+   "lines": 2066,
+   "matched_props": 113,
    "unmatched_stats": [
     "anytime_touchdowns",
     "assists",
@@ -298,10 +315,10 @@
     "no_fill": 0,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 5,
     "reconcile_problems": [],
-    "rejected": 0,
-    "scanned": 0,
+    "rejected": 7,
+    "scanned": 374,
     "settle": {
      "marked": 20,
      "pending": 21,
@@ -313,10 +330,10 @@
     "no_fill": 0,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 1,
     "reconcile_problems": [],
-    "rejected": 0,
-    "scanned": 0,
+    "rejected": 2,
+    "scanned": 374,
     "settle": {
      "marked": 8,
      "pending": 8,
@@ -325,6 +342,6 @@
    }
   }
  },
- "last_success": "2027-01-01T12:47:34.940811Z",
+ "last_success": "2027-01-01T13:02:50.422070Z",
  "report_sent": "20261031"
 }
