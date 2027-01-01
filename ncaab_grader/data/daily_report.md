@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2026-12-31
 
-Model ncaab_v1 · PAPER ONLY · run 2027-01-01T04:00:31+00:00
+Model ncaab_v1 · PAPER ONLY · run 2027-01-01T04:15:26+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -20,11 +20,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $328.51 · 339-355-0 · logged this run 0 · open 2
+Bankroll $323.51 · 339-356-0 · logged this run 0 · open 1
 
 ## Data gaps
 
 - no line posted yet (1): Westminster (UT) Griffins @ Utah State Aggies
-- possession data coverage: 0.99
+- possession data coverage: 0.989
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
