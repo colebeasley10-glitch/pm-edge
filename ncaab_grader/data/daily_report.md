@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2027-01-01
 
-Model ncaab_v1 · PAPER ONLY · run 2027-01-02T03:45:26+00:00
+Model ncaab_v1 · PAPER ONLY · run 2027-01-02T04:00:32+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -33,6 +33,6 @@ Bankroll $323.51 · 339-356-0 · logged this run 0 · open 22
 ## Data gaps
 
 - no line posted yet (9): Austin Peay Governors @ West Florida Argonauts, West Georgia Wolves @ Bellarmine Knights, Spurgeon Knights @ Kansas City Roos, St. Olaf Oles @ St. Thomas Tommies, Asbury Eagles @ Morehead State Eagles, Ozark Christian Ambassadors @ South Dakota Coyotes, Dakota Wesleyan Tigers @ South Dakota State Jackrabbits, CSU Pueblo Thunderwolves @ Colorado State Rams, Oklahoma Panhandle PANHANDLE ST @ Oral Roberts Golden Eagles
-- possession data coverage: 0.99
+- possession data coverage: 0.991
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
