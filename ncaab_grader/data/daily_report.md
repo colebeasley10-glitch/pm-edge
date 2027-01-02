@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2027-01-01
 
-Model ncaab_v1 · PAPER ONLY · run 2027-01-02T01:45:25+00:00
+Model ncaab_v1 · PAPER ONLY · run 2027-01-02T02:00:34+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -28,11 +28,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $323.51 · 339-356-0 · logged this run 0 · open 16
+Bankroll $323.51 · 339-356-0 · logged this run 2 · open 18
 
 ## Data gaps
 
 - no line posted yet (30): New Hampshire Wildcats @ UMass Lowell River Hawks, Colgate Raiders @ Lafayette Leopards, Mercyhurst Lakers @ New Haven Chargers, Le Moyne Dolphins @ Long Island University Sharks, NJIT Highlanders @ UMBC Retrievers, North Carolina Central Eagles @ Norfolk State Spartans, Boston University Terriers @ Lehigh Mountain Hawks, UT Arlington Mavericks @ Stetson Hatters, Eastern Kentucky Colonels @ Queens University Royals, Holy Cross Crusaders @ American University Eagles, Bucknell Bison @ Navy Midshipmen, Wagner Seahawks @ Stonehill Skyhawks, Central Connecticut Blue Devils @ Chicago State Cougars, Austin Peay Governors @ West Florida Argonauts, West Georgia Wolves @ Bellarmine Knights …
-- possession data coverage: 0.99
+- possession data coverage: 0.991
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
