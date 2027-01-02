@@ -1,5 +1,5 @@
 {
- "ran_at": "2027-01-02T08:30:44.606128Z",
+ "ran_at": "2027-01-02T08:45:41.805234Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -28,20 +28,6 @@
      "ask": 0.09,
      "fair": 0.845,
      "edge": 0.7492
-    },
-    {
-     "ticker": "KXNCAAWBGAME-27JAN02BELLUWGA-BELL",
-     "side": "YES",
-     "ask": 0.06,
-     "fair": 0.62,
-     "edge": 0.556
-    },
-    {
-     "ticker": "KXNCAAWBGAME-27JAN02BELLUWGA-UWGA",
-     "side": "NO",
-     "ask": 0.08,
-     "fair": 0.62,
-     "edge": 0.5348
     },
     {
      "ticker": "KXNCAAWBGAME-27JAN02ODULT-LT",
@@ -91,20 +77,30 @@
      "ask": 0.07,
      "fair": 0.4,
      "edge": 0.3254
+    },
+    {
+     "ticker": "KXNCAAWBGAME-27JAN02MVSUALST-MVSU",
+     "side": "YES",
+     "ask": 0.07,
+     "fair": 0.4,
+     "edge": 0.3254
+    },
+    {
+     "ticker": "KXNCAAWBGAME-27JAN02LEHBU-BU",
+     "side": "YES",
+     "ask": 0.12,
+     "fair": 0.415,
+     "edge": 0.2875
     }
    ],
    "shadow_opened": 0,
    "diag": {
     "poly_events": 600,
     "poly_games": 294,
-    "kalshi_events": 1096,
-    "matched": 177,
-    "priced": 335,
+    "kalshi_events": 1094,
+    "matched": 175,
+    "priced": 332,
     "best_gaps": [
-     [
-      0.56,
-      "KXNCAAWBGAME-27JAN02BELLUWGA-BELL"
-     ],
      [
       0.51,
       "KXNCAAWBGAME-27JAN02ODULT-ODU"
@@ -132,6 +128,10 @@
      [
       0.17,
       "KXNCAAWBGAME-27JAN02BGSUOHIO-BGSU"
+     ],
+     [
+      0.11,
+      "KXNCAAWBGAME-27JAN02NCCUNORF-NCCU"
      ]
     ]
    }
@@ -145,11 +145,12 @@
    "picks_found": 4,
    "opened": 1,
    "skipped": {
-    "already_holding": 2,
-    "same_game": 1
+    "same_game": 1,
+    "price_out_of_range": 1,
+    "already_holding": 1
    },
    "diag": {
-    "skipped_settles_late": 0
+    "skipped_settles_late": 1
    }
   },
   "crypto": {
@@ -162,8 +163,8 @@
    "diag": {
     "markets_priced": 0,
     "vol": {
-     "BTC-USD": 0.006367719130906092,
-     "ETH-USD": 0.006389707384451969
+     "BTC-USD": 0.006366951879441796,
+     "ETH-USD": 0.006390171097739684
     },
     "best": []
    }
@@ -207,16 +208,16 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 10735,
+   "picks": 10736,
    "open": 12,
    "won": 5995,
-   "lost": 4728,
-   "pl": -3702.3799999998614,
-   "risked": 107472.96999999878,
-   "clv_sum": -5891.640000000001,
-   "clv_n": 10575,
-   "roi": -0.03444940620883468,
-   "clv": -0.5571290780141845
+   "lost": 4729,
+   "pl": -3712.9099999998616,
+   "risked": 107483.49999999878,
+   "clv_sum": -5916.140000000001,
+   "clv_n": 10576,
+   "roi": -0.03454399977670902,
+   "clv": -0.5593929652042361
   },
   {
    "strategy": "weather",
