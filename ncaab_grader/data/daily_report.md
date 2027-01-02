@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2027-01-01
 
-Model ncaab_v1 · PAPER ONLY · run 2027-01-02T03:15:30+00:00
+Model ncaab_v1 · PAPER ONLY · run 2027-01-02T03:30:46+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,7 +11,7 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (39) — positive EV but not a qualified bet
+## Watch list (42) — positive EV but not a qualified bet
 
 - UNC Greensboro Spartans ML -110 (-110) · Wofford Terriers at UNC Greensboro Spartans · Sat 2:00 PM ET · EV +5.9% · min -117
 - Chicago State Cougars ML -111 (-111) · Central Connecticut Blue Devils at Chicago State Cougars · Sat 2:00 PM ET · EV +5.6% · min -117
@@ -28,11 +28,11 @@ None. No game cleared a tested threshold — that's a normal day, not a failure.
 
 ## Home-court spread TEST (paper, own $500 — not bets)
 
-Bankroll $323.51 · 339-356-0 · logged this run 0 · open 21
+Bankroll $323.51 · 339-356-0 · logged this run 1 · open 22
 
 ## Data gaps
 
-- no line posted yet (23): Austin Peay Governors @ West Florida Argonauts, West Georgia Wolves @ Bellarmine Knights, Spurgeon Knights @ Kansas City Roos, St. Olaf Oles @ St. Thomas Tommies, Asbury Eagles @ Morehead State Eagles, Jackson State Tigers @ Alcorn State Braves, Delaware State Hornets @ Coppin State Eagles, LSU New Orleans Privateers @ Northwestern State Demons, Incarnate Word Cardinals @ Houston Christian Huskies, Ozark Christian Ambassadors @ South Dakota Coyotes, Arkansas-Pine Bluff Golden Lions @ Alabama A&M Bulldogs, North Florida Ospreys @ Tarleton State Texans, North Alabama Lions @ Lipscomb Bisons, Dakota Wesleyan Tigers @ South Dakota State Jackrabbits, Grambling Tigers @ Prairie View A&M Panthers …
+- no line posted yet (9): Austin Peay Governors @ West Florida Argonauts, West Georgia Wolves @ Bellarmine Knights, Spurgeon Knights @ Kansas City Roos, St. Olaf Oles @ St. Thomas Tommies, Asbury Eagles @ Morehead State Eagles, Ozark Christian Ambassadors @ South Dakota Coyotes, Dakota Wesleyan Tigers @ South Dakota State Jackrabbits, CSU Pueblo Thunderwolves @ Colorado State Rams, Oklahoma Panhandle PANHANDLE ST @ Oral Roberts Golden Eagles
 - possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
