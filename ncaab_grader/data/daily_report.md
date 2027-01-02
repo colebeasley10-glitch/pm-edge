@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2027-01-01
 
-Model ncaab_v1 · PAPER ONLY · run 2027-01-02T00:45:36+00:00
+Model ncaab_v1 · PAPER ONLY · run 2027-01-02T01:00:34+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -33,6 +33,6 @@ Bankroll $323.51 · 339-356-0 · logged this run 0 · open 14
 ## Data gaps
 
 - no line posted yet (30): New Hampshire Wildcats @ UMass Lowell River Hawks, Colgate Raiders @ Lafayette Leopards, Mercyhurst Lakers @ New Haven Chargers, NJIT Highlanders @ UMBC Retrievers, North Carolina Central Eagles @ Norfolk State Spartans, Boston University Terriers @ Lehigh Mountain Hawks, UT Arlington Mavericks @ Stetson Hatters, Eastern Kentucky Colonels @ Queens University Royals, Holy Cross Crusaders @ American University Eagles, Bucknell Bison @ Navy Midshipmen, Wagner Seahawks @ Stonehill Skyhawks, Le Moyne Dolphins @ Long Island University Sharks, Central Connecticut Blue Devils @ Chicago State Cougars, Austin Peay Governors @ West Florida Argonauts, West Georgia Wolves @ Bellarmine Knights …
-- possession data coverage: 0.989
+- possession data coverage: 0.99
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
