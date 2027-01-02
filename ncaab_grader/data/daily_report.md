@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2027-01-02
 
-Model ncaab_v1 · PAPER ONLY · run 2027-01-02T07:45:26+00:00
+Model ncaab_v1 · PAPER ONLY · run 2027-01-02T08:00:31+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,7 +11,7 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (45) — positive EV but not a qualified bet
+## Watch list (46) — positive EV but not a qualified bet
 
 - UNC Greensboro Spartans ML -110 (-110) · Wofford Terriers at UNC Greensboro Spartans · Sat 2:00 PM ET · EV +5.9% · min -117
 - Chicago State Cougars ML -111 (-111) · Central Connecticut Blue Devils at Chicago State Cougars · Sat 2:00 PM ET · EV +5.6% · min -117
