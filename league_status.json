@@ -1,5 +1,5 @@
 {
- "ran_at": "2027-01-02T09:45:45.282590Z",
+ "ran_at": "2027-01-02T10:00:45.418340Z",
  "strategies": {
   "weather": {
    "picks_found": 0,
@@ -96,10 +96,10 @@
    "shadow_opened": 0,
    "diag": {
     "poly_events": 600,
-    "poly_games": 294,
-    "kalshi_events": 1105,
-    "matched": 177,
-    "priced": 337,
+    "poly_games": 293,
+    "kalshi_events": 1106,
+    "matched": 176,
+    "priced": 335,
     "best_gaps": [
      [
       0.51,
@@ -143,29 +143,82 @@
   },
   "sharp": {
    "picks_found": 4,
-   "opened": 0,
+   "opened": 2,
    "skipped": {
-    "same_game": 3,
-    "already_holding": 1
+    "same_game": 2
    },
    "diag": {
-    "skipped_settles_late": 0
+    "skipped_settles_late": 1
    }
   },
   "crypto": {
-   "picks_found": 0,
+   "picks_found": 4,
    "opened": 0,
    "skipped": {},
    "benched": true,
-   "shadow": [],
+   "shadow": [
+    {
+     "ticker": "KXBTCD-27JAN0206-T47099.99",
+     "side": "YES",
+     "ask": 0.09,
+     "fair": 0.2985,
+     "edge": 0.2028
+    },
+    {
+     "ticker": "KXBTCD-27JAN0206-T46699.99",
+     "side": "NO",
+     "ask": 0.09,
+     "fair": 0.2903,
+     "edge": 0.1945
+    },
+    {
+     "ticker": "KXETHD-27JAN0206-T1514.99",
+     "side": "NO",
+     "ask": 0.13,
+     "fair": 0.3288,
+     "edge": 0.1908
+    },
+    {
+     "ticker": "KXBTCD-27JAN0206-T47199.99",
+     "side": "YES",
+     "ask": 0.04,
+     "fair": 0.2126,
+     "edge": 0.1699
+    }
+   ],
    "shadow_opened": 0,
    "diag": {
-    "markets_priced": 0,
+    "markets_priced": 488,
     "vol": {
-     "BTC-USD": 0.006374287142234073,
-     "ETH-USD": 0.006382945173186221
+     "BTC-USD": 0.00635133454169901,
+     "ETH-USD": 0.006359135316032215
     },
-    "best": []
+    "best": [
+     [
+      -0.21,
+      "KXBTCD-27JAN0206-T46699.99"
+     ],
+     [
+      0.209,
+      "KXBTCD-27JAN0206-T47099.99"
+     ],
+     [
+      -0.209,
+      "KXETHD-27JAN0206-T1514.99"
+     ],
+     [
+      -0.189,
+      "KXBTCD-27JAN0206-T46799.99"
+     ],
+     [
+      -0.175,
+      "KXBTCD-27JAN0206-T46599.99"
+     ],
+     [
+      0.173,
+      "KXBTCD-27JAN0206-T47199.99"
+     ]
+    ]
    }
   }
  },
@@ -207,8 +260,8 @@
  "standings": [
   {
    "strategy": "sharp",
-   "picks": 10741,
-   "open": 15,
+   "picks": 10743,
+   "open": 17,
    "won": 5997,
    "lost": 4729,
    "pl": -3695.5699999998615,
