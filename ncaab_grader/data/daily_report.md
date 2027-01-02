@@ -1,6 +1,6 @@
 # NCAA Basketball Model — daily report 2027-01-02
 
-Model ncaab_v1 · PAPER ONLY · run 2027-01-02T13:00:33+00:00
+Model ncaab_v1 · PAPER ONLY · run 2027-01-02T13:15:22+00:00
 
 Markets with a tested rule: SPREAD · others are WATCH only until the backtest supports them.
 
@@ -11,7 +11,7 @@ Markets with a tested rule: SPREAD · others are WATCH only until the backtest s
 
 None. No game cleared a tested threshold — that's a normal day, not a failure.
 
-## Watch list (46) — positive EV but not a qualified bet
+## Watch list (47) — positive EV but not a qualified bet
 
 - UNC Greensboro Spartans ML -110 (-110) · Wofford Terriers at UNC Greensboro Spartans · Sat 2:00 PM ET · EV +5.9% · min -117
 - Chicago State Cougars ML -111 (-111) · Central Connecticut Blue Devils at Chicago State Cougars · Sat 2:00 PM ET · EV +5.6% · min -117
@@ -32,7 +32,7 @@ Bankroll $323.51 · 339-356-0 · logged this run 0 · open 25
 
 ## Data gaps
 
-- no line posted yet (24): West Georgia Wolves @ Bellarmine Knights, Spurgeon Knights @ Kansas City Roos, St. Olaf Oles @ St. Thomas Tommies, Asbury Eagles @ Morehead State Eagles, Ozark Christian Ambassadors @ South Dakota Coyotes, Dakota Wesleyan Tigers @ South Dakota State Jackrabbits, CSU Pueblo Thunderwolves @ Colorado State Rams, Oklahoma Panhandle PANHANDLE ST @ Oral Roberts Golden Eagles, Villanova Wildcats @ Georgetown Hoyas, Memphis Tigers @ South Florida Bulls, Quinnipiac Bobcats @ Merrimack Warriors, Fairfield Stags @ Iona Gaels, Green Bay Phoenix @ Detroit Mercy Titans, UConn Huskies @ Creighton Bluejays, Florida Atlantic Owls @ Tulsa Golden Hurricane …
+- no line posted yet (23): Spurgeon Knights @ Kansas City Roos, St. Olaf Oles @ St. Thomas Tommies, Asbury Eagles @ Morehead State Eagles, Ozark Christian Ambassadors @ South Dakota Coyotes, Dakota Wesleyan Tigers @ South Dakota State Jackrabbits, CSU Pueblo Thunderwolves @ Colorado State Rams, Oklahoma Panhandle PANHANDLE ST @ Oral Roberts Golden Eagles, Villanova Wildcats @ Georgetown Hoyas, Memphis Tigers @ South Florida Bulls, Quinnipiac Bobcats @ Merrimack Warriors, Fairfield Stags @ Iona Gaels, Green Bay Phoenix @ Detroit Mercy Titans, UConn Huskies @ Creighton Bluejays, Florida Atlantic Owls @ Tulsa Golden Hurricane, Rider Broncs @ Saint Peter's Peacocks …
 - possession data coverage: 0.991
 
 Injuries, suspensions and lineup news are NOT in the model. The market knows them; a big model-vs-line gap on a news day is usually the model being wrong.
