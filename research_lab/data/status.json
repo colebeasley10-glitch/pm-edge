@@ -20,7 +20,7 @@
   "title": "\ud83e\uddea Research Lab (PAPER) 01/01"
  },
  "last_run": {
-  "at": "2027-01-02T08:12:54.639902Z",
+  "at": "2027-01-02T08:18:35.196682Z",
   "best_price": {
    "compared": 0,
    "new_picks": 0,
@@ -35,14 +35,14 @@
   },
   "book_errors": 0,
   "coles_plays": {
-   "app_props": 16714,
+   "app_props": 16727,
    "apps": {
     "PrizePicks": {
      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.prizepicks.com/projections?per_page=2000&single_stat=true&game_mode=pickem",
      "props": null,
      "skipped": {
       "event_type": 1693,
-      "not_standard": 45689
+      "not_standard": 45746
      },
      "tried": [
       "partner-api.prizepicks.com/projections: 200 but 0 usable",
@@ -52,7 +52,7 @@
     },
     "Sleeper": {
      "error": null,
-     "props": 4027,
+     "props": 4040,
      "tried": null,
      "url": null
     },
@@ -86,7 +86,7 @@
    ],
    "clv_tracked": 0,
    "edges": 0,
-   "matched": 1463,
+   "matched": 1464,
    "new_plays": 0,
    "pushed": 0,
    "settled": 0,
@@ -94,6 +94,7 @@
   },
   "data_failures": [],
   "ev": {
+   "book_offers": 0,
    "books": {
     "credits_today": 3,
     "daily_credits": 6,
@@ -103,8 +104,10 @@
     "taken_at": "2027-01-02T05:04:11.394729Z"
    },
    "errors": [],
-   "games": 0,
-   "picks": 0
+   "games": 619,
+   "kalshi_offers": 162,
+   "picks": 1238,
+   "polymarket_offers": 0
   },
   "late_market": {
    "errors": [],
@@ -120,7 +123,7 @@
    }
   },
   "maker_candidates": {
-   "candidates": 0,
+   "candidates": 68,
    "sharp_agrees": 0
   },
   "my_bets": {
@@ -135,32 +138,44 @@
    "settled": 0
   },
   "odds_fam_board": {
-   "arbs_possible": 0,
+   "arbs_possible": 162,
    "bets_graded": 0,
    "clv_scored": 0,
    "props": 1782,
-   "rows": 1782
+   "rows": 3020
   },
   "paper_only": true,
   "pinnacle": {
    "budget": 90,
    "errors": [],
-   "fetched": [],
-   "kalshi_markets": 0,
-   "matched": 0,
-   "note": "no Pinnacle fetch due this round",
-   "pinnacle_games": 0,
-   "requests_today": 13,
-   "samples": [],
-   "skipped": [
-    "football: next in 20 min",
-    "basketball: next in 20 min",
-    "hockey: next in 65 min",
-    "baseball: next in 65 min",
-    "soccer: next in 5 min",
-    "tennis: next in 185 min"
+   "fetched": [
+    "soccer"
    ],
-   "unmatched": {}
+   "kalshi_markets": 378,
+   "matched": 162,
+   "pinnacle_games": 677,
+   "requests_today": 14,
+   "samples": [
+    "selection_not_matched: Brighton vs Manchester United: Tie is the result",
+    "selection_not_matched: Arsenal vs Ipswich Town: Tie is the result",
+    "selection_not_matched: Brentford vs Crystal Palace: Tie is the result",
+    "no_pinnacle_match: Liverpool vs Coventry: Liverpool wins",
+    "no_pinnacle_match: Liverpool vs Coventry: Coventry wins",
+    "no_pinnacle_match: Liverpool vs Coventry: Tie is the result",
+    "selection_not_matched: Nottingham Forest vs Fulham: Tie is the result",
+    "selection_not_matched: Sunderland vs Hull City: Tie is the result"
+   ],
+   "skipped": [
+    "football: next in 14 min",
+    "basketball: next in 14 min",
+    "hockey: next in 59 min",
+    "baseball: next in 59 min",
+    "tennis: next in 179 min"
+   ],
+   "unmatched": {
+    "no_pinnacle_match": 135,
+    "selection_not_matched": 81
+   }
   },
   "price_bump": {
    "added": 0,
@@ -240,7 +255,7 @@
   "sleeper": {
    "edges": 0,
    "errors": [],
-   "lines": 2639,
+   "lines": 2642,
    "matched_props": 535,
    "unmatched_stats": [
     "anytime_touchdowns",
@@ -300,10 +315,10 @@
     "no_fill": 0,
     "ok": true,
     "pushed": 0,
-    "qualified": 0,
+    "qualified": 1,
     "reconcile_problems": [],
-    "rejected": 0,
-    "scanned": 0,
+    "rejected": 1,
+    "scanned": 1238,
     "settle": {
      "marked": 20,
      "pending": 22,
@@ -318,7 +333,7 @@
     "qualified": 0,
     "reconcile_problems": [],
     "rejected": 0,
-    "scanned": 0,
+    "scanned": 1238,
     "settle": {
      "marked": 9,
      "pending": 10,
@@ -327,6 +342,6 @@
    }
   }
  },
- "last_success": "2027-01-02T08:12:54.639902Z",
+ "last_success": "2027-01-02T08:18:35.196682Z",
  "report_sent": "20261031"
 }
